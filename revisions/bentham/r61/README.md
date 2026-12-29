@@ -29,7 +29,7 @@ bash run benchmark --compare --rate 0.50
 
 ## Benchmark dan keputusan
 
-Benchmark berhenti setelah F016, F110, F334, F351, F490 dan F503 per profil. Periksa render/benchmark/{standard,high}/ untuk PNG, report.json dan log. Bandingkan mata, rambut, tenun, rotasi, bayangan dan rim V3 pada zoom 100%. Masing-masing hasil memuat waktu inisialisasi, Cycles termasuk compositor Blender, komposit MG-B eksternal, penggunaan dan puncak VRAM teramati. Polling nvidia-smi sekitar 0,5 detik dapat melewatkan lonjakan dan menghitung proses lain. Estimasi memakai inisialisasi ditambah rerata enam gambar × 575, termasuk pemanasan pertama. Biaya tidak mencakup instalasi, idle, encoding, storage dan transfer. Denoise OIDN memakai CPU, Cycles memakai RTX. Tidak ada opsi fallback render produksi ke CPU.
+Benchmark berhenti setelah F016, F110, F334, F351, F490 dan F503 per profil. Periksa render/benchmark/{standard,high}/ untuk PNG, report.json dan log. Bandingkan mata, rambut, tenun, rotasi, bayangan dan rim V3 pada zoom 100%. Masing-masing hasil memuat waktu inisialisasi, Cycles termasuk compositor Blender, komposit MG-B eksternal, penggunaan dan puncak VRAM teramati. Polling nvidia-smi sekitar 0,5 detik dapat melewatkan lonjakan dan menghitung proses lain. Estimasi memisahkan pemanasan pertama dari rerata frame berikutnya. Biaya tidak mencakup instalasi, idle, encoding, storage dan transfer. Denoise OIDN memakai CPU, Cycles memakai RTX. Tidak ada opsi fallback render produksi ke CPU.
 
 OptiX dipilih bila terlihat, lalu CUDA jika deteksi gagal. Jika kompilasi OptiX gagal saat render, ulangi benchmark dengan `--device cuda` dan gunakan backend yang sama selanjutnya. Jangan mencampur backend dalam satu sequence. Opsi profil tersedia untuk semua perintah. Default high 128 sampel, standard 64, ultra 256. File presets/profiles.json memuat batas dan ambang adaptif. Periksa VRAM dan kualitas aktual sebelum memutuskan.
 
@@ -55,3 +55,9 @@ sha256sum -c Final-HQ.mp4.sha256
 ```
 
 Lihat ASSET_CREDITS.md, QC_REPORT.md dan DEPENDENCIES.json. Jangan publikasikan paket atau aset.
+
+## OPT-01–05
+
+Paket baru menyertakan scripts/performance.py. Gunakan paket baru di direktori terpisah. Jangan menimpa arsip atau checkpoint lama. PRODUCTION_CONFIG.json bagian performance mengatur thread (0 mengikuti affinity dan kuota cgroup v2), persistent dan reuse_media. Gunakan `--threads N` untuk batas Blender yang lebih kecil, `--no-persistent` jika memori terbatas, atau `--single-use-media` untuk proses komposit per frame. Thread library lain dapat berbeda. Pilih backend yang sama saat resume karena backend.json mengunci sequence sejak frame pertama. Jika GPU tidak tersedia, batasi pekerjaan ke smoke CPU.
+
+Proyeksi memakai durasi terukur. Tambahkan init_s dan frame pertama sekali, kemudian warm_mean_s × sisa frame. Resume memproyeksikan hanya frame yang diproses kali ini. Untuk satu frame gunakan waktu frame itu sendiri. Gunakan report.json dan events.jsonl untuk memeriksa evaluation_s, render_plate_s, compose_s serta blender_log_s (timestamp relatif, kecuali durasi save_duration). blender_peak_KiB adalah RSS puncak proses Blender. Simpan hasil sebelum mengulang benchmark.

@@ -1,6 +1,6 @@
 """Validate and composite a completed Cycles PNG. Keep the E.2 shadow and grade."""
 from pathlib import Path
-import json, hashlib, sys, subprocess, os
+import time, json, hashlib, sys, subprocess, os
 import cv2 as cv
 import numpy as np
 
@@ -45,16 +45,20 @@ def merge(bg,rgb,a):
     return np.clip(np.rint(255*rgb[:,:,::-1]*a+back*(1-a)),0,255).astype('u1')
 
 def compose(plate,out,bg,size,key):
+    start=time.perf_counter()
     rgba=cv.imread(str(plate),cv.IMREAD_UNCHANGED)
     require(rgba is not None and rgba.shape==(size[1],size[0],4) and rgba.dtype==np.uint16,'Invalid RGBA16 plate')
     require(rgba[:,:,3].min()==0 and rgba[:,:,3].max()==65535,'Check film transparency')
     x=rgba.astype('f')/65535.
     temp=out.with_suffix('.part.png')
     require(bg is not None and bg.shape==(960,540,3),'MG-B')
-    require(cv.imwrite(str(temp),merge(bg,x[:,:,2::-1],x[:,:,3:])),'Write failed')
+    pixels=merge(bg,x[:,:,2::-1],x[:,:,3:])
+    merged=time.perf_counter()
+    require(cv.imwrite(str(temp),pixels),'Write failed')
     temp.replace(out)
     atomic(out.with_suffix('.sha256'),f'{sha(out)}  {key}  {out.name}\n')
     require(good(out,key,size),str(out))
+    return dict(read_merge_s=merged-start,png_receipt_s=time.perf_counter()-merged)
 
 def probe(p):
     return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',p]))['streams']
@@ -87,7 +91,14 @@ def encode(folder,key,size,n,fps,wav,hq):
     print(out,sha(out))
     return out
 
-if __name__=='__main__':
-    plate,out,idx,w,h,key=sys.argv[1:]
+def request(args):
+    plate,out,idx,w,h,key=args
     bg=cv.imread(str(ROOT/CFG['background']/f'{int(idx):04}.webp'))
-    compose(Path(plate),Path(out),bg,(int(w),int(h)),key)
+    return compose(Path(plate),Path(out),bg,(int(w),int(h)),key)
+
+if __name__=='__main__':
+    if sys.argv[1:]==['--stream']:
+        for line in sys.stdin:
+            print(json.dumps(request(json.loads(line))),flush=True)
+    else:
+        print(json.dumps(request(sys.argv[1:])))

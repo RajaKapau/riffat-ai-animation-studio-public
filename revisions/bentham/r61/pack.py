@@ -13,7 +13,7 @@ def copy(p,name):
     dest.parent.mkdir(parents=True,exist_ok=True)
     shutil.copyfile(p,dest)
 for name in ['PRODUCTION_CONFIG.json','README.md','ASSET_CREDITS.md','QC_REPORT.md','run',
-             'scripts/setup.sh','scripts/requirements.txt','scripts/worker.py','scripts/media.py','scripts/run.py',
+             'scripts/setup.sh','scripts/requirements.txt','scripts/worker.py','scripts/performance.py','scripts/media.py','scripts/run.py',
              'presets/profiles.json','evidence/native.json']:
     copy(here/name,name)
 copy(here.parent/'r54e1/evidence/score.csv','presets/score.csv')
@@ -21,7 +21,7 @@ copy(here.parent/'r54e2/evidence/reflection.csv','presets/reflection.csv')
 v3=json.loads((here.parent/'r54e2/profiles.json').read_text())['V3']
 (h/'presets/V3.json').write_text(json.dumps(v3,indent=2)+'\n')
 files=sorted(p for p in h.rglob('*') if p.is_file())
-assert len(files)==619,len(files)
+assert len(files)==620,len(files)
 assert len(list((h/'assets/MG-B').glob('*.webp')))==575
 inventory={str(p.relative_to(h)):dict(bytes=p.stat().st_size,sha256=sha(p)) for p in files}
 deps=dict(system=['Linux x86_64','Python 3.10-3.12','Blender 4.3.2 Cycles, OpenImageDenoise',

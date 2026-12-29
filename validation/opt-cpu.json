@@ -1,0 +1,132 @@
+{
+  "cube": {
+    "persistent_off": {
+      "blender": "4.3.2",
+      "frames": [
+        {
+          "frame": 1,
+          "evaluation_s": 0.002958,
+          "render_png_s": 0.670506,
+          "vertices": 24,
+          "geometry": "a6e7935c45599941e45e4327b240e3f3f6d1cd83192cd18f80caadeca42c368b",
+          "pose": "bb42eadbd7286e2fb92ed672f68eccbd2d06271809799d997026ab97907eeb5a",
+          "material": "8bb12f73afcd95a21179f1c6d621926391bbfc0ff82bf62e9dcb99cc8145ea2b"
+        },
+        {
+          "frame": 2,
+          "evaluation_s": 0.000137,
+          "render_png_s": 0.032122,
+          "vertices": 24,
+          "geometry": "a6e7935c45599941e45e4327b240e3f3f6d1cd83192cd18f80caadeca42c368b",
+          "pose": "70bd8a8a9c6bffa8c444a9673943950369818ddc744b7d8f8b8bdd70661c8e28",
+          "material": "8bb12f73afcd95a21179f1c6d621926391bbfc0ff82bf62e9dcb99cc8145ea2b"
+        }
+      ],
+      "peak_rss_mib": 243.57421875
+    },
+    "persistent_on": {
+      "blender": "4.3.2",
+      "frames": [
+        {
+          "frame": 1,
+          "evaluation_s": 0.001534,
+          "render_png_s": 0.458715,
+          "vertices": 24,
+          "max_pixel_delta": 0,
+          "matches_baseline": true
+        },
+        {
+          "frame": 2,
+          "evaluation_s": 0.000355,
+          "render_png_s": 0.025206,
+          "vertices": 24,
+          "max_pixel_delta": 0,
+          "matches_baseline": true
+        }
+      ],
+      "peak_rss_mib": 231.85546875
+    }
+  },
+  "cloth_hair": {
+    "persistent_off": {
+      "blender": "4.3.2",
+      "frames": [
+        {
+          "frame": 1,
+          "evaluation_s": 0.021831,
+          "render_png_s": 0.488713,
+          "vertices": 4225,
+          "geometry": "18c8fde1b9034fb5155c0acff251c034d84d724124135e9f91bd3699c80c9cb1",
+          "pose": "f029f331fa98a1dd834eb86b80d676936bf6be17c133b378182774944921adec",
+          "material": "6f58659ab97a9cb9b873563ffd0d5c157cc12b156d589eb048ab23197a1f56c7"
+        },
+        {
+          "frame": 2,
+          "evaluation_s": 0.11233,
+          "render_png_s": 0.135895,
+          "vertices": 4225,
+          "geometry": "216e0e87380c0c59b9123a9879678f37e1709c9ee7996264be0ce43ffe1d13e2",
+          "pose": "fabedd7584f64506adff8468bbd493f99e5fd3f778dc31cb4d6493d73c191676",
+          "material": "6f58659ab97a9cb9b873563ffd0d5c157cc12b156d589eb048ab23197a1f56c7"
+        },
+        {
+          "frame": 3,
+          "evaluation_s": 0.06986,
+          "render_png_s": 0.151104,
+          "vertices": 4225,
+          "geometry": "288ca7941f75d63712727e6c47e77c89304ab7627417cabab6134109d7f42d17",
+          "pose": "7ccf185aa1abda70fd3e175c4920a802b72bee28c305b0746a37592ed01b3d06",
+          "material": "6f58659ab97a9cb9b873563ffd0d5c157cc12b156d589eb048ab23197a1f56c7"
+        },
+        {
+          "frame": 4,
+          "evaluation_s": 0.061261,
+          "render_png_s": 0.128562,
+          "vertices": 4225,
+          "geometry": "dd77138099e0032a8ec3826bf72b2c511fae0cd6fe3d92172823729497666b61",
+          "pose": "241fdac4e2777575b624452117d9d515856b8be0db9e7afd1d5931c0ed9c5d6b",
+          "material": "6f58659ab97a9cb9b873563ffd0d5c157cc12b156d589eb048ab23197a1f56c7"
+        }
+      ],
+      "peak_rss_mib": 270.15234375
+    },
+    "persistent_on": {
+      "blender": "4.3.2",
+      "frames": [
+        {
+          "frame": 1,
+          "evaluation_s": 0.025471,
+          "render_png_s": 0.636404,
+          "vertices": 4225,
+          "max_pixel_delta": 0,
+          "matches_baseline": true
+        },
+        {
+          "frame": 2,
+          "evaluation_s": 0.171565,
+          "render_png_s": 0.161886,
+          "vertices": 4225,
+          "max_pixel_delta": 0,
+          "matches_baseline": true
+        },
+        {
+          "frame": 3,
+          "evaluation_s": 0.227847,
+          "render_png_s": 0.099234,
+          "vertices": 4225,
+          "max_pixel_delta": 0,
+          "matches_baseline": true
+        },
+        {
+          "frame": 4,
+          "evaluation_s": 0.181434,
+          "render_png_s": 0.110212,
+          "vertices": 4225,
+          "max_pixel_delta": 0,
+          "matches_baseline": true
+        }
+      ],
+      "peak_rss_mib": 279.41796875
+    }
+  }
+}
