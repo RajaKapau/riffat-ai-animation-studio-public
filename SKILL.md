@@ -14,3 +14,7 @@ description: Menjalankan dan memeriksa pipeline Blender Riffat dengan aset ekste
 ## Pengembangan publik
 
 Gunakan hanya [RajaKapau/riffat-ai-animation-studio-public](https://github.com/RajaKapau/riffat-ai-animation-studio-public) dengan basis main. Simpan kode reusable, skill, preset, tes, dokumentasi dan pengetahuan di sini. Repositori terdahulu adalah arsip baca-saja. Pisahkan aset eksternal dan rahasia. Utamakan efisiensi render dan utilisasi GPU dengan biaya lebih rendah tanpa mengurangi kualitas visual V3.
+
+## Efisiensi produksi
+
+Baca knowledge/PERFORMANCE.md sebelum optimasi. Gunakan inventory dan timing per tahap, ukur frame dingin terpisah, verifikasi cache sebelum resume dan pertahankan kunci visual. Jalankan fixture CPU sebelum meminta sesi GPU. Pilih konfigurasi berdasarkan biaya, waktu dan kesetaraan visual.

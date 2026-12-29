@@ -41,5 +41,12 @@
   "branch": "main",
   "development": "public-first",
   "license": "GPL-3.0-only",
+  "optimization": {
+    "scope": "OPT-01–05",
+    "evidence": "validation/opt-cpu.json",
+    "audit": "knowledge/PERFORMANCE.md",
+    "gpu_validation": "pending approval",
+    "production_speedup": null
+  },
   "priority": "Render efficiency, GPU utilization and cost at constant visual quality"
 }

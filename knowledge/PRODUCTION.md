@@ -20,3 +20,5 @@ Estimasi ini belum dicocokkan dengan tagihan atau log instance. Angka VRAM beras
 - Risiko residual lengan pada 28 frame dan strain F351 diwarisi. Periksa F204–212, F319–328 dan F454–466 saat memvalidasi perubahan. Tinjau perubahan terhadap hasil yang disetujui sebelum mengubah fisika.
 
 README dan QC di direktori r61 merekam tahap praproduksi. STATUS.json dan catatan ini memuat keputusan sesudah produksi.
+
+Lihat [audit OPT-01–05](PERFORMANCE.md) untuk bukti CPU sintetis dan protokol GPU. Baseline artistik tetap V3. Paket lama tidak memuat runner baru.
