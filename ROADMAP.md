@@ -1,5 +1,5 @@
-# Prioritas
+# OPT-01–08 ditutup atas persetujuan pemilik
 
-1. Kurangi biaya render tanpa menurunkan kualitas visual Bentham Final V3.
-2. Profilkan utilisasi GPU yang rendah. Ukur durasi pemuatan scene, evaluasi CPU, kernel, denoise, baca/tulis PNG, komposit dan encoding pada frame sebanding. Uji dugaan hambatan CPU sebelum optimasi.
-3. Pertahankan regresi dan pisahkan preset karakter baru dari algoritme umum. Perubahan visual memerlukan keputusan pemilik.
+Engineering PASS. CPU Validation PASS. GPU Validation DEFERRED / NOT TESTED. Production Performance Improvement UNVERIFIED.
+
+OPT-06 dan validasi GPU khusus OPT-07 dilewati. Prioritas berikutnya adalah evaluasi hasil produksi pertama dan penerimaan proyek baru. Pertahankan V3 High sebagai fallback dan gunakan [metrik produksi](knowledge/PERFORMANCE.md) dari frame yang diperlukan.

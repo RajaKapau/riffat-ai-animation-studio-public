@@ -28,3 +28,9 @@ Pengujian memisahkan impor tiap revisi, memakai data ukur yang disertakan dan me
 - [Rencana kerja](ROADMAP.md), [lisensi](LICENSE) dan [dependensi](THIRD_PARTY_NOTICES.md)
 
 Kode asli proyek menggunakan GPL-3.0-only. Hak atas model, musik, gerakan, tekstur dan video tetap terpisah.
+
+## OPT-01–08 ditutup
+
+Engineering PASS. CPU Validation PASS. GPU Validation DEFERRED / NOT TESTED. Production Performance Improvement UNVERIFIED.
+
+Default dan fallback Bentham Final V3 memakai Blender 4.3.2, OptiX High 128 sampel maksimum, persistent data aktif, thread scene dan komposit per frame. Optimasi eksperimental memerlukan pilihan eksplisit. Untuk proyek baru, sesuaikan rig dan aset berizin. Gunakan [pengukuran ringan](knowledge/PERFORMANCE.md) dari frame produksi tanpa benchmark tambahan berbayar kecuali disetujui.

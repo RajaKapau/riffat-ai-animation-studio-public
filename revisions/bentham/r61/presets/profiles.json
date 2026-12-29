@@ -1,5 +1,5 @@
 {
   "standard": {"samples":64, "minimum":8, "threshold":0.026},
-  "high": {"samples":128, "minimum":12, "threshold":0.018},
+  "high": {"role":"production-default-and-fallback", "samples":128, "minimum":12, "threshold":0.018},
   "ultra": {"samples":256, "minimum":16, "threshold":0.012}
 }

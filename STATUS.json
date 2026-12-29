@@ -41,5 +41,18 @@
   "branch": "main",
   "development": "public-first",
   "license": "GPL-3.0-only",
-  "priority": "Render efficiency, GPU utilization and cost at constant visual quality"
+  "optimization": {
+    "scope": "OPT-01–08",
+    "status": "CLOSED",
+    "engineering": "PASS",
+    "cpu_validation": "PASS",
+    "production_performance_improvement": "UNVERIFIED",
+    "default_and_fallback": "Bentham Final V3 High OptiX",
+    "measurement": "required production frames only",
+    "evidence": "validation/opt-cpu.json",
+    "audit": "knowledge/PERFORMANCE.md",
+    "gpu_validation": "DEFERRED / NOT TESTED",
+    "production_speedup": null
+  },
+  "priority": "Evaluate first production and prepare next project"
 }

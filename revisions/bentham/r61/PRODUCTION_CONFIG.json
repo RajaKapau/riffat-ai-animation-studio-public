@@ -3,6 +3,7 @@
   "checkpoint":"R6.1",
   "blender":"4.3.2", "engine":"CYCLES", "devices":["OPTIX","CUDA"],
   "default":"high", "width":1080, "height":1920, "fps":30, "frames":575,
+  "performance":{"threads":null,"persistent":true,"reuse_media":false,"device":"optix"},
   "benchmark":[16,110,334,351,490,503],
   "audio":"waw 2.wav", "background":"assets/MG-B",
   "look":"V3 Cinematic Luxury", "lighting":"L02 V3", "color":"AgX High Contrast +0.18 EV",
