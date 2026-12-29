@@ -7,3 +7,7 @@ OPT-06 dan validasi GPU khusus OPT-07 dilewati. Prioritas berikutnya adalah eval
 ## DEV-01 dan DEV-02 selesai pada tahap engineering
 
 Validasi CPU sintetis lulus. Kedua fitur opsional. Berikutnya tunggu brief produksi baru untuk pemetaan karakter, tinjauan visual dan keputusan artistik. Pengujian GPU OPT tetap ditunda. Penyuntingan PMX berbasis referensi, VMD khusus, video ke motion, collision rok lanjutan, rambut per helai dan grafis lanjutan menunggu kebutuhan proyek.
+
+## DEV-02.1
+
+Skala 1–10 lulus QC sintetis. DEV-01 disetujui dan ditutup. Validasi visual A7, B8, C9 dan D10 terblokir sampai paket resmi Bentham tersedia. Pertahankan default dan tunggu keputusan artistik sebelum pengembangan berikutnya.

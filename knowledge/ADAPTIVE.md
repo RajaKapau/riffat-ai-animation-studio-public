@@ -1,6 +1,6 @@
 # DEV-02 · Dinamika elastis dan integrasi DEV-01
 
-Kedua fitur di [revisions/universal](../revisions/universal) bersifat eksperimental dan nonaktif secara default. Bentham Final V3 tetap disetujui dengan konfigurasi lamanya. Hasil di sini hanya untuk fixture sintetis. Belum ada uji langsung pada Bentham, validasi GPU atau persetujuan artistik untuk perubahan ini.
+Kedua fitur di [revisions/universal](../revisions/universal) bersifat eksperimental dan nonaktif secara default. Bentham Final V3 tetap disetujui dengan konfigurasi lamanya. Hasil di sini hanya untuk fixture sintetis. DEV-01 telah disetujui dan ditutup. Kandidat B dalam laporan ini menjadi Level 3 pada [DEV-02.1](FLEXIBILITY.md). Validasi visual Bentham, GPU dan persetujuan artistik fleksibilitas masih tertunda.
 
 ## Pilihan teknik
 
@@ -29,7 +29,7 @@ cfg = json.loads((module/'capabilities.json').read_text())
 obj = bpy.context.active_object
 scene = bpy.context.scene
 cfg['elastic'].update(enabled=True, centers=centers_local)
-cfg['elastic']['parameters'].update(radius=1.35*R, max_displacement=.14*R)
+cfg['elastic']['parameters'].update(elastic_flexibility=3, reference_radius=R)
 # Untuk DEV-01 tambahkan slot dan face yang sudah diperiksa.
 # cfg['surface'].update(enabled=True, materials=rules)
 candidate, audit = prepare(obj, cfg, carrier=obj,
@@ -41,7 +41,7 @@ Untuk satu tulang, gunakan `carrier=armature, bone=nama_tulang`. Untuk DEV-01 sa
 
 ### Parameter
 
-[elastic.json](../revisions/universal/elastic.json) memuat nilai unit fixture untuk A. B menimpa `translation` menjadi 0,28 dan `rotation` menjadi 0,23 di capabilities.json. Keduanya merupakan pengali inersia. `mass` positif, `stiffness` dan `damping` masing-masing tiga koefisien positif dalam unit massa/detik² dan massa/detik. `coupling` di antara −0,5 dan 1. `substeps` baku 8. `radius` dan `max_displacement` mengikuti unit koordinat lokal. `falloff` minimal 2. `max_strain` dan `volume_tolerance` adalah fraksi. Setiap entri `planes` berisi [nx, ny, nz, d] dengan normal satuan dan syarat n·x ≥ d. Seluruh mesh awal harus berada di sisi aman.
+[elastic.json](../revisions/universal/elastic.json) memuat nilai unit fixture untuk A. Level 3 (B lama) menimpa `translation` menjadi 0,28 dan `rotation` menjadi 0,23 melalui flexibility.json. Keduanya merupakan pengali inersia. `mass` positif, `stiffness` dan `damping` masing-masing tiga koefisien positif dalam unit massa/detik² dan massa/detik. `coupling` di antara −0,5 dan 1. `substeps` baku 8. `radius` dan `max_displacement` mengikuti unit koordinat lokal. `falloff` minimal 2. `max_strain` dan `volume_tolerance` adalah fraksi. Setiap entri `planes` berisi [nx, ny, nz, d] dengan normal satuan dan syarat n·x ≥ d. Seluruh mesh awal harus berada di sisi aman.
 
 ## Hasil pemilihan
 

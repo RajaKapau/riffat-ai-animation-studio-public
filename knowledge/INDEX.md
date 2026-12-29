@@ -9,6 +9,7 @@ Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
 | Buka paket berizin dan verifikasi sumber | [Pemulihan](RECOVERY.md) |
 | Diagnosis permukaan dan pantulan | [DEV-01](SURFACE.md) |
 | Respons elastis, integrasi dan bukti CPU | [DEV-02](ADAPTIVE.md) |
+| Fleksibilitas 1–10 dan QC kandidat | [DEV-02.1](FLEXIBILITY.md) |
 | Audit dan pengukuran produksi | [OPT-01–08](PERFORMANCE.md) |
 | Siapkan RTX, benchmark, resume atau mux | [Runner](../revisions/bentham/r61/README.md) |
 | Bangun ulang paket | [Resep](../revisions/bentham/r61/REBUILD.md) |

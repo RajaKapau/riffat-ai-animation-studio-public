@@ -37,4 +37,4 @@ Default dan fallback Bentham Final V3 memakai Blender 4.3.2, OptiX High 128 samp
 
 ## Modul eksperimental untuk proyek baru
 
-[DEV-01](knowledge/SURFACE.md) memeriksa diskontinuitas normal dan membatasi koreksi ke face yang dipilih. [DEV-02](knowledge/ADAPTIVE.md) membuat koreksi elastis lokal dari gerak utama. Keduanya dapat digunakan terpisah atau bersama pada salinan scene. [Preset](revisions/universal/capabilities.json) menonaktifkan keduanya. Pengujian sintetis CPU lulus. Bentham, GPU dan persetujuan artistik fitur baru belum diverifikasi.
+[DEV-01](knowledge/SURFACE.md) memeriksa diskontinuitas normal dan membatasi koreksi ke face yang dipilih. [DEV-02](knowledge/ADAPTIVE.md) membuat koreksi elastis lokal dari gerak utama. Keduanya dapat digunakan terpisah atau bersama pada salinan scene. [Preset](revisions/universal/capabilities.json) menonaktifkan keduanya. Pengujian sintetis CPU lulus. DEV-01 disetujui owner dan ditutup. [Skala DEV-02.1](knowledge/FLEXIBILITY.md) menyediakan level 1–10. Level 3 mempertahankan perilaku B sebelumnya. Validasi visual Bentham terblokir tanpa paket V3. Validasi GPU dan persetujuan artistik skala masih tertunda.

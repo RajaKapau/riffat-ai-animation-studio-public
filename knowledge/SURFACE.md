@@ -1,6 +1,6 @@
 # DEV-01 · Integritas pantulan
 
-Owner melaporkan pola persegi pada kain ungu V3 dan ingin mempertahankan kilap. Aset produksi tidak tersedia. Satu mekanisme yang bisa menghasilkan pola serupa berhasil diisolasi pada fixture sintetis. Penyebab pada V3, validasi GPU dan persetujuan artistik perbaikan masih terbuka.
+Owner melaporkan pola persegi pada kain ungu V3 dan ingin mempertahankan kilap. Aset produksi tidak tersedia. Satu mekanisme yang bisa menghasilkan pola serupa berhasil diisolasi pada fixture sintetis. Owner menyetujui dan menutup DEV-01. Penyebab pada V3 dan validasi GPU belum diverifikasi langsung.
 
 ## Cara menggunakan pada karakter baru
 

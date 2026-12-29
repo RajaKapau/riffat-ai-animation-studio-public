@@ -1,4 +1,4 @@
 {
   "surface": {"enabled": false, "materials": {}},
-  "elastic": {"enabled": false, "centers": [], "parameters": {"translation": 0.28, "rotation": 0.23}}
+  "elastic": {"enabled": false, "centers": [], "anchor_group": null, "parameters": {"elastic_flexibility": 3}}
 }

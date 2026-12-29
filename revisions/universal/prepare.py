@@ -17,7 +17,8 @@ def solve(folder):
         policy = json.loads((folder/'settings.json').read_text())
         centers, params = policy['centers'], policy['parameters']
         offsets = simulate(d['location'], d['rotation'], d['dt'].item(), centers, params)
-        samples = deform(d['basis'], d['triangles'], centers, offsets, params)
+        samples = deform(d['basis'], d['triangles'], centers, offsets, params,
+                         anchors=d.get('anchors'))
     np.save(folder/'bake.npy', samples, allow_pickle=False)
 
 
@@ -46,11 +47,16 @@ def prepare(obj, profile, *, python=None, carrier=None, bone=None, frames=None):
         pos, rot = capture(scene, carrier, frames, bone)
         obj.data.calc_loop_triangles()
         tri = np.array([tuple(f.vertices) for f in obj.data.loop_triangles])
+        extra = {}
+        if elastic.get('anchor_group') is not None:
+            group = obj.vertex_groups[elastic['anchor_group']].index
+            extra['anchors'] = np.array([next((g.weight for g in v.groups if g.group == group), 0.)
+                                         for v in obj.data.vertices])
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
             (folder/'settings.json').write_text(json.dumps(elastic, allow_nan=False))
             np.savez(folder/'capture.npz', basis=basis(obj), triangles=tri, location=pos,
-                     rotation=rot, dt=scene.render.fps_base / scene.render.fps)
+                     rotation=rot, dt=scene.render.fps_base / scene.render.fps, **extra)
             env = {k:v for k,v in os.environ.items() if k not in ('PYTHONPATH','PYTHONHOME')}
             subprocess.run([python, HERE/'prepare.py', folder], check=True, env=env)
             samples = np.load(folder/'bake.npy', allow_pickle=False)

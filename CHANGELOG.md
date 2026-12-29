@@ -1,5 +1,9 @@
 # Perubahan
 
+## DEV-02.1
+
+Tambah elastic_flexibility 1–10, skala lokal, grup penambat opsional dan QC gerak serta bake. Level 3 mempertahankan kandidat B. DEV-01 disetujui dan ditutup. Validasi visual Bentham memerlukan paket asli.
+
 ## DEV-01 dan DEV-02
 
 Tambahkan audit normal per material, koreksi lokal, respons inersia tiga sumbu, batas deformasi dan bake pada salinan Blender. Keduanya opsional. Fixture sintetis, metrik dan petunjuk reproduksi tersedia di knowledge/SURFACE.md dan knowledge/ADAPTIVE.md. Baseline V3 tetap sama.

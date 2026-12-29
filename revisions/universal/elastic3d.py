@@ -16,6 +16,17 @@ from scipy.sparse.csgraph import connected_components
 
 HERE = Path(__file__).resolve().parent
 PRESET = json.loads((HERE / 'elastic.json').read_text())
+LEVELS = json.loads((HERE / 'flexibility.json').read_text())
+
+
+def _level(config):
+    # Missing key means legacy raw parameters, including the historical A preset.
+    if 'elastic_flexibility' not in config:
+        return {}
+    level = config['elastic_flexibility']
+    if type(level) is not int or not 1 <= level <= 10:
+        raise ValueError('elastic_flexibility must be an integer from 1 to 10')
+    return LEVELS[str(level)]
 
 
 def _load_volume():
@@ -44,10 +55,24 @@ def _points(data, name):
 
 
 def _settings(config):
-    unknown = set(config).difference(PRESET)
+    unknown = set(config).difference(PRESET, ('elastic_flexibility', 'reference_radius'))
     if unknown:
         raise ValueError(f'unknown parameters {unknown}')
-    c = {**PRESET, **config}
+    # Absolute overrides remain hard constraints for a specific character.
+    scale = config.get('reference_radius', 1.)
+    if type(scale) not in (float, int) or not np.isfinite(scale) or scale <= 0:
+        raise ValueError('reference_radius must be positive')
+    row = _level(config)
+    c = PRESET.copy()
+    if row:
+        c.update(translation=row['translation'], rotation=row['rotation'],
+                 stiffness=np.multiply(PRESET['stiffness'], row['spring']),
+                 damping=np.multiply(PRESET['damping'], row['damper']),
+                 radius=PRESET['radius'] * row['support'],
+                 max_displacement=row['travel'], max_strain=row['strain'])
+    c['radius'] *= scale
+    c['max_displacement'] *= scale
+    c.update(config)
     for k in ('stiffness', 'damping'):
         c[k] = _array(c[k], k)
         if c[k].shape != (3,) or min(c[k]) <= 0:
@@ -145,9 +170,10 @@ def _mesh(x, faces):
     return t, edges.T, normals
 
 
-def deform(vertices, faces, centers, offsets, config):
+def deform(vertices, faces, centers, offsets, config, *, anchors=None):
     """Return (F,N,3) absolute positions. Planes [nx,ny,nz,d] keep n·x >= d.
 
+    Optional anchors hold the mesh locally (0 free, 1 fixed).
     Compact support, signed-volume projection and conservative line search
     limit the additional local motion. Does not detect self-intersections.
     """
@@ -177,7 +203,21 @@ def deform(vertices, faces, centers, offsets, config):
     weights = np.maximum(0, 1-d*d)**c['falloff']
     if np.any(weights.max(0) == 0):
         raise ValueError('control has no vertex in range')
-    weights /= np.maximum(1, weights.sum(1, keepdims=True))
+    total = weights.sum(1, keepdims=True)
+    if config.get('elastic_flexibility', 3) > 3:
+        # Smooth union instead of a crease where neighboring supports overlap.
+        coverage = 1 - np.prod(1 - weights, axis=1, keepdims=True)
+        weights *= coverage / np.maximum(total, np.finfo(float).tiny)
+    else:
+        weights /= np.maximum(1, total)
+    if anchors is not None:
+        pin = _array(anchors, 'anchors')
+        if pin.shape != (len(x),) or np.any((pin < 0) | (pin > 1)):
+            raise ValueError('one anchor strength in [0,1] per vertex')
+        resistance = _level(config).get('pin_resistance', 1.)
+        weights *= ((1 - pin) / (1 + (resistance - 1) * pin))[:, None]
+        if np.any(weights.max(0) == 0):
+            raise ValueError('control fully pinned')
     # D3's radial volume solve generalized to a compact, area-normal
     # correction. The ring leaves the peak driver and support boundary alone.
     vertex_normal = np.zeros_like(x)
