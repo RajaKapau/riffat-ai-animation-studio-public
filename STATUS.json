@@ -82,5 +82,22 @@
     "gpu_validation": "DEFERRED / NOT TESTED",
     "artistic_approval": "DEV-01 APPROVED / DEV-02.1 DEFERRED TO PRODUCTION 002"
   },
-  "priority": "READY FOR PRODUCTION 002 INPUT / ACTIVE DEVELOPMENT STOPPED"
+  "production_002": {
+    "character": "Gratia",
+    "phase": "P2.1",
+    "status": "PARTIAL / MODEL TRANSFER BLOCKED",
+    "game_identity": "UNCONFIRMED",
+    "model_audit": "NOT STARTED",
+    "shader_reference": "PaoloESAN/gacha-setup v3.9.6 official release",
+    "profiles": "revisions/dual/profiles.json",
+    "headless_cpu": "PASS ON SYNTHETIC SWATCHES ONLY",
+    "evidence": "validation/p21-probe.json",
+    "notes": "knowledge/GRATIA.md",
+    "character_renders": 0,
+    "game_accuracy": "UNVERIFIED",
+    "temporal_validation": "NOT TESTED",
+    "engine_selected": null,
+    "artistic_approval": "PENDING"
+  },
+  "priority": "Production 002 Gratia / verify model before static shader evaluation"
 }

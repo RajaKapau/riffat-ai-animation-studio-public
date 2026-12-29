@@ -4,6 +4,7 @@ Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
 
 | Tugas | Dokumen atau entri |
 |---|---|
+| Production 002, shader statis dan batas uji | [Gratia P2.1](GRATIA.md) |
 | Hasil produksi dan masalah terbuka | [Baseline V3](PRODUCTION.md) |
 | Pilih modul atau profil | [Arsitektur](ARCHITECTURE.md) |
 | Buka paket berizin dan verifikasi sumber | [Pemulihan](RECOVERY.md) |

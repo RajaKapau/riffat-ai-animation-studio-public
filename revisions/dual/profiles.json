@@ -1,0 +1,4 @@
+{
+  "A": {"render_engine": "eevee", "visual_profile": "game_specific", "shader_variant": "native"},
+  "B": {"render_engine": "cycles", "visual_profile": "game_specific", "shader_variant": "enhanced"}
+}

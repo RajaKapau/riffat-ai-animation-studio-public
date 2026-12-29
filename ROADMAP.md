@@ -2,7 +2,7 @@
 
 Engineering PASS. CPU Validation PASS. GPU Validation DEFERRED / NOT TESTED. Production Performance Improvement UNVERIFIED.
 
-OPT-06 dan validasi GPU khusus OPT-07 dilewati. Prioritas berikutnya adalah penerimaan input Production 002. Pertahankan V3 High sebagai fallback dan gunakan [metrik produksi](knowledge/PERFORMANCE.md) dari frame yang diperlukan.
+OPT-06 dan validasi GPU khusus OPT-07 dilewati. Brief Production 002 sudah diterima. Pertahankan V3 High sebagai fallback dan gunakan [metrik produksi](knowledge/PERFORMANCE.md) dari frame yang diperlukan.
 
 ## DEV-01 dan DEV-02 selesai pada tahap engineering
 
@@ -12,6 +12,10 @@ Validasi CPU sintetis lulus. Kedua fitur opsional. Berikutnya tunggu brief produ
 
 **NOT ACHIEVED — DEFERRED TO PRODUCTION 002**
 
-Owner menerima engineering DEV-02.1 setelah menilai A7–D10. Fleksibilitas numerik meningkat, tetapi efek visual yang diharapkan belum tercapai. Bentham selesai. DEV-01 tetap ditutup. Pengembangan aktif dihentikan sampai input Production 002 diterima.
+Owner menerima engineering DEV-02.1 setelah menilai A7–D10. Fleksibilitas numerik meningkat, tetapi efek visual yang diharapkan belum tercapai. Bentham selesai. DEV-01 tetap ditutup. Pengembangan elastisitas menunggu motion final Production 002.
 
 Level 9 dan 10 hanya kandidat untuk karakter baru. Belum ada level terpilih. Seluruh level 1–10 tetap opt-in. Selama Production 002, prioritaskan evaluasi arah deformasi saat momentum berubah dan distribusi elastisitas dari penggerak lokal ke permukaan sekitar. Periksa respons antarsumbu, jeda pemulihan, penambat dan kontak kostum sebelum mempertimbangkan kenaikan amplitudo.
+
+## Production 002 · Gratia · P2.1
+
+[Uji engine sintetis](knowledge/GRATIA.md) selesai. Transfer model masih terhambat. Audit PMX, lisensi dan identitas game mendahului pemetaan shader. Berikutnya evaluasi pose statis pada tiga framing yang sama untuk A dan B. Belum ada rekomendasi atau engine terpilih. Jangan memulai motion atau deformasi pada tahap ini.

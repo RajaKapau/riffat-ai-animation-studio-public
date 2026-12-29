@@ -1,0 +1,131 @@
+{
+  "scope": "Synthetic material swatches only. No PMX or production benchmark.",
+  "resolution": [
+    384,
+    192
+  ],
+  "samples": 4,
+  "threads": 4,
+  "software_egl": true,
+  "cache": "primed by setup and diagnostic runs",
+  "matching_controls": true,
+  "matching_texture_bytes": true,
+  "results": {
+    "A": {
+      "dev01_jump_faces": 0,
+      "controls": "809e2590c1b17425d69e3f349382bd3c0d6a77040b1ff804800522b8b285a8dd",
+      "version": "5.2.6 LTS",
+      "engine": "BLENDER_EEVEE",
+      "render_seconds": 6.755,
+      "peak_process_rss_kib": 1867132,
+      "swatches": {
+        "skin": [
+          204.4,
+          145.4,
+          113.4,
+          255.0
+        ],
+        "face": [
+          201.7,
+          141.4,
+          109.1,
+          255.0
+        ],
+        "hair": [
+          76.8,
+          115.4,
+          139.6,
+          255.0
+        ],
+        "pupil": [
+          109.0,
+          155.3,
+          171.1,
+          255.0
+        ],
+        "cornea": [
+          194.0,
+          194.0,
+          194.0,
+          255.0
+        ],
+        "fabric": [
+          94.3,
+          131.9,
+          156.2,
+          255.0
+        ],
+        "silk": [
+          89.5,
+          120.1,
+          140.6,
+          255.0
+        ],
+        "metal": [
+          75.9,
+          88.9,
+          97.4,
+          255.0
+        ]
+      }
+    },
+    "B": {
+      "dev01_jump_faces": 0,
+      "controls": "809e2590c1b17425d69e3f349382bd3c0d6a77040b1ff804800522b8b285a8dd",
+      "version": "5.2.6 LTS",
+      "engine": "CYCLES",
+      "render_seconds": 0.576,
+      "peak_process_rss_kib": 392392,
+      "swatches": {
+        "skin": [
+          184.7,
+          118.6,
+          87.5,
+          255.0
+        ],
+        "face": [
+          184.9,
+          118.8,
+          87.7,
+          255.0
+        ],
+        "hair": [
+          100.7,
+          137.8,
+          176.8,
+          255.0
+        ],
+        "pupil": [
+          67.5,
+          119.3,
+          165.8,
+          255.0
+        ],
+        "cornea": [
+          168.5,
+          171.9,
+          177.5,
+          255.0
+        ],
+        "fabric": [
+          66.8,
+          114.1,
+          157.4,
+          255.0
+        ],
+        "silk": [
+          68.3,
+          111.4,
+          152.2,
+          255.0
+        ],
+        "metal": [
+          41.0,
+          75.9,
+          105.6,
+          255.0
+        ]
+      }
+    }
+  }
+}

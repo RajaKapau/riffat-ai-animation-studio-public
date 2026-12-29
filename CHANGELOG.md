@@ -1,5 +1,9 @@
 # Perubahan
 
+## P2.1 · integrasi parsial
+
+Tambahkan dua profil terisolasi, pemetaan material statis, pemeriksaan kesetaraan dan uji headless Blender 5.2.6. Eevee dengan Gacha Setup 3.9.6 serta Cycles dengan graf Riffat berhasil merender sampel sintetis. Audit Gratia dan gambar karakter masih menunggu transfer model. Default produksi tetap sama.
+
 ## DEV-02.1
 
 Tambah elastic_flexibility 1–10, skala lokal, grup penambat opsional dan QC gerak serta bake. Level 3 mempertahankan kandidat B. DEV-01 disetujui dan ditutup. Paket Bentham V3 terverifikasi. Tambah opsi deformasi setelah skinning dan bukti CPU A7–D10 pada F031–150. Persilangan kostum masih terukur. Integrasi ke main selesai. Owner menerima engineering DEV-02.1 setelah menilai A7–D10. Fleksibilitas numerik meningkat, tetapi efek visual yang diharapkan belum tercapai. Target artistik berstatus NOT ACHIEVED — DEFERRED TO PRODUCTION 002. Level 9 dan 10 hanya kandidat untuk karakter baru. Belum ada level terpilih. Seluruh level 1–10 tetap opt-in.
