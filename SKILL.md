@@ -28,3 +28,5 @@ Owner menerima engineering DEV-02.1 setelah menilai A7–D10. Fleksibilitas nume
 ## Production 002 · shader statis
 
 Baca knowledge/GRATIA.md. Verifikasi hak, sumber game, UV dan kanal tekstur sebelum memetakan slot. Gunakan revisions/dual/profiles.json secara eksplisit pada dua salinan pose yang sama. Bandingkan fingerprint, tekstur dan pencahayaan. Jalankan DEV-01 sebagai diagnosis. Pisahkan hasil sampel, karakter, GPU dan validasi temporal. Jangan gunakan Workbench sebagai bukti Eevee. Pertahankan Bentham, tunda elastisitas hingga motion final dan tunggu persetujuan artistik sebelum memilih engine.
+
+Untuk kelanjutan Gratia baca knowledge/NEWYEAR67.md. Gunakan NewYear67 karya ⑨依くん dengan proyeksi vertikal dan jam sumber 0–239 pada 30 fps. Paket Aileen_71 sudah diarsipkan. Pertahankan atlas wajah terverifikasi dan slot FX tersembunyi. Tunggu persetujuan artistik shader sebelum retarget, uji deformasi atau produksi animasi. Tidak ada redistribusi aset. Jangan mengasumsikan hak komersial.

@@ -4,7 +4,8 @@ from pathlib import Path
 
 PROFILES = json.loads(Path(__file__).with_name('profiles.json').read_text())
 ROLES = {'skin': 'skin', 'face': 'face', 'hair': 'hair', 'pupil': 'pupil',
-         'cornea': 'cornea', 'fabric': 'body', 'silk': 'body', 'metal': 'body'}
+         'cornea': 'cornea', 'irisring': 'irisring', 'lashshadow': 'lashshadow',
+         'fabric': 'body', 'silk': 'body', 'metal': 'body'}
 
 
 def engine(profile):

@@ -1,8 +1,12 @@
 # Perubahan
 
-## P2.1 · integrasi parsial
+## P2.1 · Gratia dan audit Tahun Baru 2027
 
-Tambahkan dua profil terisolasi, pemetaan material statis, pemeriksaan kesetaraan dan uji headless Blender 5.2.6. Eevee dengan Gacha Setup 3.9.6 serta Cycles dengan graf Riffat berhasil merender sampel sintetis. Audit Gratia dan gambar karakter masih menunggu transfer model. Default produksi tetap sama.
+Pulihkan UV wajah kedua dengan verifikasi posisi dan UV0. Tambahkan peran cincin iris dan bayangan bulu mata serta perbarui kornea Cycles. Catat perbandingan statis CPU dan rencana interaksi properti. NewYear67 menggantikan input sebelumnya. Belum ada integrasi motion atau perubahan default.
+
+## P2.1 · checkpoint sintetis
+
+Tambahkan dua profil terisolasi, pemetaan material statis, pemeriksaan kesetaraan dan uji headless Blender 5.2.6. Eevee dengan Gacha Setup 3.9.6 serta Cycles dengan graf Riffat berhasil merender sampel sintetis. Default produksi tetap sama.
 
 ## DEV-02.1
 

@@ -11,7 +11,9 @@ import bpy
 from mathutils import Vector
 from PIL import Image, ImageStat
 from controls import fingerprint
-from pairing import apply, PROFILES, ROLES
+from pairing import apply, PROFILES
+
+ROLES = ("skin", "face", "hair", "pupil", "cornea", "fabric", "silk", "metal")
 
 
 def sphere(radius, location):
@@ -114,7 +116,7 @@ def main():
             values['Silk Strength 1'] = .65
         if role == 'pupil':
             values['Parallax Strength'] = .05
-        name = 'MI_Test_'+ROLES[role].title()+'01_'+str(i)
+        name = 'MI_Test_'+('Body' if role in ('fabric', 'silk', 'metal') else role.title())+'01_'+str(i)
         jobs.append((obj, 0, role, name, dict(textures=textures, scalars=values, colors={})))
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'universal'))
     from surface_integrity import inspect_mesh

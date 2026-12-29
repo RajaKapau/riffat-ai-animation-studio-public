@@ -73,6 +73,17 @@ def shade(mat, role, mi):
                                mul(shift, dot(strand, eye)), 0.).outputs[0])
     tex = sample('BaseMap', uv)
     base, opacity = tex[0], tex[1]
+    if role == 'lashshadow':
+        trans = new('BsdfTransparent', g.mix('MIX', opacity, (1., 1., 1., 1.), base))
+        new('OutputMaterial', trans.outputs[0])
+        g.layout()
+        return
+    if role == 'irisring':
+        bright = new('Emission', base, mul(opacity, val.get('Opacity', 1.)))
+        ring = new('AddShader', new('BsdfTransparent').outputs[0], bright.outputs[0])
+        new('OutputMaterial', ring.outputs[0])
+        g.layout()
+        return
     rough = val.get('Roughness', .55)
     metal = val.get('Metallic', 0.)
     ao = 1.
@@ -130,8 +141,8 @@ def shade(mat, role, mi):
             color = g.mix('ADD', 1., color, sample('EmissiveMap', uv)[0])
         weight = .15
     if role == 'cornea':
-        rough, weight = val.get('Light Roughness', .09), .84
-        opacity = mul(opacity, sat(add(val.get('Opacity', .14), rim)))
+        rough, weight = .11, .95
+        opacity = mul(opacity, sat(add(.055, mul(.33, rim))))
     if role == 'metal':
         weight = .83
     bs = new('BsdfPrincipled')

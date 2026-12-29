@@ -1,0 +1,58 @@
+{
+  "scope": "Gratia static CPU, 8 samples, Blender 5.2.6 LTS. Jobs overlap. Time includes PNG output. Peak RSS per process is cumulative.",
+  "source_frame": 1,
+  "samples": 8,
+  "shots": [
+    {
+      "shot": 1,
+      "resolution": [
+        675,
+        900
+      ],
+      "controls_sha256": "201ebc60e99abe2b307432e820bd9b9f07d2adde08ef093dec4b1e5912c50606",
+      "silhouette_iou": 0.999136,
+      "A": {
+        "seconds": 142.662,
+        "peak_RSS_KiB": 3152580
+      },
+      "B": {
+        "seconds": 83.65,
+        "peak_RSS_KiB": 1547960
+      }
+    },
+    {
+      "shot": 2,
+      "resolution": [
+        675,
+        900
+      ],
+      "controls_sha256": "08aeaa08d0feeca78480710c345c3a2d43cb0e7f0089a6cdf047e5a8129de17f",
+      "silhouette_iou": 0.998518,
+      "A": {
+        "seconds": 115.475,
+        "peak_RSS_KiB": 3266688
+      },
+      "B": {
+        "seconds": 74.741,
+        "peak_RSS_KiB": 1548536
+      }
+    },
+    {
+      "shot": 3,
+      "resolution": [
+        675,
+        1080
+      ],
+      "controls_sha256": "e4edd9912cffae96af81f711099bee62a5ee66a9cd684ae010c315b08aa59f59",
+      "silhouette_iou": 0.996961,
+      "A": {
+        "seconds": 47.889,
+        "peak_RSS_KiB": 3365324
+      },
+      "B": {
+        "seconds": 64.699,
+        "peak_RSS_KiB": 1654172
+      }
+    }
+  ]
+}

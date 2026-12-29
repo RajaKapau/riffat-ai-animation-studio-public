@@ -18,4 +18,4 @@ Level 9 dan 10 hanya kandidat untuk karakter baru. Belum ada level terpilih. Sel
 
 ## Production 002 · Gratia · P2.1
 
-[Uji engine sintetis](knowledge/GRATIA.md) selesai. Transfer model masih terhambat. Audit PMX, lisensi dan identitas game mendahului pemetaan shader. Berikutnya evaluasi pose statis pada tiga framing yang sama untuk A dan B. Belum ada rekomendasi atau engine terpilih. Jangan memulai motion atau deformasi pada tahap ini.
+[P2.1](knowledge/GRATIA.md) menunggu persetujuan owner atas dua kandidat statis. [Audit NewYear67](knowledge/NEWYEAR67.md) selesai. Setelah persetujuan, kalibrasi ruang karakter dan properti, tiga segmen torso, ekspresi, kamera vertikal dan kontak. Verifikasi fase gigitan serta lompatan angka sebelum render penuh. Evaluasi terpisah Level 9–10 tetap opsional.

@@ -1,20 +1,27 @@
 # Production 002 · P2.1 · Gratia
 
-**Status parsial.** Integrasi dua engine pada sampel sintetis lulus. Audit karakter dan evaluasi visual terhenti di transfer arsip. Belum ada pilihan engine atau persetujuan artistik. Bentham V3 tetap ditutup. DEV-02.1 tetap opt-in, level 9 dan 10 hanya kandidat setelah motion final tersedia.
+**P2.1 · Evaluasi statis.** Persetujuan owner belum diberikan. Lihat [audit Tahun Baru 2027](NEWYEAR67.md) untuk perencanaan berikutnya. Bentham V3 tetap ditutup. DEV-02.1 Level 9–10 menunggu persetujuan shader.
 
-## Sumber dan batas audit
+## Audit sumber Gratia
 
-Arsip Gratia MMD oleh SheepyLord dan ZIP sumber unggahan melampaui batas transfer per file 32 MiB di sesi ini. Belum ada byte PMX yang dapat diverifikasi. Gunakan potongan mentah berurutan, misalnya masing-masing 28 MiB, atau tautan sah. Jangan menjalankan skrip dalam arsip. Setelah penggabungan periksa ukuran, hash, integritas 7z, daftar path dan ketentuan pembuat sebelum ekstraksi privat ke output/storage.
+Empat bagian digabung berurutan. Panjang 101.215.108 byte dan SHA-256 97ec3e5a29ae6e717c35bd92ef163342e6c6d8eda87d2336fb7e7a31446cca4a cocok sebelum ekstraksi. Arsip memuat 168 entri termasuk direktori. PMX menyebut SheepyLord / Happy Elements K.K dan “Fair Use / MIT License”. Pernyataan ini tidak menetapkan izin komersial atau redistribusi untuk seluruh aset game. Simpan arsip dan scene privat. Jalur SilverPalace/Content/ArtRes/CharRes/Hero/Gratia pada metadata material mengonfirmasi identitas. Preview paket bukan referensi in-game terkalibrasi.
 
-Identitas game perlu dikonfirmasi dari informasi model, kredit dan tekstur. Petunjuk spesifik dari utils/sp_material_utils.py mengaitkan Gratia Equip01_C dengan Silver Palace. Jika identitas berbeda, hentikan penggunaan adapter SP dan pilih profil sesuai sumber. Belum tersedia referensi game untuk penilaian kemiripan.
-
-| Audit model | Bukti yang masih diperlukan |
+| Pemeriksaan | Hasil |
 |---|---|
-| Hak dan identitas | Readme, atribusi, izin edit, penggunaan dan distribusi |
-| Geometri | Versi PMX, topologi, material per face, UV utama dan tambahan, normal kustom, winding serta seam |
-| Rig dan ekspresi | Hierarki tulang, nama lokal, bobot, IK, morph, ekspresi dan bentuk netral |
-| Physics | Rigid body, joint, grup tabrakan rambut, pakaian dan aksesori |
-| Tekstur | Resolusi path, alpha, ruang warna, normal dan orientasi kanal, MRA, SDF, specular serta mask per slot |
+| PMX 2.0 | 166.981 vertex, 242.705 segitiga, 20 slot, 15 dependensi tekstur PMX. Tidak ditemukan segitiga degenerat. Keselarasan winding dengan normal sekitar 99,56% |
+| Bobot | 82.527 BDEF1, 29.120 BDEF2, 55.334 BDEF4. Galat maksimum jumlah bobot 1,2 × 10⁻⁷. Tidak ada bobot positif tanpa tulang |
+| Rig | 787 bone, hierarki terurai tanpa siklus, empat rantai IK kaki dan jari kaki. 87 morph termasuk grup wajah |
+| Physics | 356 rigid body dan 515 joint. Rantai rambut, pakaian, aksesori dan collider belum disimulasikan |
+| DEV-01 | 0 face datar dan 0 face dengan lonjakan normal di atas ambang. Ada 85.875 edge batas atau nonmanifold serta 214 pemisahan atau pencerminan UV terdeteksi. Normal kustom dipertahankan tanpa repair |
+| Atlas wajah | Satu UV di PMX. UV kedua diambil dari UEMODEL wajah Combat. Posisi dan UV0 pada 4.405 titik cocok tepat setelah konversi sumbu dan skala. [Pemeriksa transfer](../revisions/dual/atlas.py) menolak urutan yang tidak terverifikasi |
+
+Berkas check.txt bawaan mencantumkan 527 bone, 150 rigid body dan 119 joint. Gunakan angka pembacaan langsung Gratia.pmx di atas. Parser mencapai batas akhir berkas dengan tepat. Nama tulang helper panjang perlu diperiksa terhadap batas byte VMD.
+
+## Pemetaan evaluasi
+
+Dua proses terpisah memuat geometri PMX statis dalam pose netral tanpa rig aktif. Gunakan sumbu (x,z,y) × 0,08, balik winding dan V, serta pertahankan normal vertex. Pakai JSON Combat dengan nama Inggris slot. Gunakan BaseMap sRGB, NormalMap, Lighting Blend Mask, SDF, DynAO, mask rambut dan MRA sesuai masing-masing material. Peran menurut urutan slot dari nol adalah face, pupil, irisring, cornea, lashshadow, fabric, skin, fabric, silk, fabric, silk, fabric, metal, fabric, silk, hidden, metal, metal, hair, hair. Slot 15 Equip01_C memang bertanda nonaktif dengan alpha nol. Kedua scene mempertahankannya transparan. Jangan mengaktifkan FX ini sebagai kain biasa. Sebagian referensi tambahan seperti Detail NormalMap, jitter, garis rambut, drips, distortion dan kilau kristal tidak ditemukan. Beberapa mask tersedia hanya dipakai oleh jalur native.
+
+Cincin iris memakai penjumlahan cahaya, bayangan bulu mata meneruskan warna dan kornea Cycles memiliki lapisan refleksi tipis agar pupil tidak tertutup. Pemetaan ini tidak menjamin semua efek wizard aktif. Lampu matahari memakai arah (0,44, −0,82, 0,47) ternormalisasi dengan energi 2,6. Kedua scene menggunakan world (0,21, 0,24, 0,31), kamera ortografik, Standard, PNG RGBA, delapan sampel, empat thread dan tiga kamera. PNG individu transparan. Lembar pembanding memakai latar netral yang sama. Saat membuka scene pilih Shot 01 atau 02 dengan 900 × 1200, Shot 03 dengan 900 × 1440, semuanya pada 75%. Tidak ada gambar ulang animasi atau pengubahan pose.
 
 ## Gacha Setup 3.9.6
 
@@ -69,6 +76,16 @@ EGL melaporkan EGL_BAD_MATCH selama inisialisasi. BLENDER_EEVEE tetap menyelesai
 
 Kontrol sebelum dan sesudah pergantian engine serta antarsampel cocok. [Fingerprint](../revisions/dual/controls.py) meliputi koordinat mesh hasil evaluasi, urutan loop, UV, indeks material, pose, transformasi objek, kamera dan parameter cahaya dasar. Tekstur kedua uji juga cocok byte demi byte. Fingerprint tidak mencakup seluruh node world, modifier khusus render atau semua frame animasi. Periksa secara terpisah pada scene produksi.
 
-## Langkah setelah model tersedia
+## Hasil Gratia · P2.1
 
-Gunakan sumber pose netral tanpa perubahan bentuk, rig, motion, deformasi, physics atau komposit. Pisahkan persiapan karakter, kamera, pemetaan material dan eksekusi render. Verifikasi close-up, medium dan full body pada resolusi rendah dahulu, lalu enam still hingga 1080 × 1920 dan tiga pasangan A/B berlabel. Bandingkan muka, mata, rambut, kain, logam, batas material, kontur, transisi bayangan, konsistensi warna dan highlight. Catat penyesuaian lighting terpisah. Bila scene nyata gagal di Eevee, siapkan paket validasi privat minimal sesuai izin aset. Tunda pemilihan engine hingga persetujuan artistik. Evaluasi temporal dan elastisitas menunggu motion final.
+[Pengukuran](../validation/p21-gratia.json) dilakukan pada Blender 5.2.6 LTS, CPU Cloud dengan Eevee software EGL serta Cycles CPU dengan denoising. Proses A, B dan pemeriksaan lain sempat berjalan bersamaan. Waktu mencakup render dan penulisan PNG, dengan cache serta beban berbeda. Angka tidak dapat digunakan sebagai prediksi biaya atau performa GPU. RSS puncak proses A 3,21 GiB dan B 1,58 GiB. Peringatan EGL saat inisialisasi tidak menghentikan Eevee. Seluruh PNG berhasil didekode. Kedua scene privat dibuka ulang dengan seluruh gambar file terkemas dan fingerprint kontrol cocok per kamera.
+
+| Gambar | A (detik) | B (detik) | IoU siluet |
+|---|---:|---:|---:|
+| Wajah 675 × 900 | 142,662 | 83,650 | 99,91% |
+| Kostum 675 × 900 | 115,475 | 74,741 | 99,85% |
+| Tubuh penuh 675 × 1080 | 47,889 | 64,699 | 99,70% |
+
+IoU membandingkan irisan dan gabungan mask alpha di atas 127/255. Perbedaan tepi transparan masih mungkin. Mahkota, jari dan kaki masuk bingkai penuh. Tidak terlihat pola pantulan kotak dominan pada still. Kilap dipertahankan. Uji ini belum memvalidasi flicker, kontak saat bergerak, atau kecocokan dengan tangkapan layar game.
+
+A memberi mata keemasan lebih cerah, warna kulit hangat dan batas cahaya lebih tegas. Noise terlihat pada beberapa bayangan poni, leher dan mahkota. B memberi pemisahan perak, biru dan emas yang jelas, rambut dan leher lebih halus serta pantulan logam lebih tajam. Bayangan hidung berbentuk oval lebih mencolok pada B. Rekomendasi awal B untuk tinjauan produksi dengan perhatian khusus pada bayangan hidung. A tetap kandidat bila owner mengutamakan warna dan ekspresi mata native. Belum ada penetapan engine. Lanjutkan sesuai [audit NewYear67](NEWYEAR67.md) setelah persetujuan owner.

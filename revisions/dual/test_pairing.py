@@ -20,7 +20,7 @@ class Pairing(unittest.TestCase):
                 engine(cfg)
 
     def test_roles(self):
-        self.assertEqual(len(ROLES), 8)
+        self.assertEqual(len(ROLES), 10)
         for role in ROLES:
             if role == 'silk':
                 with self.assertRaises(ValueError):
@@ -45,3 +45,21 @@ class Pairing(unittest.TestCase):
     def test_foreign_archive_rejected_before_import(self):
         with self.assertRaisesRegex(ValueError, 'audited'):
             unpack(__file__, None)
+
+
+class Atlas(unittest.TestCase):
+    def test_transfer_preserves_other_islands(self):
+        from atlas import face_atlas
+        uv = [[0, 0], [1, 0], [0, 1]]
+        p = [[0, 0, 0]]*3
+        result = face_atlas(p, uv, [2, 0], p[:2], [uv[2], uv[0]], [[.3, .4], [.5, .6]])
+        self.assertEqual(result.tolist(), [[.5, .6], [1, 0], [.3, .4]])
+        self.assertEqual(uv[0], [0, 0])
+
+    def test_reject_ambiguous_or_stale_mapping(self):
+        from atlas import face_atlas
+        uv = [[0, 0], [1, 0]]
+        p = [[0, 0, 0]]*2
+        for ids in ([1, 0], [0, 0], [-1, 1], [0, 2]):
+            with self.assertRaises(ValueError):
+                face_atlas(p, uv, ids, p, uv, uv)
