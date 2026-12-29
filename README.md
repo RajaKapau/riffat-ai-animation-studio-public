@@ -34,3 +34,7 @@ Kode asli proyek menggunakan GPL-3.0-only. Hak atas model, musik, gerakan, tekst
 Engineering PASS. CPU Validation PASS. GPU Validation DEFERRED / NOT TESTED. Production Performance Improvement UNVERIFIED.
 
 Default dan fallback Bentham Final V3 memakai Blender 4.3.2, OptiX High 128 sampel maksimum, persistent data aktif, thread scene dan komposit per frame. Optimasi eksperimental memerlukan pilihan eksplisit. Untuk proyek baru, sesuaikan rig dan aset berizin. Gunakan [pengukuran ringan](knowledge/PERFORMANCE.md) dari frame produksi tanpa benchmark tambahan berbayar kecuali disetujui.
+
+## Modul eksperimental untuk proyek baru
+
+[DEV-01](knowledge/SURFACE.md) memeriksa diskontinuitas normal dan membatasi koreksi ke face yang dipilih. [DEV-02](knowledge/ADAPTIVE.md) membuat koreksi elastis lokal dari gerak utama. Keduanya dapat digunakan terpisah atau bersama pada salinan scene. [Preset](revisions/universal/capabilities.json) menonaktifkan keduanya. Pengujian sintetis CPU lulus. Bentham, GPU dan persetujuan artistik fitur baru belum diverifikasi.

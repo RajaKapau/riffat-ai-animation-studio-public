@@ -1,0 +1,4 @@
+{
+  "surface": {"enabled": false, "materials": {}},
+  "elastic": {"enabled": false, "centers": [], "parameters": {"translation": 0.28, "rotation": 0.23}}
+}

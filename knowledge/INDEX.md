@@ -7,6 +7,8 @@ Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
 | Hasil produksi dan masalah terbuka | [Baseline V3](PRODUCTION.md) |
 | Pilih modul atau profil | [Arsitektur](ARCHITECTURE.md) |
 | Buka paket berizin dan verifikasi sumber | [Pemulihan](RECOVERY.md) |
+| Diagnosis permukaan dan pantulan | [DEV-01](SURFACE.md) |
+| Respons elastis, integrasi dan bukti CPU | [DEV-02](ADAPTIVE.md) |
 | Audit dan pengukuran produksi | [OPT-01–08](PERFORMANCE.md) |
 | Siapkan RTX, benchmark, resume atau mux | [Runner](../revisions/bentham/r61/README.md) |
 | Bangun ulang paket | [Resep](../revisions/bentham/r61/REBUILD.md) |

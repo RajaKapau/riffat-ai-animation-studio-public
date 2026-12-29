@@ -13,6 +13,7 @@ Jalur untuk satu klip adalah sumber berizin → impor dan pemetaan rig → anima
 | bentham/r54c hingga r54d2 | Koreksi collision, kamera CU/NC, edit, H1 dan deformasi permukaan. |
 | bentham/r54d3, r54d4 | retime.py, pemetaan lokal B, SLERP, elastisitas F dan respons G. Periksa kontinuitas antarsegmen. |
 | bentham/r54e1, r54e2 | apply_bounce.py, graphics.py, stage.frag, materials.py dan profiles.json. Peta UV, warna proksi dan score bergantung pada klip. |
+| universal | [DEV-01](SURFACE.md) dan [DEV-02](ADAPTIVE.md) pada tahap persiapan. prepare.py menghubungkan Blender dan solver NumPy/SciPy dalam venv. Hasil berupa salinan mesh dengan koreksi normal lokal atau shape key native. Tidak ada impor otomatis dari runner produksi. |
 | bentham/r61 | build.py dan audit.py untuk scene, background.py untuk grafis, pack.py untuk distribusi privat. scripts/run.py mengatur worker.py dan media.py. Sesuaikan pemeriksaan kapasitas dan identitas untuk proyek baru. |
 
 Lihat juga phase09 untuk kontrak job, validation untuk tahapan validasi terdahulu, tools untuk storage, intake dan rekonstruksi. Infra menyimpan utilitas arsip opsional. Gate serta inventory historis mengharapkan manifest, STATUS.json dan bukti eksternal format lama dalam direktori khusus. Jangan gunakan status aktif untuk operasi arsip lama. Jangan jalankan transfer otomatis.

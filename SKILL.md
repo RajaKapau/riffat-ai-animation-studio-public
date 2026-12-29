@@ -18,3 +18,7 @@ Gunakan hanya [RajaKapau/riffat-ai-animation-studio-public](https://github.com/R
 ## Efisiensi produksi
 
 Baca knowledge/PERFORMANCE.md sebelum optimasi. Gunakan inventory dan timing per tahap, ukur frame dingin terpisah, verifikasi cache sebelum resume dan pertahankan kunci visual. OPT-01–08 ditutup. Gunakan default dan fallback V3 High OptiX. Terapkan pengukuran ringan pada frame produksi yang diperlukan dan simpan laporan sebelum resume. Opsi eksperimental harus dipilih eksplisit. Benchmark berbayar tambahan memerlukan izin terpisah. Pilih konfigurasi berdasarkan biaya, waktu dan kesetaraan visual.
+
+## Persiapan permukaan dan respons lokal
+
+Untuk proyek baru baca knowledge/SURFACE.md dan knowledge/ADAPTIVE.md. Audit seam, normal, UV dan bobot pada pose netral serta ekstrem. Pertahankan kilap. Petakan face per material sebelum mengaktifkan DEV-01. Untuk DEV-02 mulai dari parameter B di salinan capabilities.json, kalibrasi unit dan titik lokal, lalu periksa batas volume, strain dan kontak setelah skinning. Jangan menumpuk gerak sekunder lama dan baru. Simpan sumber sebagai fallback. Pertahankan kedua fitur mati sampai dipilih secara eksplisit. Catat validasi sintetis, hasil karakter nyata dan persetujuan artistik secara terpisah.

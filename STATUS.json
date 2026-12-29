@@ -54,5 +54,16 @@
     "gpu_validation": "DEFERRED / NOT TESTED",
     "production_speedup": null
   },
-  "priority": "Evaluate first production and prepare next project"
+  "universal_capabilities": {
+    "scope": ["DEV-01", "DEV-02"],
+    "profile": "revisions/universal/capabilities.json",
+    "default": "disabled",
+    "candidate": "B",
+    "synthetic_cpu": "PASS",
+    "evidence": ["validation/dev01.json", "validation/dev02.json"],
+    "bentham_validation": "NOT TESTED",
+    "gpu_validation": "DEFERRED / NOT TESTED",
+    "artistic_approval": "PENDING"
+  },
+  "priority": "New production intake and per-character review"
 }

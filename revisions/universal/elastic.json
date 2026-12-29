@@ -1,0 +1,15 @@
+{
+  "mass": 1.0,
+  "stiffness": [205, 240, 180],
+  "damping": [15, 17, 14],
+  "translation": 1.0,
+  "rotation": 1.0,
+  "coupling": 0.05,
+  "radius": 1.35,
+  "falloff": 2.0,
+  "max_displacement": 0.14,
+  "max_strain": 0.17,
+  "volume_tolerance": 0.001,
+  "planes": [],
+  "substeps": 8
+}
