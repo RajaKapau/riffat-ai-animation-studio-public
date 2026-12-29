@@ -1,7 +1,8 @@
 {
   "scope": "DEV-02.1 Bentham Final V3 CPU preview only",
   "asset_verified": true,
-  "artistic_approval": "PENDING",
+  "artistic_approval": "NOT GRANTED",
+  "artistic_target": "NOT ACHIEVED — DEFERRED TO PRODUCTION 002",
   "segment": {
     "first": 31,
     "last": 150,

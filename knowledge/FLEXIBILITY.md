@@ -1,6 +1,8 @@
 # DEV-02.1 · Fleksibilitas elastis
 
-**Preview CPU Bentham siap untuk penilaian owner.** A7, B8, C9 dan D10 menunggu persetujuan artistik. Ada persilangan kostum pada gerak primer dan keempat kandidat. DEV-01 tetap disetujui dan ditutup. Baseline V3 tetap utuh.
+**NOT ACHIEVED — DEFERRED TO PRODUCTION 002**
+
+Owner menerima engineering DEV-02.1 setelah menilai A7–D10. Fleksibilitas numerik meningkat, tetapi efek visual yang diharapkan belum tercapai. Produksi Bentham selesai. DEV-01 tetap ditutup dan baseline V3 tetap utuh. Level 9 dan 10 hanya kandidat untuk karakter baru. Belum ada level terpilih. Seluruh level 1–10 tetap opt-in.
 
 ## Memilih level pada salinan karakter
 
@@ -48,7 +50,7 @@ Level 3 sama persis dengan kontrol dan koordinat kandidat B yang tersimpan untuk
 | C | 9 | 46,11 | 19,42 | 30,51 | 0,00100 | 43 | 4 |
 | D | 10 | 55,48 | 23,96 | 37,60 | 0,00147 | 50 | 4 |
 
-Nilai maksimum dari delapan pola. Pulih berarti seluruh vertex kembali dalam 0,1% R sampai akhir sampel. Jeda rem dihitung sampai puncak setelah berhenti mendadak. Pada gerak gabungan, proporsi vertex yang bergeser lebih dari 0,1% R mencapai 67,6 / 71,0 / 74,3 / 77,4 persen. Jumlah sampel titik yang menyentuh batas perpindahan adalah 1 / 2 / 5 / 8. Level 10 paling berisiko terlihat terpotong atau bertabrakan. Mulai tinjauan visual dari Level 8 untuk respons sekitar 4,4 kali RMS Level 3 dengan pemulihan sekitar satu detik. Ini rekomendasi uji, tanpa perubahan default.
+Nilai maksimum dari delapan pola. Pulih berarti seluruh vertex kembali dalam 0,1% R sampai akhir sampel. Jeda rem dihitung sampai puncak setelah berhenti mendadak. Pada gerak gabungan, proporsi vertex yang bergeser lebih dari 0,1% R mencapai 67,6 / 71,0 / 74,3 / 77,4 persen. Jumlah sampel titik yang menyentuh batas perpindahan adalah 1 / 2 / 5 / 8. Level 10 paling berisiko terlihat terpotong atau bertabrakan. Perbandingan sintetis ini tidak menentukan pilihan artistik.
 
 Tidak ada pembalikan segitiga atau lipatan radial terdeteksi pada sampel bola. Uji kontak tambahan memaksa bidang y ≥ −1,01 R, tanpa penetrasi terukur. Blender 4.3.2 CPU menghasilkan koordinat identik pada dua bake 45 frame untuk tiap level tinggi dengan grup penambat. Transformasi asli dan vertex terkunci tetap sama. Solver memerlukan satu shell tertutup yang terhubung. Bidang lokal serta pemeriksaan radial bola tidak menjamin bebas self-intersection, kontak objek bergerak atau clipping antar-subframe pada rig nyata.
 
@@ -98,4 +100,8 @@ Rerata jumlah vertex yang bergeser lebih dari 1 mm per frame naik dari 1.025 men
 
 **Kontak perlu ditinjau.** Audit [segitiga](../revisions/bentham/r54c1/contact.cpp) terhadap mesh karakter menghitung pasangan yang berpotongan per frame dengan sedikitnya satu segitiga di area uji. Pasangan yang berbagi vertex atau koplanar dikecualikan. Di dalam area pakaian ada 43.020 hit kumulatif pada acuan primer dan 43.204 / 43.328 / 43.430 / 43.564 pada A–D. Indikator kedalaman maksimum naik dari 3,350 mm ke 3,536–3,565 mm. Hit dapat berulang dan tidak semuanya terlihat. Kontak antar-subframe belum diperiksa. Tidak ada klaim bebas clipping.
 
-Tinjau B8 dan C9 terutama saat putaran F061–081. B8 memiliki pemulihan lebih cepat, C9 memberi respons lebih kuat. D10 mendekati batas regangan 41%. Tunggu persetujuan artistik sebelum menetapkan default atau melanjutkan pengembangan. Fitur tetap mati dan V3 tetap menjadi fallback.
+## Transisi ke Production 002
+
+RMS permukaan meningkat dari 2,57 mm pada A7 menjadi 4,93 mm pada D10. Besarnya perpindahan tidak menjamin pola gerak yang diinginkan owner. D10 sudah mendekati batas regangan 41%. Penyebab selisih visual belum teridentifikasi.
+
+Selama Production 002, prioritaskan evaluasi arah deformasi saat momentum berubah dan distribusi elastisitas dari penggerak lokal ke permukaan sekitar. Periksa respons antarsumbu, jeda pemulihan, penambat dan kontak kostum sebelum mempertimbangkan kenaikan amplitudo. Gunakan gerak produksi karakter baru untuk menilai hasil visual bersama owner. Pertahankan fitur nonaktif secara default dan Level 3 sebagai nilai awal jika diaktifkan. Tidak ada pekerjaan lanjutan pada Bentham.

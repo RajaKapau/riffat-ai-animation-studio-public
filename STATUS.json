@@ -58,7 +58,7 @@
     "scope": ["DEV-01", "DEV-02", "DEV-02.1"],
     "profile": "revisions/universal/capabilities.json",
     "default": "disabled",
-    "candidate": "B",
+    "candidate": null,
     "surface": {"artistic_approval": "APPROVED", "status": "CLOSED"},
     "flexibility": {
       "engineering": "PASS",
@@ -66,17 +66,21 @@
       "legacy_equivalent": "DEV-02 B",
       "mapping": "revisions/universal/flexibility.json",
       "candidates": {"A": 7, "B": 8, "C": 9, "D": 10},
-      "bentham_visual_validation": "CPU PREVIEWS READY / OWNER REVIEW PENDING",
+      "bentham_visual_validation": "OWNER REVIEW COMPLETE / BENTHAM CLOSED",
       "contact_qc": "CROSSINGS PRESENT IN PRIMARY AND CANDIDATES",
       "asset_integrity": "VERIFIED",
       "required_asset": "Bentham-Final-V3-VastAI.zip",
-      "artistic_approval": "PENDING"
+      "owner_engineering": "ACCEPTED",
+      "artistic_approval": "NOT GRANTED",
+      "artistic_target": "NOT ACHIEVED — DEFERRED TO PRODUCTION 002",
+      "production_002_candidates": [9, 10],
+      "selected_level": null
     },
     "synthetic_cpu": "PASS",
     "evidence": ["validation/dev01.json", "validation/dev02.json", "validation/dev021.json", "validation/dev021-bentham.json"],
     "bentham_validation": "DEV-02.1 CPU F031-F150 ONLY / CLIPPING REVIEW REQUIRED",
     "gpu_validation": "DEFERRED / NOT TESTED",
-    "artistic_approval": "DEV-01 APPROVED / DEV-02.1 PENDING"
+    "artistic_approval": "DEV-01 APPROVED / DEV-02.1 DEFERRED TO PRODUCTION 002"
   },
-  "priority": "New production intake and per-character review"
+  "priority": "READY FOR PRODUCTION 002 INPUT / ACTIVE DEVELOPMENT STOPPED"
 }
