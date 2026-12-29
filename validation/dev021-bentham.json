@@ -1,0 +1,121 @@
+{
+  "scope": "DEV-02.1 Bentham Final V3 CPU preview only",
+  "asset_verified": true,
+  "artistic_approval": "PENDING",
+  "segment": {
+    "first": 31,
+    "last": 150,
+    "preroll": 30,
+    "fps": 30,
+    "frames": 120
+  },
+  "region": {
+    "vertices": 2400,
+    "triangles": 3694,
+    "edges": 6053,
+    "closed_volume_proxies": 2
+  },
+  "blender_bake": {
+    "version": "4.3.2",
+    "scope": "evaluated region copy",
+    "copies_per_level": 2,
+    "identical_playback": true
+  },
+  "hold_test": {
+    "frames": 90,
+    "threshold_mm": 0.069
+  },
+  "contacts": "Triangle pairs summed across sampled frames, at least one face in region. Primary excludes prior secondary layers. Depth is a proxy.",
+  "primary": {
+    "all_crossings": 52545,
+    "within_clothing": 43020,
+    "peak_depth_proxy_mm": 3.35,
+    "all_over_1mm": 8814
+  },
+  "levels": {
+    "7": {
+      "peak_mm": 16.35289,
+      "rms_mm": 2.57047,
+      "step_mm": 12.01547,
+      "peak_frame": 65,
+      "strain_pct": 28.79838,
+      "drift_pct": 2.9292e-05,
+      "inversions": 0,
+      "axes_mm": [
+        15.5525,
+        9.6386,
+        11.1146
+      ],
+      "held_pose_recovery_frames": 16,
+      "mean_vertices_over_1mm": 1025.2,
+      "peak_vertices_over_1mm": 1681,
+      "all_crossings": 52748,
+      "within_clothing": 43204,
+      "peak_depth_proxy_mm": 3.536,
+      "all_over_1mm": 8834
+    },
+    "8": {
+      "peak_mm": 18.48256,
+      "rms_mm": 3.28601,
+      "step_mm": 14.62033,
+      "peak_frame": 80,
+      "strain_pct": 32.88034,
+      "drift_pct": 2.1376e-05,
+      "inversions": 0,
+      "axes_mm": [
+        18.2021,
+        11.2261,
+        13.0388
+      ],
+      "held_pose_recovery_frames": 24,
+      "mean_vertices_over_1mm": 1150.1,
+      "peak_vertices_over_1mm": 1735,
+      "all_crossings": 52862,
+      "within_clothing": 43328,
+      "peak_depth_proxy_mm": 3.553,
+      "all_over_1mm": 8848
+    },
+    "9": {
+      "peak_mm": 21.67689,
+      "rms_mm": 4.09125,
+      "step_mm": 16.81225,
+      "peak_frame": 81,
+      "strain_pct": 36.04539,
+      "drift_pct": 2.7038e-05,
+      "inversions": 0,
+      "axes_mm": [
+        20.3656,
+        12.0798,
+        13.5057
+      ],
+      "held_pose_recovery_frames": 29,
+      "mean_vertices_over_1mm": 1265.0,
+      "peak_vertices_over_1mm": 1780,
+      "all_crossings": 52963,
+      "within_clothing": 43430,
+      "peak_depth_proxy_mm": 3.56,
+      "all_over_1mm": 8863
+    },
+    "10": {
+      "peak_mm": 22.73056,
+      "rms_mm": 4.92831,
+      "step_mm": 19.2545,
+      "peak_frame": 81,
+      "strain_pct": 40.99934,
+      "drift_pct": 2.1517e-05,
+      "inversions": 0,
+      "axes_mm": [
+        21.0097,
+        13.154,
+        14.3712
+      ],
+      "held_pose_recovery_frames": 33,
+      "mean_vertices_over_1mm": 1393.6,
+      "peak_vertices_over_1mm": 1802,
+      "all_crossings": 53108,
+      "within_clothing": 43564,
+      "peak_depth_proxy_mm": 3.565,
+      "all_over_1mm": 8906
+    }
+  }
+}

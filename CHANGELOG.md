@@ -2,7 +2,7 @@
 
 ## DEV-02.1
 
-Tambah elastic_flexibility 1–10, skala lokal, grup penambat opsional dan QC gerak serta bake. Level 3 mempertahankan kandidat B. DEV-01 disetujui dan ditutup. Validasi visual Bentham memerlukan paket asli.
+Tambah elastic_flexibility 1–10, skala lokal, grup penambat opsional dan QC gerak serta bake. Level 3 mempertahankan kandidat B. DEV-01 disetujui dan ditutup. Paket Bentham V3 terverifikasi. Tambah opsi deformasi setelah skinning dan bukti CPU A7–D10 pada F031–150. Persilangan kostum masih terukur. Keputusan artistik tertunda.
 
 ## DEV-01 dan DEV-02
 

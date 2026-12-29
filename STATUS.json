@@ -66,13 +66,15 @@
       "legacy_equivalent": "DEV-02 B",
       "mapping": "revisions/universal/flexibility.json",
       "candidates": {"A": 7, "B": 8, "C": 9, "D": 10},
-      "bentham_visual_validation": "BLOCKED",
+      "bentham_visual_validation": "CPU PREVIEWS READY / OWNER REVIEW PENDING",
+      "contact_qc": "CROSSINGS PRESENT IN PRIMARY AND CANDIDATES",
+      "asset_integrity": "VERIFIED",
       "required_asset": "Bentham-Final-V3-VastAI.zip",
       "artistic_approval": "PENDING"
     },
     "synthetic_cpu": "PASS",
-    "evidence": ["validation/dev01.json", "validation/dev02.json", "validation/dev021.json"],
-    "bentham_validation": "NOT TESTED",
+    "evidence": ["validation/dev01.json", "validation/dev02.json", "validation/dev021.json", "validation/dev021-bentham.json"],
+    "bentham_validation": "DEV-02.1 CPU F031-F150 ONLY / CLIPPING REVIEW REQUIRED",
     "gpu_validation": "DEFERRED / NOT TESTED",
     "artistic_approval": "DEV-01 APPROVED / DEV-02.1 PENDING"
   },
