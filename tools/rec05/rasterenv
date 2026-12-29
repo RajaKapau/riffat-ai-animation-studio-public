@@ -1,0 +1,1 @@
+export PYTHONPATH=${RIFFAT_DEPS:-$R/.deps}:$B/r54c1:$B/r54d1

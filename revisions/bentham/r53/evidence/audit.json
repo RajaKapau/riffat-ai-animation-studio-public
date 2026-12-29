@@ -1,0 +1,33 @@
+{
+  "rig": 688,
+  "modifiers": [
+    [
+      "ARMATURE",
+      true
+    ]
+  ],
+  "armature_preserve_volume": false,
+  "weights": 187322,
+  "weighted_bones": 490,
+  "vertices": 79313,
+  "triangles": 108284,
+  "keys": 89,
+  "rigid_bodies": 0,
+  "rigid_constraints": 0,
+  "rigid_world": true,
+  "colliders": 0,
+  "drivers": 6,
+  "pose_constraints": {
+    "('TRANSFORM', True, 1.0)": 2,
+    "('TRANSFORM', False, 1.0)": 2,
+    "('COPY_TRANSFORMS', False, 1.0)": 2,
+    "('IK', True, 0.0)": 4,
+    "('LIMIT_ROTATION', False, 0.0)": 2,
+    "('DAMPED_TRACK', True, 0.0)": 4
+  },
+  "tracks": 0,
+  "curves": 738,
+  "fps": 30,
+  "animated_positions": 6,
+  "animated_rotations": 163
+}

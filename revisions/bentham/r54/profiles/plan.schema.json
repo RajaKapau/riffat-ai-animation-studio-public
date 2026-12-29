@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "key": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "prefixItems": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5
+        },
+        {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        {
+          "type": "number",
+          "minimum": -85,
+          "maximum": 85
+        },
+        {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "string",
+          "minLength": 1
+        }
+      ]
+    },
+    "shot": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/key"
+          }
+        }
+      ]
+    }
+  },
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "baseline": {
+      "const": "A"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "refine": {
+      "type": "object",
+      "properties": {
+        "sigma": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 60
+        },
+        "roll": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 3
+        },
+        "lens": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number",
+            "minimum": 10,
+            "maximum": 240
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "sigma",
+        "roll",
+        "padding",
+        "lens"
+      ]
+    },
+    "presets": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 10,
+        "maximum": 240
+      }
+    },
+    "tracks": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[C-Z]$"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "$ref": "#/$defs/shot"
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "baseline",
+    "notes",
+    "refine",
+    "presets",
+    "tracks"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "head": "頭",
+  "slots": [
+    11,
+    12
+  ],
+  "fps": 30,
+  "eye": [
+    34,
+    82,
+    29
+  ],
+  "barrier": [
+    36,
+    79,
+    29,
+    31,
+    1599,
+    13
+  ],
+  "spacing": 21,
+  "iterations": 23,
+  "filter": 0.78,
+  "stable": [
+    [
+      1,
+      53
+    ],
+    [
+      87,
+      185
+    ],
+    [
+      211,
+      311
+    ],
+    [
+      344,
+      438
+    ],
+    [
+      470,
+      575
+    ]
+  ],
+  "scalp": [
+    0,
+    6,
+    1605
+  ],
+  "upper": 1724,
+  "anchor": 1711,
+  "fringe_end": 1590,
+  "rear_end": 1490,
+  "pin": [
+    52,
+    74,
+    1703
+  ],
+  "pin_radius": [
+    20,
+    22,
+    28
+  ],
+  "guides": 16,
+  "levels": 5,
+  "presets": {
+    "B": {
+      "mode": "spring",
+      "gain": 0.72,
+      "hz": 2.7,
+      "damp": 0.59,
+      "lag": 0.42,
+      "kick": 0.15,
+      "bend": 1.0,
+      "lift": 0.65,
+      "cap": 17,
+      "echo": 0.0
+    },
+    "C": {
+      "mode": "chain",
+      "gain": 1.45,
+      "hz": 2.43,
+      "damp": 0.49,
+      "lag": 0.65,
+      "kick": 0.44,
+      "bend": 0.88,
+      "lift": 0.84,
+      "cap": 30,
+      "echo": 0.0
+    },
+    "D": {
+      "mode": "chain",
+      "gain": 2.25,
+      "hz": 2.1,
+      "damp": 0.44,
+      "lag": 0.8,
+      "kick": 0.62,
+      "bend": 0.84,
+      "lift": 1.0,
+      "cap": 39,
+      "echo": 0.0
+    },
+    "E": {
+      "mode": "hybrid",
+      "gain": 1.88,
+      "hz": 2.3,
+      "damp": 0.54,
+      "lag": 0.42,
+      "kick": 0.48,
+      "bend": 0.88,
+      "lift": 0.93,
+      "cap": 37,
+      "echo": 0.45
+    }
+  },
+  "loose": {
+    "families": {
+      "ribbon": {
+        "hz": 2.24,
+        "degrees": 6.55,
+        "damping": 0.56,
+        "scale": 2.44,
+        "pivot": 0.985
+      },
+      "tab": {
+        "degrees": 9,
+        "scale": 4.1
+      },
+      "cuff": {
+        "hz": 3.22,
+        "degrees": 6.2,
+        "scale": 4.4
+      },
+      "pleats": {
+        "degrees": 9,
+        "lag": 0.53
+      },
+      "skirt": {
+        "degrees": 4.1,
+        "shear": 0.66
+      }
+    },
+    "settings": {
+      "coupling": 0.49,
+      "clearance": true,
+      "strain": {
+        "ribbon": 0.003,
+        "tab": 0.007,
+        "pleats": 0.004,
+        "skirt": 0.06,
+        "cuff": 0.008
+      }
+    }
+  },
+  "guard": [
+    69,
+    78,
+    1599
+  ],
+  "shell": {
+    "root_z_mm": 1711,
+    "root_width_mm": 19,
+    "turn": [
+      [
+        64,
+        78
+      ],
+      [
+        191,
+        203
+      ],
+      [
+        324,
+        335
+      ],
+      [
+        446,
+        457
+      ]
+    ],
+    "floor": 0.24,
+    "spread": 3.6,
+    "interior_islands": [
+      424,
+      502
+    ],
+    "radius_mm": 78
+  }
+}

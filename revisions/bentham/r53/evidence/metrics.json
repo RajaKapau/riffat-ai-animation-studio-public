@@ -1,0 +1,827 @@
+{
+  "frames": 575,
+  "fps": 30,
+  "edges": 12168,
+  "pulse": {
+    "hair": {
+      "pulse_peak_lag_frames": 1,
+      "recovery_5pct_s": 0.16666666666666666,
+      "reverse_lobe_percent": 2.4592994716826104
+    },
+    "skirt": {
+      "pulse_peak_lag_frames": 1,
+      "recovery_5pct_s": 0.3,
+      "reverse_lobe_percent": 5.2378714898870795
+    },
+    "pleat": {
+      "pulse_peak_lag_frames": 1,
+      "recovery_5pct_s": 0.26666666666666666,
+      "reverse_lobe_percent": 5.548402170518622
+    },
+    "ribbon": {
+      "pulse_peak_lag_frames": 1,
+      "recovery_5pct_s": 0.36666666666666664,
+      "reverse_lobe_percent": 7.8948129030334195
+    },
+    "tab": {
+      "pulse_peak_lag_frames": 1,
+      "recovery_5pct_s": 0.23333333333333334,
+      "reverse_lobe_percent": 5.273383899584057
+    },
+    "bounce": {
+      "pulse_peak_lag_frames": 1,
+      "recovery_5pct_s": 0.3,
+      "reverse_lobe_percent": 7.661055882995708
+    }
+  },
+  "cases": {
+    "A": {
+      "contacts": {
+        "bodice_trim": {
+          "total": 241788,
+          "frames": 575,
+          "over_half_mm": 103345,
+          "over_mm": 33845,
+          "deepest_proxy_mm": 6.442140579223633,
+          "max_frame": 321,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 351,
+          "persistent_hits": 200824,
+          "active_pairs": 642,
+          "integral_mm": 128936.64812247573
+        },
+        "skirt_leg": {
+          "total": 338,
+          "frames": 276,
+          "over_half_mm": 338,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.9192817211151123,
+          "max_frame": 62,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 2,
+          "integral_mm": 273.50280517339706
+        },
+        "panel_skin": {
+          "total": 4483,
+          "frames": 489,
+          "over_half_mm": 4002,
+          "over_mm": 2502,
+          "deepest_proxy_mm": 2.3045716285705566,
+          "max_frame": 353,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 24,
+          "integral_mm": 5430.366005129414
+        },
+        "panel_arm": {
+          "total": 1,
+          "frames": 1,
+          "over_half_mm": 1,
+          "over_mm": 1,
+          "deepest_proxy_mm": 1.935988426208496,
+          "max_frame": 61,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 1,
+          "integral_mm": 1.935988426208496
+        },
+        "hair_face": {
+          "total": 278114,
+          "frames": 575,
+          "over_half_mm": 203732,
+          "over_mm": 158441,
+          "deepest_proxy_mm": 10.791665077209473,
+          "max_frame": 75,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 417,
+          "persistent_hits": 238519,
+          "active_pairs": 2485,
+          "integral_mm": 428430.50954007736
+        },
+        "ribbon_upper": {
+          "total": 0,
+          "frames": 0,
+          "over_half_mm": 0,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.0,
+          "max_frame": null,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 0,
+          "integral_mm": 0.0
+        }
+      },
+      "matched": {
+        "peak": 0.39850008487701416,
+        "peak_at": 94,
+        "edge": [
+          18007,
+          18008
+        ],
+        "over20": 217344,
+        "over30": 29990,
+        "at94": 0.39850008487701416,
+        "peak94": 0.39850008487701416,
+        "fabric_max": 0.39850008487701416,
+        "max_compression": -0.32752102613449097,
+        "p99": 0.26803386211395264
+      },
+      "fixed": {
+        "peak": 0.39850008487701416,
+        "peak_at": 94,
+        "edge": [
+          18007,
+          18008
+        ],
+        "over20": 217344,
+        "over30": 29990,
+        "at94": 0.39850008487701416,
+        "peak94": 0.39850008487701416,
+        "fabric_max": 0.39850008487701416,
+        "max_compression": -0.32752102613449097,
+        "p99": 0.26803386211395264
+      },
+      "secondary": {
+        "hair": {
+          "bones": 57,
+          "vertices": 7915,
+          "delta_mm": {
+            "mean": 0.0,
+            "p95": 0.0,
+            "peak": 0.0
+          },
+          "q3_rms": 0.002555692568421364
+        },
+        "skirt": {
+          "bones": 40,
+          "vertices": 151,
+          "delta_mm": {
+            "mean": 0.0,
+            "p95": 0.0,
+            "peak": 0.0
+          },
+          "q3_rms": 0.00413439841940999
+        },
+        "pleat": {
+          "bones": 15,
+          "vertices": 1203,
+          "delta_mm": {
+            "mean": 0.0,
+            "p95": 0.0,
+            "peak": 0.0
+          },
+          "q3_rms": 0.0
+        },
+        "ribbon": {
+          "bones": 12,
+          "vertices": 1061,
+          "delta_mm": {
+            "mean": 0.0,
+            "p95": 0.0,
+            "peak": 0.0
+          },
+          "q3_rms": 0.0008804613025858998
+        },
+        "tab": {
+          "bones": 4,
+          "vertices": 299,
+          "delta_mm": {
+            "mean": 0.0,
+            "p95": 0.0,
+            "peak": 0.0
+          },
+          "q3_rms": 0.0
+        }
+      },
+      "motion_frames": 575,
+      "foot_vertex_count": 1162,
+      "floor_min": 0.00399959459900856,
+      "bounce": {
+        "rms": [
+          2.808816384611389,
+          3.327114029406947,
+          13.590152205686358
+        ],
+        "peak": [
+          8.36205005645752,
+          10.105639457702637,
+          33.79211187362671
+        ],
+        "d2_rms": [
+          1.1992947699685685,
+          0.671497196368058,
+          3.1007677705008767
+        ],
+        "d3_rms": [
+          1.4923468290342567,
+          0.7377842698618292,
+          2.985091001932907
+        ],
+        "lag_samples": 2,
+        "correlation": 0.726122572822577
+      }
+    },
+    "D": {
+      "contacts": {
+        "bodice_trim": {
+          "total": 273671,
+          "frames": 575,
+          "over_half_mm": 99951,
+          "over_mm": 33322,
+          "deepest_proxy_mm": 6.408756256103516,
+          "max_frame": 321,
+          "added": 54666,
+          "added_over_mm": 78,
+          "persistent_pairs": 391,
+          "persistent_hits": 223374,
+          "active_pairs": 719,
+          "integral_mm": 127967.40816896537
+        },
+        "skirt_leg": {
+          "total": 0,
+          "frames": 0,
+          "over_half_mm": 0,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.0,
+          "max_frame": null,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 0,
+          "integral_mm": 0.0
+        },
+        "panel_skin": {
+          "total": 0,
+          "frames": 0,
+          "over_half_mm": 0,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.0,
+          "max_frame": null,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 0,
+          "integral_mm": 0.0
+        },
+        "panel_arm": {
+          "total": 0,
+          "frames": 0,
+          "over_half_mm": 0,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.0,
+          "max_frame": null,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 0,
+          "integral_mm": 0.0
+        },
+        "hair_face": {
+          "total": 276809,
+          "frames": 575,
+          "over_half_mm": 203298,
+          "over_mm": 158527,
+          "deepest_proxy_mm": 10.722295761108398,
+          "max_frame": 75,
+          "added": 3314,
+          "added_over_mm": 176,
+          "persistent_pairs": 421,
+          "persistent_hits": 240870,
+          "active_pairs": 2123,
+          "integral_mm": 428122.97486490046
+        },
+        "ribbon_upper": {
+          "total": 0,
+          "frames": 0,
+          "over_half_mm": 0,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.0,
+          "max_frame": null,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 0,
+          "integral_mm": 0.0
+        }
+      },
+      "matched": {
+        "peak": 0.21184873580932617,
+        "peak_at": 67,
+        "edge": [
+          4504,
+          4505
+        ],
+        "over20": 130,
+        "over30": 0,
+        "at94": 0.13126027584075928,
+        "peak94": 0.19894790649414062,
+        "fabric_max": 0.19932234287261963,
+        "max_compression": -0.16513478755950928,
+        "p99": 0.16065001487731934
+      },
+      "fixed": {
+        "peak": 0.4300503730773926,
+        "peak_at": 209,
+        "edge": [
+          7678,
+          7679
+        ],
+        "over20": 8644,
+        "over30": 453,
+        "at94": 0.22007083892822266,
+        "peak94": 0.2297368049621582,
+        "fabric_max": 0.4300503730773926,
+        "max_compression": -0.3245941996574402,
+        "p99": 0.16598284244537354
+      },
+      "secondary": {
+        "hair": {
+          "bones": 57,
+          "vertices": 7915,
+          "delta_mm": {
+            "mean": 0.08033464848995209,
+            "p95": 0.314404159784317,
+            "peak": 3.899627685546875
+          },
+          "q3_rms": 0.0020346525992874127
+        },
+        "skirt": {
+          "bones": 40,
+          "vertices": 151,
+          "delta_mm": {
+            "mean": 0.098125159740448,
+            "p95": 0.37914204597473145,
+            "peak": 0.9809717535972595
+          },
+          "q3_rms": 0.004119152188229957
+        },
+        "pleat": {
+          "bones": 15,
+          "vertices": 1203,
+          "delta_mm": {
+            "mean": 0.18049314618110657,
+            "p95": 0.6312015056610107,
+            "peak": 3.5126118659973145
+          },
+          "q3_rms": 0.00021211118640357575
+        },
+        "ribbon": {
+          "bones": 12,
+          "vertices": 1061,
+          "delta_mm": {
+            "mean": 0.7580539584159851,
+            "p95": 3.24511981010437,
+            "peak": 21.942453384399414
+          },
+          "q3_rms": 0.000960781638080725
+        },
+        "tab": {
+          "bones": 4,
+          "vertices": 299,
+          "delta_mm": {
+            "mean": 0.13404206931591034,
+            "p95": 0.61903315782547,
+            "peak": 3.1078875064849854
+          },
+          "q3_rms": 0.0002733836979172927
+        }
+      },
+      "motion_frames": 575,
+      "foot_vertex_count": 1162,
+      "floor_min": 0.00399959459900856,
+      "bounce": {
+        "rms": [
+          2.7280179869109102,
+          3.2799125793920356,
+          12.427930820275584
+        ],
+        "peak": [
+          8.36205005645752,
+          10.105639457702637,
+          33.79211187362671
+        ],
+        "d2_rms": [
+          1.052956866893208,
+          0.5635543190990726,
+          2.398324465717797
+        ],
+        "d3_rms": [
+          1.2175301270021563,
+          0.5612592666669749,
+          2.2771490371640586
+        ],
+        "lag_samples": 2,
+        "correlation": 0.8308379788935862
+      }
+    },
+    "B": {
+      "contacts": {
+        "bodice_trim": {
+          "total": 266737,
+          "frames": 575,
+          "over_half_mm": 101023,
+          "over_mm": 33676,
+          "deepest_proxy_mm": 6.4360527992248535,
+          "max_frame": 321,
+          "added": 36818,
+          "added_over_mm": 28,
+          "persistent_pairs": 378,
+          "persistent_hits": 216063,
+          "active_pairs": 761,
+          "integral_mm": 128427.43651173211
+        },
+        "skirt_leg": {
+          "total": 8,
+          "frames": 1,
+          "over_half_mm": 2,
+          "over_mm": 2,
+          "deepest_proxy_mm": 2.5323486328125,
+          "max_frame": 67,
+          "added": 8,
+          "added_over_mm": 2,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 8,
+          "integral_mm": 5.3922708332538605
+        },
+        "panel_skin": {
+          "total": 1400,
+          "frames": 194,
+          "over_half_mm": 827,
+          "over_mm": 469,
+          "deepest_proxy_mm": 1.9658182859420776,
+          "max_frame": 349,
+          "added": 3,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 16,
+          "integral_mm": 1066.0586704735324
+        },
+        "panel_arm": {
+          "total": 1,
+          "frames": 1,
+          "over_half_mm": 1,
+          "over_mm": 1,
+          "deepest_proxy_mm": 1.9746390581130981,
+          "max_frame": 61,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 1,
+          "integral_mm": 1.9746390581130981
+        },
+        "hair_face": {
+          "total": 277476,
+          "frames": 575,
+          "over_half_mm": 203628,
+          "over_mm": 158446,
+          "deepest_proxy_mm": 10.759733200073242,
+          "max_frame": 75,
+          "added": 1634,
+          "added_over_mm": 83,
+          "persistent_pairs": 418,
+          "persistent_hits": 239154,
+          "active_pairs": 2322,
+          "integral_mm": 428289.0654731621
+        },
+        "ribbon_upper": {
+          "total": 0,
+          "frames": 0,
+          "over_half_mm": 0,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.0,
+          "max_frame": null,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 0,
+          "integral_mm": 0.0
+        }
+      },
+      "matched": {
+        "peak": 0.3077019453048706,
+        "peak_at": 94,
+        "edge": [
+          16805,
+          16824
+        ],
+        "over20": 124518,
+        "over30": 18,
+        "at94": 0.2840820550918579,
+        "peak94": 0.3077019453048706,
+        "fabric_max": 0.3077019453048706,
+        "max_compression": -0.24248307943344116,
+        "p99": 0.21936428546905518
+      },
+      "fixed": {
+        "peak": 0.34259724617004395,
+        "peak_at": 209,
+        "edge": [
+          16805,
+          16824
+        ],
+        "over20": 124718,
+        "over30": 114,
+        "at94": 0.3160128593444824,
+        "peak94": 0.3217126131057739,
+        "fabric_max": 0.34259724617004395,
+        "max_compression": -0.2181820273399353,
+        "p99": 0.21959292888641357
+      },
+      "secondary": {
+        "hair": {
+          "bones": 57,
+          "vertices": 7915,
+          "delta_mm": {
+            "mean": 0.03699566051363945,
+            "p95": 0.14478302001953125,
+            "peak": 1.7956311702728271
+          },
+          "q3_rms": 0.0023093046176989986
+        },
+        "skirt": {
+          "bones": 40,
+          "vertices": 151,
+          "delta_mm": {
+            "mean": 0.06404505670070648,
+            "p95": 0.21948851644992828,
+            "peak": 1.2623838186264038
+          },
+          "q3_rms": 0.0034903172230383935
+        },
+        "pleat": {
+          "bones": 15,
+          "vertices": 1203,
+          "delta_mm": {
+            "mean": 0.06144803389906883,
+            "p95": 0.214880108833313,
+            "peak": 1.1959784030914307
+          },
+          "q3_rms": 7.220791988616818e-05
+        },
+        "ribbon": {
+          "bones": 12,
+          "vertices": 1061,
+          "delta_mm": {
+            "mean": 0.22584272921085358,
+            "p95": 0.966765820980072,
+            "peak": 6.536626815795898
+          },
+          "q3_rms": 0.0008997803125871918
+        },
+        "tab": {
+          "bones": 4,
+          "vertices": 299,
+          "delta_mm": {
+            "mean": 0.04691571369767189,
+            "p95": 0.21667757630348206,
+            "peak": 1.0881901979446411
+          },
+          "q3_rms": 9.568384653067745e-05
+        }
+      },
+      "motion_frames": 575,
+      "foot_vertex_count": 1162,
+      "floor_min": 0.00399959459900856,
+      "bounce": {
+        "rms": [
+          2.766701972752277,
+          3.299610272609553,
+          13.046623071479459
+        ],
+        "peak": [
+          8.36205005645752,
+          10.1056387424469,
+          33.79211187362671
+        ],
+        "d2_rms": [
+          1.1275551688170526,
+          0.6166931453986225,
+          2.7770395274146127
+        ],
+        "d3_rms": [
+          1.3594858350122683,
+          0.6488801583780427,
+          2.635207946400565
+        ],
+        "lag_samples": 2,
+        "correlation": 0.7689949047324859
+      }
+    },
+    "C": {
+      "contacts": {
+        "bodice_trim": {
+          "total": 274138,
+          "frames": 575,
+          "over_half_mm": 100176,
+          "over_mm": 33578,
+          "deepest_proxy_mm": 6.415627479553223,
+          "max_frame": 321,
+          "added": 51329,
+          "added_over_mm": 69,
+          "persistent_pairs": 392,
+          "persistent_hits": 223683,
+          "active_pairs": 733,
+          "integral_mm": 127957.23212084782
+        },
+        "skirt_leg": {
+          "total": 8,
+          "frames": 1,
+          "over_half_mm": 2,
+          "over_mm": 2,
+          "deepest_proxy_mm": 2.6859235763549805,
+          "max_frame": 67,
+          "added": 8,
+          "added_over_mm": 2,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 8,
+          "integral_mm": 7.031386859714985
+        },
+        "panel_skin": {
+          "total": 96,
+          "frames": 21,
+          "over_half_mm": 42,
+          "over_mm": 34,
+          "deepest_proxy_mm": 1.5015727281570435,
+          "max_frame": 351,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 7,
+          "integral_mm": 57.277153277769685
+        },
+        "panel_arm": {
+          "total": 1,
+          "frames": 1,
+          "over_half_mm": 1,
+          "over_mm": 1,
+          "deepest_proxy_mm": 2.028214454650879,
+          "max_frame": 61,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 1,
+          "integral_mm": 2.028214454650879
+        },
+        "hair_face": {
+          "total": 276589,
+          "frames": 575,
+          "over_half_mm": 203204,
+          "over_mm": 158533,
+          "deepest_proxy_mm": 10.713200569152832,
+          "max_frame": 75,
+          "added": 3598,
+          "added_over_mm": 193,
+          "persistent_pairs": 421,
+          "persistent_hits": 240909,
+          "active_pairs": 2082,
+          "integral_mm": 428067.16430081945
+        },
+        "ribbon_upper": {
+          "total": 0,
+          "frames": 0,
+          "over_half_mm": 0,
+          "over_mm": 0,
+          "deepest_proxy_mm": 0.0,
+          "max_frame": null,
+          "added": 0,
+          "added_over_mm": 0,
+          "persistent_pairs": 0,
+          "persistent_hits": 0,
+          "active_pairs": 0,
+          "integral_mm": 0.0
+        }
+      },
+      "matched": {
+        "peak": 0.23539936542510986,
+        "peak_at": 351,
+        "edge": [
+          16451,
+          16452
+        ],
+        "over20": 17136,
+        "over30": 0,
+        "at94": 0.18599438667297363,
+        "peak94": 0.23537611961364746,
+        "fabric_max": 0.23539936542510986,
+        "max_compression": -0.18798214197158813,
+        "p99": 0.18104970455169678
+      },
+      "fixed": {
+        "peak": 0.3655703067779541,
+        "peak_at": 209,
+        "edge": [
+          6069,
+          6071
+        ],
+        "over20": 24667,
+        "over30": 143,
+        "at94": 0.2616894245147705,
+        "peak94": 0.2671555280685425,
+        "fabric_max": 0.3655703067779541,
+        "max_compression": -0.29425448179244995,
+        "p99": 0.1840287446975708
+      },
+      "secondary": {
+        "hair": {
+          "bones": 57,
+          "vertices": 7915,
+          "delta_mm": {
+            "mean": 0.09090512990951538,
+            "p95": 0.3557690978050232,
+            "peak": 4.412776470184326
+          },
+          "q3_rms": 0.0019706168496217437
+        },
+        "skirt": {
+          "bones": 40,
+          "vertices": 151,
+          "delta_mm": {
+            "mean": 0.17926499247550964,
+            "p95": 0.614509642124176,
+            "peak": 3.538771390914917
+          },
+          "q3_rms": 0.0023348968379000514
+        },
+        "pleat": {
+          "bones": 15,
+          "vertices": 1203,
+          "delta_mm": {
+            "mean": 0.1593729704618454,
+            "p95": 0.5573574900627136,
+            "peak": 3.1016578674316406
+          },
+          "q3_rms": 0.00018728957178007084
+        },
+        "ribbon": {
+          "bones": 12,
+          "vertices": 1061,
+          "delta_mm": {
+            "mean": 0.7016186118125916,
+            "p95": 3.003549814224243,
+            "peak": 20.30881690979004
+          },
+          "q3_rms": 0.0009533650371999526
+        },
+        "tab": {
+          "bones": 4,
+          "vertices": 299,
+          "delta_mm": {
+            "mean": 0.12465941905975342,
+            "p95": 0.5757769346237183,
+            "peak": 2.8904600143432617
+          },
+          "q3_rms": 0.0002542466558953502
+        }
+      },
+      "motion_frames": 575,
+      "foot_vertex_count": 1162,
+      "floor_min": 0.00399959459900856,
+      "bounce": {
+        "rms": [
+          2.731819375233395,
+          3.2805532737269227,
+          12.533261363631265
+        ],
+        "peak": [
+          8.36205005645752,
+          10.1056387424469,
+          33.79211187362671
+        ],
+        "d2_rms": [
+          1.0632274449672534,
+          0.5696727888180508,
+          2.4576527883988746
+        ],
+        "d3_rms": [
+          1.2377397011244715,
+          0.570825883067951,
+          2.313641597874827
+        ],
+        "lag_samples": 2,
+        "correlation": 0.8179864459457371
+      }
+    }
+  }
+}

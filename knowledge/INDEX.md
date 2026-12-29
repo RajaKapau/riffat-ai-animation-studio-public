@@ -1,0 +1,18 @@
+# Indeks berdasarkan tugas
+
+Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
+
+| Tugas | Dokumen atau entri |
+|---|---|
+| Hasil produksi dan masalah terbuka | [Baseline V3](PRODUCTION.md) |
+| Pilih modul atau profil | [Arsitektur](ARCHITECTURE.md) |
+| Buka paket berizin dan verifikasi sumber | [Pemulihan](RECOVERY.md) |
+| Siapkan RTX, benchmark, resume atau mux | [Runner](../revisions/bentham/r61/README.md) |
+| Bangun ulang paket | [Resep](../revisions/bentham/r61/REBUILD.md) |
+| Cek clipping, gerak atau perbedaan CPU | [QC sebelum produksi](../revisions/bentham/r61/QC_REPORT.md) |
+| Telusuri hipotesis dan batas eksperimen lama | [54 catatan](LESSONS.md) |
+| Periksa atribusi dan hak distribusi | [Notices](../THIRD_PARTY_NOTICES.md) |
+
+## Pengembangan publik
+
+Gunakan hanya [RajaKapau/riffat-ai-animation-studio-public](https://github.com/RajaKapau/riffat-ai-animation-studio-public) dengan basis main. Simpan kode reusable, skill, preset, tes, dokumentasi dan pengetahuan di sini. Repositori terdahulu adalah arsip baca-saja. Pisahkan aset eksternal dan rahasia. Utamakan efisiensi render dan utilisasi GPU dengan biaya lebih rendah tanpa mengurangi kualitas visual V3.

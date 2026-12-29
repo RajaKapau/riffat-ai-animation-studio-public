@@ -1,0 +1,185 @@
+{
+  "frame_hashes": {
+    "bones_575": "e2572f658a1e93e8efeace61f0ed5f2659be28f6819922e9f25c57c50e306701",
+    "camera_575": "0b7c6b30a55ae66236a5799826f0eeef55e3668401c5a5017f956ab5a5f9803a",
+    "expressions_575": "afa365dfeb4bcc55a67f4efc63b9094c304e0ec3e038e17d433f4003acc494a8",
+    "geometry_575": "a10196c16d0918db290c5f4cbb709ee9151faa0f963243965cd460b7823c149b"
+  },
+  "tested": [
+    "base",
+    "B",
+    "Csafe"
+  ],
+  "pose_count": 575,
+  "repeated_portrait_max_channel_error": 0,
+  "pixel_hashes": {
+    "plates/studio_0_A.png": {
+      "rgb": "de507a32d13ab2f76ec1ff143e4733189bd3c3b5f693be851e216b7110dc96ec",
+      "any_channel_255": 0.01673303324099723
+    },
+    "plates/studio_0_B.png": {
+      "rgb": "758409989fdf665911092fb2d781574ab6af8ee37427c9b75f7f28470201dceb",
+      "any_channel_255": 0.0018330159279778394
+    },
+    "plates/studio_0_C.png": {
+      "rgb": "eb761d85fd857fac14b6209a63a31b2993f654ddebc9a0916db14f8dfd6b20dd",
+      "any_channel_255": 0.0001752943213296399
+    },
+    "plates/studio_1_A.png": {
+      "rgb": "418860a4f11c8c0000668160759fafa4a7e0d2767750e28c26e2e679885ab755",
+      "any_channel_255": 0.027553670360110805
+    },
+    "plates/studio_1_B.png": {
+      "rgb": "d532748e5384de348fc997e9fc79db71faf2bc9b9b321ffaad127c3705c18432",
+      "any_channel_255": 0.0013136253462603879
+    },
+    "plates/studio_1_C.png": {
+      "rgb": "56b00d9b3241ccaa4b870ada5e8d53dbea3f17fbfbd63130f87cc74a6704d6a5",
+      "any_channel_255": 0.00013417590027700832
+    },
+    "plates/studio_2_A.png": {
+      "rgb": "861493ecb71fe36ac60b8ddf7fc34b78b277282dec1c012cceee8f895403818f",
+      "any_channel_255": 0.002728964681440443
+    },
+    "plates/studio_2_B.png": {
+      "rgb": "5e85a047d33b03676367be556e9c32e6f967fc283ff8850c82adbd80bf60dcd3",
+      "any_channel_255": 0.003179103185595568
+    },
+    "plates/studio_2_C.png": {
+      "rgb": "8db38d6404031773eff24424c76f7d39005da8f9fcaba37565af19796f07a099",
+      "any_channel_255": 0.00012335526315789474
+    },
+    "plates/studio_3_A.png": {
+      "rgb": "9922369f93fc6cc7b5a48a1afd502d5e875e870d7c42d5b3c072e638455a27ec",
+      "any_channel_255": 0.0380713296398892
+    },
+    "plates/studio_3_B.png": {
+      "rgb": "160303fa1096fd2b2b24a4f6e9a272ebc6c50fee4b66ae199fc0abe01b0aa4d8",
+      "any_channel_255": 0.0012335526315789473
+    },
+    "plates/studio_3_C.png": {
+      "rgb": "425f0566a71e2f9743c93d16c8c67b308beea3509cee06562135850d9dd496c7",
+      "any_channel_255": 0.00012551939058171746
+    },
+    "plates/studio_4_A.png": {
+      "rgb": "9b1f1b4f6ecdfb77777ee6091e7b40afe59e01af24f25c817311ac3b6ea813da",
+      "any_channel_255": 0.030031596260387813
+    },
+    "plates/studio_4_B.png": {
+      "rgb": "140a786fd8e70a7120e843f92c4decce48e0997abde7951a5251417768dcba22",
+      "any_channel_255": 0.0017875692520775623
+    },
+    "plates/studio_4_C.png": {
+      "rgb": "772a9d78e8b8550e168f671315494ce7cee9a6925342d578545cd5ec328260ec",
+      "any_channel_255": 1.2984764542936287e-05
+    },
+    "plates/studio_5_A.png": {
+      "rgb": "cc0c80b61392930797362dd8cf2a90b04d7cb8165e4c77aa2947da81489f251f",
+      "any_channel_255": 0.010154085872576176
+    },
+    "plates/studio_5_B.png": {
+      "rgb": "360bc222f4e68373002c0265cf31e5a11347774caafd34fcc7289adc26ce3c5c",
+      "any_channel_255": 0.0003137984764542936
+    },
+    "plates/studio_5_C.png": {
+      "rgb": "49c34a729c345c23ad22d045c237a189dcd3aca5be100d2e8d1946f66cc0ffde",
+      "any_channel_255": 1.947714681440443e-05
+    },
+    "plates/dusk_0_A.png": {
+      "rgb": "d594c271981024f6a3d9c1d632099d9ebe40f588a655a697a5bc714968a65d3a",
+      "any_channel_255": 0.004769736842105263
+    },
+    "plates/dusk_0_B.png": {
+      "rgb": "632be00ecc17132afb3d5ef56c609d7d0ea165d106b4c4fcc4a7c254477a6eb4",
+      "any_channel_255": 0.001607946675900277
+    },
+    "plates/dusk_0_C.png": {
+      "rgb": "41134a3905d3145a02448ba663be66f9f47613e0fb76441a0fa383227d455e18",
+      "any_channel_255": 0.00012335526315789474
+    },
+    "plates/dusk_1_A.png": {
+      "rgb": "676bd17eda0a8c2022a54cabf2db61b16b020a1007609f493c7ce837743d516e",
+      "any_channel_255": 0.007645862188365651
+    },
+    "plates/dusk_1_B.png": {
+      "rgb": "ab812843088066de112eba14cbc53e6ca934b9aa4a639bf97950b58ef9f2b392",
+      "any_channel_255": 0.0011621364265927978
+    },
+    "plates/dusk_1_C.png": {
+      "rgb": "d9fb6e1ab1f869044388e4aa7ee9c0c3d736cf64df4a0ce4e8eaa644f79c42bd",
+      "any_channel_255": 6.059556786703601e-05
+    },
+    "plates/dusk_2_A.png": {
+      "rgb": "14a383f60b14e72942e16bb066298074408f3a085f37e8fe0350b3142c1d0ad2",
+      "any_channel_255": 0.0010712430747922437
+    },
+    "plates/dusk_2_B.png": {
+      "rgb": "e900c71c2803dccfc5b0a343d360afb7d37fe7c00c5f11fbe55395ae27bdf48d",
+      "any_channel_255": 0.0026748614958448753
+    },
+    "plates/dusk_2_C.png": {
+      "rgb": "762f5bf5369d465898af7b6f36734481221b99a1064886eb2dab97952d351785",
+      "any_channel_255": 0.00015365304709141273
+    },
+    "plates/dusk_3_A.png": {
+      "rgb": "c045bc1f9de7521c13418fd91215d9daa8a4ec607ceb6b8bfaf08c159ecf21bc",
+      "any_channel_255": 0.006055228531855955
+    },
+    "plates/dusk_3_B.png": {
+      "rgb": "9d56468b9f37f924b16004e0f000ed6055cefac9811f9217a95aeb4a23a9cfcf",
+      "any_channel_255": 0.0013395948753462605
+    },
+    "plates/dusk_3_C.png": {
+      "rgb": "8d56f6067dad04c836fb10d877c229c4a31e3c8d55e72d48d63c7b388eca6382",
+      "any_channel_255": 0.0008548303324099723
+    },
+    "plates/dusk_4_A.png": {
+      "rgb": "064eac4f85c01382962bdad6218f9e5cd214dfa61ea57908eab8ceaa40ceaeeb",
+      "any_channel_255": 0.00813928324099723
+    },
+    "plates/dusk_4_B.png": {
+      "rgb": "419bbb7cb19911b6400d85c2fb10a3f51407aff2001be5aac8c17cb0455695fa",
+      "any_channel_255": 0.00047827216066481995
+    },
+    "plates/dusk_4_C.png": {
+      "rgb": "f105ec4981ce68b7b9d21d2637b6b2640224d1b3dd73fe60dd2b606783cc698e",
+      "any_channel_255": 3.0297783933518006e-05
+    },
+    "plates/dusk_5_A.png": {
+      "rgb": "748cd8c80b24d6ef1d39520e6a824710f1f4f6b983a3a630454fb9a7362a0bf2",
+      "any_channel_255": 0.0010431094182825485
+    },
+    "plates/dusk_5_B.png": {
+      "rgb": "b109ba2eadf5aab69f41392e5d59602b6d5a6ff7fab1941607e37fd8ea968693",
+      "any_channel_255": 0.0005475242382271469
+    },
+    "plates/dusk_5_C.png": {
+      "rgb": "598a1a508b36703b396d2b5978ec62a1fd4e745a7d46dea2575fa0f1268cbf6f",
+      "any_channel_255": 0.000493421052631579
+    },
+    "hires/studio_0_A.png": {
+      "rgb": "21f6ca39f2fa23b92dfbdbdc985219ed1c4c863a55aadffcf12609ad0a8b4948",
+      "any_channel_255": 0.01770713305898491
+    },
+    "hires/studio_0_B.png": {
+      "rgb": "4c48970b3c31aca02781c6d3b08b3603f2d5fb252ff2949d016dbd3989332526",
+      "any_channel_255": 0.0019499314128943758
+    },
+    "hires/studio_0_C.png": {
+      "rgb": "ea54b935f2ec8d551371c9a08f75aa46caf3ae0ca06d8d036b746ed34961556d",
+      "any_channel_255": 0.00020919067215363513
+    },
+    "hires/studio_3_A.png": {
+      "rgb": "033e4c9dd88fb6553f3b6af90006be065bf70ee7d475d6928f480b716fb4812d",
+      "any_channel_255": 0.03907887517146776
+    },
+    "hires/studio_3_B.png": {
+      "rgb": "1eb8f112197909e832ecb75723353efc1da27798175596cc446c0773f21f9523",
+      "any_channel_255": 0.001403292181069959
+    },
+    "hires/studio_3_C.png": {
+      "rgb": "f5cfd3f61b95d4771cc8aaee5435986f1bae998f7a500f75d32728e699732aa1",
+      "any_channel_255": 0.00023525377229080934
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Riffat AI Animation Studio
+
+Pipeline animasi vertikal berbasis Blender untuk persiapan karakter, gerakan dan kamera, simulasi sekunder, material, grafis, pengujian dan produksi berurutan. Baseline pertama [Bentham Final V3](knowledge/PRODUCTION.md) telah dirender dan disetujui pemilik. [STATUS.json](STATUS.json) menyimpan keputusan aktif. Seluruh pengembangan aktif menggunakan [repositori publik](https://github.com/RajaKapau/riffat-ai-animation-studio-public) di branch utama main. Lihat [batas rekonstruksi](knowledge/RECOVERY.md).
+
+## Mulai tanpa aset
+
+Gunakan Linux x86-64, Python 3.12, Git dan FFmpeg dengan libx264, AAC dan ffprobe. Jalankan dari root. Pastikan direktori kerja tepercaya.
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-test.txt
+python tests/check.py
+```
+
+Pengujian memisahkan impor tiap revisi, memakai data ukur yang disertakan dan membuat fixture encoding kecil. Tujuh tes historis membutuhkan data eksperimen eksternal. Untuk uji arsip lokal opsional, pasang rclone lalu jalankan `bash infra/test.sh`. Tes itu memakai direktori sementara.
+
+## Mulai dengan aset
+
+1. Baca [manifest](ASSETS.json) dan [pemulihan](knowledge/RECOVERY.md). Pemilik aset dapat memasok paket yang cocok secara lokal. Tanpa paket, tes perangkat lunak tetap dapat dijalankan.
+2. Baca [arsitektur](knowledge/ARCHITECTURE.md) untuk memilih bagian yang akan digunakan kembali. Pertahankan struktur direktori karena impor lintas revisi dan validasi hash masih memakainya.
+3. Gunakan [petunjuk runner](revisions/bentham/r61/README.md) untuk paket lengkap. Persetujuan visual tidak memberikan izin transfer, biaya atau publikasi.
+
+## Navigasi
+
+- [Panduan agen](AGENTS.md) dan [prosedur teknis](SKILL.md)
+- [Indeks pengetahuan](knowledge/INDEX.md) dan [perubahan](CHANGELOG.md)
+- [Rencana kerja](ROADMAP.md), [lisensi](LICENSE) dan [dependensi](THIRD_PARTY_NOTICES.md)
+
+Kode asli proyek menggunakan GPL-3.0-only. Hak atas model, musik, gerakan, tekstur dan video tetap terpisah.

@@ -1,0 +1,17 @@
+{
+ "rig":["目","腕","足","足首"],
+ "aspect":0.5625,
+ "palette":["#FAF8F4","#CBCBE9","#7775AA","#42395F","#E8E6F5","#FFFDFB"],
+ "events":[
+  {"handles":[44,73,90],"beat":69,"from":0,"to":1,"direction":1},
+  {"handles":[180,194,217],"beat":194,"from":1,"to":2,"direction":1},
+  {"handles":[310,332,347],"beat":335,"from":2,"to":3,"direction":-1},
+  {"handles":[435,450,470],"beat":444,"from":3,"to":4,"direction":-1}
+ ],
+ "edits":{
+  "A":{"spans":[[0.91,0.90],[1.53,1.51],[0.94,0.91],[1.52,1.52],[0.94,0.90]],"styles":["up","across","up","across"],"lengths":[9,11,9,11],"ease":"smooth"},
+  "B":{"spans":[[1.04,1.02],[1.58,1.55],[1.04,1.05],[1.56,1.55],[1.08,1.04]],"styles":["split","split","split","split"],"lengths":[11,9,11,9],"ease":"smooth"},
+  "C":{"spans":[[0.89,0.77],[1.52,1.38],[0.87,0.76],[1.49,1.41],[0.89,0.75]],"styles":["kite","tilt","iris","tilt"],"lengths":[13,9,11,13],"ease":"accelerate"},
+  "D":{"spans":[[0.9,0.83],[1.52,1.46],[0.91,0.82],[1.55,1.46],[0.94,0.81]],"styles":["up","across","split","kite"],"lengths":[9,11,9,13],"ease":"smooth"}
+ }
+}

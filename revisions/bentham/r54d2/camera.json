@@ -1,0 +1,14 @@
+{
+  "aspect": 0.5625,
+  "head_slots": [0, 10, 11, 12],
+  "pelvis": "下半身",
+  "hips": ["左足", "右足"],
+  "shots": [[1,63,"CU"],[79,190,"NC"],[204,323,"CU"],[336,445,"NC"],[458,575,"CU"]],
+  "head_margin": 0.018,
+  "smoothing_frames": 4,
+  "variants": {
+    "CU1": {"max_span": 0.935, "lower_hip_y": 0.993, "hip_width_fraction": 0.25},
+    "CU2": {"max_span": 0.865, "lower_hip_y": 0.970, "hip_width_fraction": 0.70},
+    "CU3": {"max_span": 0.800, "lower_hip_y": 0.942, "hip_width_fraction": 1.00}
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "Bars-AD": {
+    "width": 724,
+    "height": 768,
+    "frames": 234,
+    "seconds": 7.8,
+    "fps": 30,
+    "audio_correlation": 0.9985743812577899,
+    "silent_tail_rms": 0.0,
+    "repeat_error": 0.00873019453138113,
+    "motion_error": 9.152107238769531,
+    "panel_offsets": [
+      0
+    ]
+  },
+  "Bars-ABCD": {
+    "width": 528,
+    "height": 1056,
+    "frames": 90,
+    "seconds": 3.0,
+    "fps": 30,
+    "audio_correlation": 0.998541949327452,
+    "silent_tail_rms": 0.0,
+    "repeat_error": 0.007989387027919292,
+    "motion_error": 10.95936107635498,
+    "panel_offsets": [
+      0,
+      0,
+      0
+    ]
+  },
+  "Bars-D": {
+    "width": 252,
+    "height": 448,
+    "frames": 234,
+    "seconds": 7.8,
+    "fps": 30,
+    "audio_correlation": 0.9985743812577899,
+    "silent_tail_rms": 0.0,
+    "repeat_error": 0.006315010599792004,
+    "motion_error": 9.105030059814453,
+    "panel_offsets": []
+  },
+  "Front": {
+    "width": 568,
+    "height": 1174,
+    "frames": 234,
+    "seconds": 7.8,
+    "fps": 30,
+    "repeat_error": 0.005639967042952776,
+    "motion_error": 5.419122219085693,
+    "panel_offsets": [
+      0
+    ]
+  },
+  "Side": {
+    "width": 568,
+    "height": 1174,
+    "frames": 234,
+    "seconds": 7.8,
+    "fps": 30,
+    "repeat_error": 0.006069333292543888,
+    "motion_error": 4.794784069061279,
+    "panel_offsets": [
+      0
+    ]
+  },
+  "Rear": {
+    "width": 568,
+    "height": 1174,
+    "frames": 234,
+    "seconds": 7.8,
+    "fps": 30,
+    "repeat_error": 0.00601188326254487,
+    "motion_error": 5.456448078155518,
+    "panel_offsets": [
+      0
+    ]
+  },
+  "Detail": {
+    "width": 616,
+    "height": 1120,
+    "frames": 234,
+    "seconds": 7.8,
+    "fps": 30,
+    "repeat_error": 0.011631439439952374,
+    "motion_error": 6.1448516845703125,
+    "panel_offsets": [
+      0
+    ]
+  },
+  "Deviation": {
+    "width": 576,
+    "height": 1280,
+    "frames": 234,
+    "seconds": 7.8,
+    "fps": 30,
+    "repeat_error": 0.005884131416678429,
+    "motion_error": 1.5017458200454712,
+    "panel_offsets": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "character":"Bentham • D1 H1", "carrier":6, "region":[286,296],
+ "depth_m":[0.087,0.194], "half_center_m":[0.058,-0.145,1.347],
+ "half_width_m":0.069, "surfaces":[6,7], "fps":30,
+ "soft_tissue":{"enabled":true,"bust_size":7,"bust_shape":1.0,"bounce":4,"softness":0.68,"elasticity":0.83,"damping":0.79,"inertia":0.68,"deformation_distribution":1.0,"volume_preservation":1.0,"attachment_stiffness":1.1,"collision_strength":0.8,"garment_follow":1.0,"shape_recovery":5.4}
+}

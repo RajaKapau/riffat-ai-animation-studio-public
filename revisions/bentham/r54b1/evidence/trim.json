@@ -1,0 +1,123 @@
+{
+  "edges": 74076,
+  "same_cloth_BCDE": true,
+  "stress_pair": [
+    18007,
+    18008
+  ],
+  "stress_pair_unchanged": true,
+  "peak_change_pct": 48.2332,
+  "frame": 316,
+  "p999_pct": 6.0321,
+  "max_delta_mm": 4.5869,
+  "A": {
+    "ribbon": {
+      "vertices": 429,
+      "stable_p95_mm": 20.5188,
+      "mean_mm": 8.4215,
+      "jerk95": 4.4772
+    },
+    "tab_l": {
+      "vertices": 90,
+      "stable_p95_mm": 32.8548,
+      "mean_mm": 8.7056,
+      "jerk95": 3.7202
+    },
+    "tab_r": {
+      "vertices": 151,
+      "stable_p95_mm": 69.1656,
+      "mean_mm": 23.7218,
+      "jerk95": 3.5468
+    },
+    "pleats": {
+      "vertices": 523,
+      "stable_p95_mm": 17.5932,
+      "mean_mm": 7.5938,
+      "jerk95": 2.3935
+    },
+    "skirt": {
+      "vertices": 158,
+      "stable_p95_mm": 50.718,
+      "mean_mm": 14.449,
+      "jerk95": 4.1827
+    },
+    "cuff_L": {
+      "vertices": 215,
+      "stable_p95_mm": 1.2717,
+      "mean_mm": 0.5989,
+      "jerk95": 0.2229
+    },
+    "cuff_R": {
+      "vertices": 215,
+      "stable_p95_mm": 1.3878,
+      "mean_mm": 0.5709,
+      "jerk95": 0.209
+    }
+  },
+  "E": {
+    "ribbon": {
+      "vertices": 429,
+      "stable_p95_mm": 26.6757,
+      "mean_mm": 10.6535,
+      "jerk95": 5.0921
+    },
+    "tab_l": {
+      "vertices": 90,
+      "stable_p95_mm": 33.3793,
+      "mean_mm": 8.8932,
+      "jerk95": 3.6272
+    },
+    "tab_r": {
+      "vertices": 151,
+      "stable_p95_mm": 70.1144,
+      "mean_mm": 24.4366,
+      "jerk95": 3.4844
+    },
+    "pleats": {
+      "vertices": 523,
+      "stable_p95_mm": 10.4608,
+      "mean_mm": 4.7956,
+      "jerk95": 1.5755
+    },
+    "skirt": {
+      "vertices": 158,
+      "stable_p95_mm": 50.6427,
+      "mean_mm": 14.0674,
+      "jerk95": 4.1833
+    },
+    "cuff_L": {
+      "vertices": 215,
+      "stable_p95_mm": 2.2128,
+      "mean_mm": 1.0668,
+      "jerk95": 0.291
+    },
+    "cuff_R": {
+      "vertices": 215,
+      "stable_p95_mm": 2.1073,
+      "mean_mm": 0.8551,
+      "jerk95": 0.2672
+    }
+  },
+  "impulse": {
+    "B": {
+      "peak": 4,
+      "recovery": 14,
+      "overshoot": 0.0886
+    },
+    "C": {
+      "peak": 6,
+      "recovery": 24,
+      "overshoot": 0.0937
+    },
+    "D": {
+      "peak": 7,
+      "recovery": 28,
+      "overshoot": 0.1354
+    },
+    "E": {
+      "peak": 5,
+      "recovery": 21,
+      "overshoot": 0.0886
+    }
+  }
+}

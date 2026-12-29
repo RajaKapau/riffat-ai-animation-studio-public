@@ -1,0 +1,81 @@
+{
+  "static": {
+    "assets": "7db99374698d80bf5fedcb954efde81fe100f484db17cbd5d8bec12d30eee32a",
+    "vertices": 79313,
+    "uv": "2fd75324729dc35a839eae366d5fde2943f281fc5b2b43c7f6b159ca063eb1bc",
+    "topology": "2531aea77b8e36307ee5fee6db4236bc8c46ea755af35087b77befc7b76cb013",
+    "basis_and_keys": "67333abce296eea8b45b4ccb9a93ff5e0d51a54d0cdcfb997f45de1452b7cd41",
+    "rest": "0e33cd03421ddc011214fee6ff4997141d455f4c83809f5f8116d2db5722f024",
+    "skin": "ea9227fb823971873baca26c0cc07d4c59cee4d5a4975840b85dd34c7ded6d92",
+    "materials": "9aefcdabd959e05e0b78ddb4195108a8f8340273c3bb935ed02373e7dc9c088b",
+    "world": "941f6133019daaf69e67d2a1bcb16794d41ff5a697f5d3054eb5d82aa538bf61",
+    "compositor": "5abdf93b9686774acbeebf726a0b0052db6644389584167549990b89beac5be4",
+    "view": "05eec01122c8e02eda41bac96c2f54a1b42e41d63333f78f941eec578eeaac47",
+    "lamps": "148843f299d86b28c9da22c461817a82c9bb1ab359fd4798a78674b333658b40",
+    "original_curves": "565b6355e8f0f0ea93310a502fb02997b404d9facf04fda1c799eca3061d0bf5",
+    "external_curves": "c124480a5598d04d34cc9eec9b35b1f35203c4106c6848184ab3877e67e4578d",
+    "constraints": "70ac7813bdc131efc95ad0cb247de1e5129a6f22ce74f993975cd67b2db07c82",
+    "drivers": "1281e8b482bc883126a913be19a5ba04d3edbe92b50014ce9bb008229eb68dbc",
+    "physics": "f344e202ffa1957596244a4f6072d800977e1efa257dbce93024ba92f9dd11d1"
+  },
+  "active": "R5.3 \u2022 D",
+  "actions": {
+    "C": {
+      "curves": "ee81b3da56310d37ac2e3300c5c2be5db67adf010f22088bbd839a3e986ce2e6",
+      "checked": 575,
+      "exact": 575,
+      "seek": true,
+      "subframes": 5,
+      "levels": [
+        1,
+        2,
+        4,
+        7,
+        10
+      ]
+    },
+    "A": {
+      "curves": "e4b2d85350fb3c0c17344c9913a4ef9289eb9a66f1a9316d11c596f3a6aacbc6",
+      "checked": 575,
+      "exact": 575,
+      "seek": true,
+      "subframes": 5,
+      "levels": [
+        1,
+        2,
+        4,
+        7,
+        10
+      ]
+    },
+    "B": {
+      "curves": "620e3f506c09527f02633cd361440e61de435741f2020061f002305e29a0fa41",
+      "checked": 575,
+      "exact": 575,
+      "seek": true,
+      "subframes": 5,
+      "levels": [
+        1,
+        2,
+        4,
+        7,
+        10
+      ]
+    },
+    "D": {
+      "curves": "957fc282b891f5ac421b1e2c8342a726fb7d155ad3dc70dc3d84e426ca49c9ad",
+      "checked": 575,
+      "exact": 575,
+      "seek": true,
+      "subframes": 5,
+      "levels": [
+        1,
+        2,
+        4,
+        7,
+        10
+      ]
+    }
+  },
+  "files": 28
+}

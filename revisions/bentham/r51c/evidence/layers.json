@@ -1,0 +1,35 @@
+{
+  "5": {
+    "added_by_zone": {},
+    "distinct": 30,
+    "never_in_D": 0,
+    "max_frames_for_novel": 0,
+    "present_all_frames": 16
+  },
+  "6": {
+    "added_by_zone": {
+      "lower": 12463,
+      "neckline": 3324,
+      "center": 1254,
+      "middle": 211,
+      "outer": 667
+    },
+    "distinct": 30,
+    "never_in_D": 0,
+    "max_frames_for_novel": 0,
+    "present_all_frames": 16
+  },
+  "7": {
+    "added_by_zone": {
+      "neckline": 4929,
+      "lower": 20160,
+      "outer": 652,
+      "center": 1248,
+      "middle": 243
+    },
+    "distinct": 30,
+    "never_in_D": 0,
+    "max_frames_for_novel": 0,
+    "present_all_frames": 16
+  }
+}

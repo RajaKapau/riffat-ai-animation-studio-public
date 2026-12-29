@@ -1,0 +1,81 @@
+{
+  "A": {
+    "frames": 575,
+    "size": [
+      360,
+      640
+    ],
+    "fps": 30,
+    "audio_correlation": 0.9981362581749135,
+    "offsets": []
+  },
+  "B": {
+    "frames": 575,
+    "size": [
+      360,
+      640
+    ],
+    "fps": 30,
+    "audio_correlation": 0.9981362581749135,
+    "offsets": []
+  },
+  "C": {
+    "frames": 575,
+    "size": [
+      360,
+      640
+    ],
+    "fps": 30,
+    "audio_correlation": 0.9981362581749135,
+    "offsets": []
+  },
+  "D": {
+    "frames": 575,
+    "size": [
+      360,
+      640
+    ],
+    "fps": 30,
+    "audio_correlation": 0.9981362581749135,
+    "offsets": []
+  },
+  "E": {
+    "frames": 575,
+    "size": [
+      360,
+      640
+    ],
+    "fps": 30,
+    "audio_correlation": 0.9981362581749135,
+    "offsets": []
+  },
+  "AE": {
+    "frames": 575,
+    "size": [
+      756,
+      748
+    ],
+    "fps": 30,
+    "audio_correlation": 0.9981362581749135,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "ABCDE": {
+    "frames": 575,
+    "size": [
+      804,
+      1048
+    ],
+    "fps": 30,
+    "audio_correlation": 0.9981362581749135,
+    "offsets": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

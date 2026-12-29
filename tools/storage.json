@@ -1,0 +1,20 @@
+{
+  "active": "R6.1",
+  "previous": [
+    "R5.4E.2",
+    "R5.4E.1"
+  ],
+  "keep_previous": 2,
+  "unreproducible": [
+    "R5.4D.2",
+    "R5.4D.1",
+    "R5.4D",
+    "R4",
+    "R5.3"
+  ],
+  "protected": [
+    "sources",
+    "recovery"
+  ],
+  "disposable": {}
+}

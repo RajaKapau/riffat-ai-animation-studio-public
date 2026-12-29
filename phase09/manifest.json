@@ -1,0 +1,28 @@
+{
+  "scene": [
+    "dusk-v1"
+  ],
+  "assets": [
+    {
+      "asset_id": "dusk-v1",
+      "kind": "palette",
+      "role": "demo stage light RGB cues by frame",
+      "source_url": "urn:riffat:demo:dusk-v1",
+      "author": "Codex for Riffat",
+      "rights_holder": "Riffat demo project (fixture)",
+      "license_url": "README.md#fixture",
+      "license_checked_at": "2026-12-19",
+      "verification_status": "verified",
+      "attribution": "Riffat demo palette",
+      "format": "ASCII frame RGB",
+      "byte_size": 32,
+      "sha256": "c5a9554629d15148e46f5d75d4c1076e6b29e49765603f9bac8fb878b7eed100",
+      "path": "dusk.txt",
+      "internal_allowed": true,
+      "private_repository_allowed": true,
+      "third_party_render_allowed": false,
+      "restrictions": "Test fixture only. No farm.",
+      "depends_on": []
+    }
+  ]
+}

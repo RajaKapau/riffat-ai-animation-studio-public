@@ -1,0 +1,53 @@
+{
+  "version": "R5.0",
+  "selected": "original",
+  "reason": "Latest delivered R4, no final visual approval inferred",
+  "original": {
+    "zip": "Bentham-Amethyst-R4-Original-Level4.zip",
+    "sha256": "698cd365176ff614e103975dce2a84b0e3ad7367776ddeb26c05211f6b13f62f",
+    "scene": "bent/r4original/Scene.blend",
+    "scene_sha256": "47cddca4ba10b7b50625bd06de162db0c038d8c87ec40c5444287bc9259f47d2",
+    "Bounce": 4,
+    "Support": 0
+  },
+  "alternative": {
+    "zip": "Bentham-Amethyst-R4-Level4.zip",
+    "sha256": "c6b7a1d2ee713808b437ce99b47578af46d365ef0809cbe6cd7a729c899807b9",
+    "scene": "bent/r4b/Scene.blend",
+    "scene_sha256": "bec5f019b298f0a2d9245e8b863c3ee5893a901371c9b2d4f90be10596199f18",
+    "Bounce": 4,
+    "Support": 1
+  },
+  "model_archive": {
+    "path": "bent/direct.7z",
+    "sha256": "5187059effdd0779c38be929b60c9252cbb40c87bec082e678c9626a1eccc90a"
+  },
+  "bars_archive": {
+    "path": "sources/Bars.zip",
+    "sha256": "6e0815eeb039dd1d0cc4210c6244ae1608c8876bfd44721e1d553005dc364505"
+  },
+  "sources": "bent/src",
+  "dependencies": {
+    "blender": "4.3.2",
+    "renderer": "Cycles",
+    "ffmpeg": "7.1.5",
+    "pillow_audit_only": "13.0.0",
+    "mmd_tools_import_only": {
+      "version": "4.5.14",
+      "path": "bent/addon.zip",
+      "sha256": "ed3b78184ae9862be0df04e2e147803d011ad067edd8c31029c92fb719e19a6f"
+    }
+  },
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "start": 1,
+    "end": 575,
+    "samples": 96,
+    "seed": 37,
+    "view": "Standard",
+    "output": "//frames/"
+  },
+  "status": "review R5.0 before R5.1"
+}

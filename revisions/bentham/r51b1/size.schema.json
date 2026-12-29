@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Character geometry profile — calibrated size extension v1",
+  "type": "object",
+  "required": ["controls","size","refinement","mesh"],
+  "properties": {
+    "mesh":{"type":"string","minLength":1},
+    "controls":{
+      "type":"object","required":["bust_size","bust_shape","bounce"],
+      "properties":{
+        "bust_size":{"type":"integer","minimum":1,"maximum":10},
+        "bust_shape":{"type":"number","minimum":0,"maximum":1},
+        "bounce":{"type":"integer","minimum":1,"maximum":10}
+      }
+    },
+    "refinement":{
+      "type":"object","required":["key","mask","origin","up","forward"],
+      "properties":{
+        "key":{"type":"string","minLength":1},
+        "exclude":{"type":"string"},
+        "mask":{"type":"array","minItems":1,"items":{"type":"string"}},
+        "origin":{"$ref":"#/$defs/vector"},
+        "up":{"$ref":"#/$defs/vector"},
+        "forward":{"$ref":"#/$defs/vector"}
+      }
+    },
+    "size":{
+      "type":"object","required":["baseline","interpolation","anchors","guards"],
+      "properties":{
+        "baseline":{"type":"integer","minimum":1,"maximum":10},
+        "interpolation":{"type":"boolean","description":"Enable only after testing intermediate poses for this calibration."},
+        "anchors":{"type":"object","minProperties":1,"propertyNames":{"pattern":"^([1-9]|10)$"},"additionalProperties":{"$ref":"#/$defs/anchor"}},
+        "guards":{
+          "type":"object","additionalProperties":false,
+          "required":["placket","outer","armhole","placket_height","placket_depth","hem"],
+          "properties":{
+            "placket":{"$ref":"#/$defs/pair"},
+            "outer":{"$ref":"#/$defs/pair"},
+            "armhole":{"$ref":"#/$defs/pair"},
+            "placket_height":{"$ref":"#/$defs/heights"},
+            "placket_depth":{"$ref":"#/$defs/pair"},
+            "hem":{"$ref":"#/$defs/pair"}
+          }
+        }
+      }
+    }
+  },
+  "$defs":{
+    "pair":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number"}},
+    "vector":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"number"}},
+    "heights":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"number"}},
+    "anchor":{
+      "type":"object","additionalProperties":false,
+      "required":["height","depth","width","projection","spread","lateral_radius","center_gain"],
+      "properties":{
+        "height":{"$ref":"#/$defs/heights"},
+        "depth":{"$ref":"#/$defs/pair"},
+        "width":{"$ref":"#/$defs/pair"},
+        "projection":{"type":"number"},
+        "spread":{"type":"number"},
+        "lateral_radius":{"type":"number","exclusiveMinimum":0},
+        "center_gain":{"type":"number","minimum":0,"maximum":1}
+      }
+    }
+  }
+}

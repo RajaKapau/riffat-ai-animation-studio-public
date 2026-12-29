@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+unset PYTHONPATH PYTHONHOME
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+if [[ "${1:-}" == setup ]]; then
+    sha256sum --quiet -c SHA256SUMS.txt
+    bash scripts/setup.sh
+fi
+py=python3
+if [[ -x .venv/bin/python ]]; then py=.venv/bin/python; fi
+exec "$py" scripts/run.py "$@"

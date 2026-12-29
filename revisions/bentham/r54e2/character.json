@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "Bentham",
+  "mesh": "Bentham_mesh",
+  "uv": "UVMap",
+  "roles": {
+    "脸": "face",
+    "眼睛": "pupil",
+    "瞳环": "keep",
+    "眼角膜": "cornea",
+    "睫毛影": "keep",
+    "表情": "keep",
+    "皮肤": "skin",
+    "衣服": "fabric",
+    "衣服2": "cloth",
+    "衣服3": "stocking",
+    "头饰": "metal",
+    "头发": "hair",
+    "头发2": "hair",
+    "Legblade01_A": "keep",
+    "Legblade01_B": "keep"
+  },
+  "height": 1.8,
+  "focus": [
+    0.055,
+    0.065,
+    1.335
+  ],
+  "yaw": 0,
+  "power": 0.54,
+  "profiles": {
+    "L01": 1.05,
+    "L02": 1,
+    "L03": 1,
+    "L04": 0.93
+  },
+  "native": [
+    0.45,
+    0.7,
+    0.56
+  ]
+}

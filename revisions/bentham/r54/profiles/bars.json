@@ -1,0 +1,45 @@
+{
+ "version":1,
+ "baseline":"A",
+ "refine":{"sigma":5,"roll":0.62,"padding":1.19,"lens":[54,67]},
+ "presets":{"wide":48,"hero":53,"waist":60,"portrait":70,"detail":76},
+ "notes":"frame, view height / actor height, yaw, pitch, roll, eye x, eye y from top, lens preset",
+ "tracks":{
+ "C":[
+ ["Ribbon","Satu lintasan. Beri ruang pada kedua putaran lalu tutup pada ekspresi.",[
+ [1,0.54,11,4,-8,0.51,0.33,"portrait"],[33,0.48,19,2,-4,0.50,0.34,"portrait"],
+ [94,1.30,-4,-4,1,0.49,0.21,"wide"],[145,1.26,-12,-3,0,0.48,0.21,"wide"],
+ [192,0.92,4,-1,-3,0.5,0.24,"hero"],[244,0.63,26,3,6,0.53,0.29,"waist"],
+ [288,0.54,30,5,8,0.56,0.32,"portrait"],[357,1.29,2,-4,0,0.50,0.21,"wide"],
+ [413,1.24,-12,-5,-3,0.49,0.20,"wide"],[455,0.99,-1,1,-5,0.50,0.24,"hero"],
+ [522,0.61,23,4,7,0.55,0.30,"waist"],[575,0.47,30,2,9,0.55,0.35,"portrait"]]]],
+ "D":[
+ ["Signal","Mulai dari gestur jari. Tarik mundur saat kepala berputar.",[
+ [1,0.61,-4,4,-13,0.46,0.31,"waist"],[37,0.44,23,2,-6,0.51,0.36,"portrait"],[69,0.77,5,1,0,0.49,0.26,"hero"]]],
+ ["Step","Potong ke kaki dan tangan dalam satu bingkai pada ketukan pertama putaran.",[
+ [69,1.31,16,-3,2,0.5,0.21,"wide"],[116,1.25,-14,-5,0,0.49,0.20,"wide"]]],
+ ["Answer","Ganti skala saat kedua lengan terangkat.",[
+ [116,0.90,-21,-3,-6,0.49,0.26,"hero"],[163,0.88,3,0,0,0.476,0.28,"waist"],[210,0.98,16,4,6,0.49,0.24,"hero"]]],
+ ["Look","Tahan pada mimik dan arah telapak.",[
+ [210,0.52,32,2,14,0.57,0.33,"portrait"],[256,0.42,25,5,7,0.55,0.38,"detail"]]],
+ ["Release","Buka ruang negatif sebelum perubahan arah kedua.",[
+ [256,0.81,8,2,-3,0.49,0.26,"hero"],[319,0.72,22,-3,5,0.56,0.27,"waist"]]],
+ ["Return","Baca tumpuan saat akselerasi puncak.",[
+ [319,1.33,24,1,0,0.5,0.21,"wide"],[352,1.29,2,-4,0,0.49,0.20,"wide"],[398,1.24,-12,-2,-2,0.50,0.20,"wide"]]],
+ ["Reach","Aksen kedua pada pola tangan.",[
+ [398,0.88,-10,0,-7,0.48,0.28,"waist"],[429,0.89,4,-4,-4,0.47,0.27,"hero"],[460,0.96,-2,-2,0,0.51,0.24,"hero"]]],
+ ["Coda","Dorong masuk pada akhir frasa.",[
+ [460,0.61,19,6,5,0.54,0.30,"waist"],[523,0.49,34,3,12,0.56,0.35,"portrait"],[575,0.43,28,3,9,0.54,0.36,"detail"]]]],
+ "E":[
+ ["Invitation","Dari mata ke isyarat tangan. Miringkan searah Bars lalu luruskan sebelum putaran.",[
+ [1,0.56,4,3,-12,0.45,0.32,"portrait"],[37,0.425,21,4,-6,0.50,0.37,"portrait"],[53,0.445,23,3,-5,0.52,0.36,"portrait"],[69,0.65,16,2,-3,0.5,0.29,"waist"]]],
+ ["Footwork","Potong pada aksen putaran. Tahan kedua kaki melalui satu pola lengkap lalu maju bersama tangan.",[
+ [69,1.32,9,-3,-2,0.5,0.21,"wide"],[100,1.28,-1,-4,0,0.5,0.205,"wide"],[131,1.25,-10,-4,0,0.49,0.20,"wide"],[178,0.895,-14,-1,-5,0.475,0.265,"waist"],[194,0.9,-11,-1,-4,0.48,0.26,"waist"],[210,0.93,-5,0,0,0.51,0.25,"hero"]]],
+ ["Echo","Jawab aksen F210 dengan diagonal kamera asli. Dekatkan mata di jeda dan beri ruang pada siku saat lepas.",[
+ [210,0.52,31,3,14,0.56,0.33,"portrait"],[241,0.425,38,1,10,0.55,0.342,"portrait"],[272,0.46,42,1,8,0.55,0.323,"portrait"],[319,0.735,28,1,1,0.54,0.28,"waist"]]],
+ ["Counterturn","Potong ke seluruh siluet sebelum akselerasi. Geser melewati sumbu saat pose stabil, lalu ikuti tangan.",[
+ [319,1.33,18,-2,1,0.5,0.21,"wide"],[350,1.27,9,-5,0,0.49,0.205,"wide"],[382,1.245,0,-5,-1,0.49,0.20,"wide"],[429,0.89,-10,-2,-4,0.46,0.27,"hero"],[444,0.89,-12,-1,-5,0.465,0.27,"hero"],[460,1.02,-8,1,-2,0.47,0.245,"hero"]]],
+ ["Signature","Kembali ke sisi terang. Kurangi gerak kamera saat musik surut dan tahan tatapan penutup.",[
+ [460,0.595,25,5,5,0.54,0.31,"waist"],[491,0.55,37,2,9,0.56,0.32,"portrait"],[538,0.42,43,0,11,0.55,0.34,"portrait"],[563,0.40,44,0,10,0.55,0.34,"portrait"],[575,0.40,44,0,10,0.55,0.34,"portrait"]]]]
+ }
+}

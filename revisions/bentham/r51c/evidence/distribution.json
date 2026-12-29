@@ -1,0 +1,164 @@
+{
+  "R51C-Individual.zip": {
+    "bytes": 18377886,
+    "verified_entries": 146,
+    "crc": "ok"
+  },
+  "R51C-Review.zip": {
+    "bytes": 21085983,
+    "verified_entries": 86,
+    "crc": "ok"
+  },
+  "R51C-Scene.zip": {
+    "bytes": 79519203,
+    "verified_entries": 83,
+    "crc": "ok"
+  },
+  "joined_sha256": "6819429c63d2f158a8fe696582ee6fb74e7cd3f5a2c16a4e9c99c984c7dfbe50",
+  "reopened": {
+    "profile": "L02",
+    "frames": 8,
+    "lamp_hash": "cc2187d980c12e39fce0be54ecbdc0278b2b7d508f7a64def72bcd5ea216b99e",
+    "exposure": 0.18000000715255737,
+    "transform": "AgX",
+    "look": "AgX - High Contrast",
+    "assets": 28,
+    "bones": 688,
+    "keys": 89,
+    "f94": [
+      0.0006863073795102537,
+      0.0009605657542124391,
+      0.39961449183002395
+    ],
+    "peak_changes": {
+      "face_key": [
+        94,
+        0.0197458
+      ],
+      "face_shine": [
+        94,
+        0.042996200000000005
+      ],
+      "hair_key": [
+        210,
+        0.012009199999999998
+      ],
+      "hair_shine": [
+        94,
+        0.0201032
+      ],
+      "fabric_key": [
+        210,
+        0.015333200000000005
+      ],
+      "fabric_shine": [
+        210,
+        0.0195001
+      ],
+      "cloth_key": [
+        453,
+        0.012469800000000003
+      ],
+      "cloth_shine": [
+        210,
+        0.009279799999999998
+      ],
+      "metal_key": [
+        575,
+        0.015467099999999998
+      ],
+      "metal_shine": [
+        453,
+        0.0780496
+      ],
+      "skin_key": [
+        453,
+        0.024931299999999997
+      ],
+      "skin_shine": [
+        325,
+        0.1079979
+      ]
+    }
+  },
+  "skill_check": {
+    "blender": "4.3.2",
+    "fps": 30.0,
+    "engine": "CYCLES",
+    "rows": [
+      {
+        "frame": 1,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.6991665931184043,
+        "low_z": 0.0040000081062316895,
+        "local_delta": 0.0,
+        "world_delta": 0.0
+      },
+      {
+        "frame": 97,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.7712733095457239,
+        "low_z": 0.0040000006556510925,
+        "local_delta": 1.5127428770065308,
+        "world_delta": 0.6317543738975173
+      },
+      {
+        "frame": 192,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.7859871647775271,
+        "low_z": 0.0040000006556510925,
+        "local_delta": 1.4753233194351196,
+        "world_delta": 0.5989554476092053
+      },
+      {
+        "frame": 288,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.666170741240402,
+        "low_z": 0.0040000006556510925,
+        "local_delta": 1.5262017250061035,
+        "world_delta": 0.7494257195833184
+      },
+      {
+        "frame": 384,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.7670873627274217,
+        "low_z": 0.0040000006556510925,
+        "local_delta": 1.4897912740707397,
+        "world_delta": 0.6006812795565827
+      },
+      {
+        "frame": 479,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.6783251169417371,
+        "low_z": 0.003999999724328518,
+        "local_delta": 1.5244965553283691,
+        "world_delta": 0.7762469917400422
+      },
+      {
+        "frame": 575,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.6779468687352641,
+        "low_z": 0.004000000189989805,
+        "local_delta": 1.5194844007492065,
+        "world_delta": 0.7664449707001593
+      },
+      {
+        "frame": 1,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.6991665931184043,
+        "low_z": 0.0040000081062316895,
+        "local_delta": 0.0,
+        "world_delta": 0.0
+      }
+    ]
+  },
+  "cpu_360x640_b3_rebuild_vs_D_frame_15_changed_pixels": 0
+}

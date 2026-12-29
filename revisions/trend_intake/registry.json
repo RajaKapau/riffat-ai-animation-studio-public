@@ -1,0 +1,13 @@
+{
+  "provider": "synthetic-demo",
+  "synthetic": true,
+  "assets": [{
+    "trend_id": "A",
+    "asset_id": "polyhaven-studio-small-08",
+    "source_url": "https://polyhaven.com/a/studio_small_08",
+    "license": "CC0",
+    "attribution": "Studio Small 08 by Sergej Majboroda via Poly Haven",
+    "destinations": [],
+    "status": "HOLD"
+  }]
+}

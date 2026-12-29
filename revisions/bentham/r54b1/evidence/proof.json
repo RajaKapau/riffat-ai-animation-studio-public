@@ -1,0 +1,35 @@
+{
+  "matches": 575,
+  "seek": 8,
+  "subframe_repeats": 6,
+  "curves": 1354,
+  "action_sha": "b554314e60e82a0949ea15c74d7a3815af4a22dcf761712917c6a320f06d6951",
+  "seconds": 8.787,
+  "config": {
+    "label": "Free follow-through",
+    "intensity": 1.28,
+    "angular": 1.12,
+    "rate": 0.84,
+    "damping": 0.84,
+    "tip": 1.1,
+    "coupling": 0.32,
+    "delay": 1.28,
+    "clearance": false
+  },
+  "plan_sha": "bb8fa787d9fca86fd45ccd6a0807d70c5850d3fd293f92896acd71d2a556855a",
+  "matches_by_tile": [
+    0,
+    0,
+    543,
+    0
+  ],
+  "mae": [
+    3.473901496316758,
+    3.215592008133825,
+    2.125993055555552,
+    3.027115158839782
+  ],
+  "frames": 543,
+  "video_sha": "fcc76524bd2fb37e44b7827a210cc6a4bd9a9d22572eb8ad4b143336e3ff6176",
+  "scene_sha": "18287fce5c1bd84a33a660573b21aa3242d917c8fc7dd195f4dbdacbe55bb444"
+}

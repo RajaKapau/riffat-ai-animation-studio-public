@@ -1,0 +1,104 @@
+{
+  "1-Fokus.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 504,
+      "height": 1092,
+      "avg_frame_rate": "30/1",
+      "duration": "10.966667",
+      "nb_frames": "329"
+    }
+  ],
+  "2-Gerak-lambat.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 504,
+      "height": 1092,
+      "avg_frame_rate": "30/1",
+      "duration": "21.933333",
+      "nb_frames": "658"
+    }
+  ],
+  "3-A-vs-BCDE.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 504,
+      "height": 1092,
+      "avg_frame_rate": "30/1",
+      "duration": "21.200000",
+      "nb_frames": "636"
+    }
+  ],
+  "4-Intensitas.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 1008,
+      "height": 1092,
+      "avg_frame_rate": "30/1",
+      "duration": "21.200000",
+      "nb_frames": "636"
+    }
+  ],
+  "5-Siluet.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 504,
+      "height": 1092,
+      "avg_frame_rate": "30/1",
+      "duration": "21.200000",
+      "nb_frames": "636"
+    }
+  ],
+  "6-Aksesori.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 576,
+      "height": 1236,
+      "avg_frame_rate": "30/1",
+      "duration": "13.200000",
+      "nb_frames": "396"
+    }
+  ],
+  "7-Cycles.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 400,
+      "height": 884,
+      "avg_frame_rate": "30/1",
+      "duration": "5.800000",
+      "nb_frames": "174"
+    }
+  ],
+  "8-Utuh.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 1440,
+      "height": 662,
+      "avg_frame_rate": "30/1",
+      "duration": "19.166667",
+      "nb_frames": "575"
+    },
+    {
+      "codec_name": "aac",
+      "avg_frame_rate": "0/0",
+      "duration": "19.166000",
+      "nb_frames": "900"
+    }
+  ],
+  "9-E.mp4": [
+    {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "avg_frame_rate": "30/1",
+      "duration": "19.166667",
+      "nb_frames": "575"
+    },
+    {
+      "codec_name": "aac",
+      "avg_frame_rate": "0/0",
+      "duration": "19.166000",
+      "nb_frames": "900"
+    }
+  ]
+}

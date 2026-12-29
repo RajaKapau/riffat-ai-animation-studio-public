@@ -1,0 +1,452 @@
+{
+  "A": {
+    "bodice_trim": {
+      "frames": 575,
+      "pairs": 273671,
+      "over1": 33322,
+      "peak_mm": 6.4088,
+      "peak_frame": 321
+    },
+    "skirt_leg": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_skin": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_arm": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_face": {
+      "frames": 575,
+      "pairs": 304899,
+      "over1": 154811,
+      "peak_mm": 11.6588,
+      "peak_frame": 458
+    },
+    "ribbon_upper": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_eye": {
+      "frames": 2,
+      "pairs": 18,
+      "over1": 0,
+      "peak_mm": 0.5447,
+      "peak_frame": 83
+    },
+    "hair_neck": {
+      "frames": 575,
+      "pairs": 1276525,
+      "over1": 685398,
+      "peak_mm": 10.7546,
+      "peak_frame": 468
+    },
+    "fringe_bob": {
+      "frames": 575,
+      "pairs": 861499,
+      "over1": 430383,
+      "peak_mm": 16.3438,
+      "peak_frame": 20
+    },
+    "tabs_torso": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "loose_armBack": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "face_frontal": {
+      "unblocked": 9431,
+      "frames": 395,
+      "over1": 1442,
+      "peak_mm": 3.4457,
+      "peak_frame": 17
+    }
+  },
+  "B": {
+    "bodice_trim": {
+      "frames": 575,
+      "pairs": 273671,
+      "over1": 33322,
+      "peak_mm": 6.4088,
+      "peak_frame": 321
+    },
+    "skirt_leg": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_skin": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_arm": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_face": {
+      "frames": 575,
+      "pairs": 268116,
+      "over1": 149006,
+      "peak_mm": 13.6581,
+      "peak_frame": 96
+    },
+    "ribbon_upper": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_eye": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_neck": {
+      "frames": 575,
+      "pairs": 1231143,
+      "over1": 657789,
+      "peak_mm": 10.4014,
+      "peak_frame": 252
+    },
+    "fringe_bob": {
+      "frames": 575,
+      "pairs": 856502,
+      "over1": 430549,
+      "peak_mm": 18.5382,
+      "peak_frame": 58
+    },
+    "tabs_torso": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "loose_armBack": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "face_frontal": {
+      "unblocked": 6595,
+      "frames": 346,
+      "over1": 1099,
+      "peak_mm": 4.6338,
+      "peak_frame": 464
+    }
+  },
+  "C": {
+    "bodice_trim": {
+      "frames": 575,
+      "pairs": 273671,
+      "over1": 33322,
+      "peak_mm": 6.4088,
+      "peak_frame": 321
+    },
+    "skirt_leg": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_skin": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_arm": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_face": {
+      "frames": 575,
+      "pairs": 256552,
+      "over1": 143260,
+      "peak_mm": 13.991,
+      "peak_frame": 387
+    },
+    "ribbon_upper": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_eye": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_neck": {
+      "frames": 575,
+      "pairs": 1155159,
+      "over1": 618918,
+      "peak_mm": 10.479,
+      "peak_frame": 521
+    },
+    "fringe_bob": {
+      "frames": 575,
+      "pairs": 853060,
+      "over1": 431111,
+      "peak_mm": 18.4302,
+      "peak_frame": 348
+    },
+    "tabs_torso": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "loose_armBack": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "face_frontal": {
+      "unblocked": 6439,
+      "frames": 366,
+      "over1": 1462,
+      "peak_mm": 5.3919,
+      "peak_frame": 210
+    }
+  },
+  "D": {
+    "bodice_trim": {
+      "frames": 575,
+      "pairs": 273671,
+      "over1": 33322,
+      "peak_mm": 6.4088,
+      "peak_frame": 321
+    },
+    "skirt_leg": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_skin": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_arm": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_face": {
+      "frames": 575,
+      "pairs": 249943,
+      "over1": 142635,
+      "peak_mm": 13.5378,
+      "peak_frame": 205
+    },
+    "ribbon_upper": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_eye": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_neck": {
+      "frames": 575,
+      "pairs": 1076793,
+      "over1": 582825,
+      "peak_mm": 10.5841,
+      "peak_frame": 540
+    },
+    "fringe_bob": {
+      "frames": 575,
+      "pairs": 850602,
+      "over1": 428724,
+      "peak_mm": 20.5453,
+      "peak_frame": 91
+    },
+    "tabs_torso": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "loose_armBack": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "face_frontal": {
+      "unblocked": 6578,
+      "frames": 374,
+      "over1": 1630,
+      "peak_mm": 5.5926,
+      "peak_frame": 339
+    },
+    "portrait_xor": {
+      "median_pct": 2.437,
+      "peak_pct": 5.756,
+      "peak_frame": 33
+    },
+    "rear_xor": {
+      "median_pct": 2.453,
+      "peak_pct": 5.441,
+      "peak_frame": 32
+    }
+  },
+  "E": {
+    "bodice_trim": {
+      "frames": 575,
+      "pairs": 273671,
+      "over1": 33322,
+      "peak_mm": 6.4088,
+      "peak_frame": 321
+    },
+    "skirt_leg": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_skin": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "panel_arm": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_face": {
+      "frames": 575,
+      "pairs": 255600,
+      "over1": 142837,
+      "peak_mm": 13.981,
+      "peak_frame": 125
+    },
+    "ribbon_upper": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_eye": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "hair_neck": {
+      "frames": 575,
+      "pairs": 1149764,
+      "over1": 618041,
+      "peak_mm": 10.5521,
+      "peak_frame": 255
+    },
+    "fringe_bob": {
+      "frames": 575,
+      "pairs": 853307,
+      "over1": 428730,
+      "peak_mm": 19.9031,
+      "peak_frame": 87
+    },
+    "tabs_torso": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "loose_armBack": {
+      "frames": 0,
+      "pairs": 0,
+      "over1": 0,
+      "peak_mm": 0.0,
+      "peak_frame": 1
+    },
+    "face_frontal": {
+      "unblocked": 6886,
+      "frames": 383,
+      "over1": 1676,
+      "peak_mm": 6.2133,
+      "peak_frame": 209
+    },
+    "portrait_xor": {
+      "median_pct": 2.096,
+      "peak_pct": 5.333,
+      "peak_frame": 29
+    },
+    "rear_xor": {
+      "median_pct": 2.05,
+      "peak_pct": 5.354,
+      "peak_frame": 29
+    }
+  }
+}

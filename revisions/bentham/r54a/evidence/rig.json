@@ -1,0 +1,661 @@
+{
+  "frames": 575,
+  "bones": 688,
+  "weights": 187322,
+  "rigid": 0,
+  "colliders": 0,
+  "modifiers": [
+    "ARMATURE"
+  ],
+  "hair_vertices": 24856,
+  "hair_head_only": 5364,
+  "hat_vertices": 597,
+  "hat_head_only": 597,
+  "groups": {
+    "hair": {
+      "bones": 113,
+      "weighted": 83,
+      "active": 57,
+      "keyed": 57,
+      "constraints": 0,
+      "affected": 19492,
+      "majority": 16487,
+      "max_degrees": 3.086
+    },
+    "fringe": {
+      "bones": 36,
+      "weighted": 27,
+      "active": 18,
+      "keyed": 18,
+      "constraints": 0,
+      "affected": 4430,
+      "majority": 3702,
+      "max_degrees": 1.5929
+    },
+    "front_low": {
+      "bones": 8,
+      "weighted": 6,
+      "active": 4,
+      "keyed": 4,
+      "constraints": 0,
+      "affected": 1155,
+      "majority": 1023,
+      "max_degrees": 1.5755
+    },
+    "front_side": {
+      "bones": 3,
+      "weighted": 2,
+      "active": 2,
+      "keyed": 2,
+      "constraints": 0,
+      "affected": 437,
+      "majority": 278,
+      "max_degrees": 1.5432
+    },
+    "lateral": {
+      "bones": 21,
+      "weighted": 15,
+      "active": 12,
+      "keyed": 12,
+      "constraints": 0,
+      "affected": 4481,
+      "majority": 4038,
+      "max_degrees": 3.086
+    },
+    "crown": {
+      "bones": 13,
+      "weighted": 10,
+      "active": 6,
+      "keyed": 6,
+      "constraints": 0,
+      "affected": 659,
+      "majority": 568,
+      "max_degrees": 2.1692
+    },
+    "back": {
+      "bones": 31,
+      "weighted": 23,
+      "active": 15,
+      "keyed": 15,
+      "constraints": 0,
+      "affected": 8330,
+      "majority": 6878,
+      "max_degrees": 3.065
+    },
+    "belt_a": {
+      "bones": 6,
+      "weighted": 4,
+      "active": 4,
+      "keyed": 4,
+      "constraints": 0,
+      "affected": 589,
+      "majority": 287,
+      "max_degrees": 1.1701,
+      "family_weight": 0.445,
+      "shoulders_weight": 0.4931
+    },
+    "belt_b": {
+      "bones": 14,
+      "weighted": 12,
+      "active": 12,
+      "keyed": 12,
+      "constraints": 0,
+      "affected": 1242,
+      "majority": 1071,
+      "max_degrees": 4.2284,
+      "family_weight": 0.8409,
+      "shoulders_weight": 0.0522
+    },
+    "cuff": {
+      "bones": 16,
+      "weighted": 8,
+      "active": 0,
+      "keyed": 0,
+      "constraints": 0,
+      "affected": 790,
+      "majority": 430,
+      "max_degrees": 0.0
+    },
+    "leg_blade": {
+      "bones": 48,
+      "weighted": 31,
+      "active": 0,
+      "keyed": 0,
+      "constraints": 0,
+      "affected": 9120,
+      "majority": 9120,
+      "max_degrees": 0.0
+    },
+    "pleats": {
+      "bones": 20,
+      "weighted": 15,
+      "active": 15,
+      "keyed": 15,
+      "constraints": 0,
+      "affected": 2967,
+      "majority": 1887,
+      "max_degrees": 0.7594,
+      "family_weight": 0.6233,
+      "shoulders_weight": 0.0
+    },
+    "skirt": {
+      "bones": 220,
+      "weighted": 198,
+      "active": 40,
+      "keyed": 40,
+      "constraints": 0,
+      "affected": 2312,
+      "majority": 611,
+      "max_degrees": 5.3963,
+      "family_weight": 0.3331,
+      "shoulders_weight": 0.0
+    },
+    "unused_skirt": {
+      "bones": 30,
+      "weighted": 0,
+      "active": 0,
+      "keyed": 0,
+      "constraints": 0,
+      "affected": 0,
+      "majority": 0,
+      "max_degrees": 0.0
+    },
+    "thigh": {
+      "bones": 2,
+      "weighted": 2,
+      "active": 0,
+      "keyed": 0,
+      "constraints": 0,
+      "affected": 613,
+      "majority": 390,
+      "max_degrees": 0.0
+    }
+  },
+  "roots": 26,
+  "branches": {
+    "dyn_fronthair_c_04_l_end": {
+      "root": "dyn_fronthair_c_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_fronthair_c_01_l",
+        "dyn_fronthair_c_02_l"
+      ],
+      "distal": "dyn_fronthair_c_03_l",
+      "distal_rotates": false,
+      "influenced": 480,
+      "majority": 217
+    },
+    "dyn_sidehair_b_04_l_end": {
+      "root": "dyn_sidehair_b_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_sidehair_b_01_l",
+        "dyn_sidehair_b_02_l"
+      ],
+      "distal": "dyn_sidehair_b_03_l",
+      "distal_rotates": false,
+      "influenced": 939,
+      "majority": 621
+    },
+    "dyn_sidehair_c_03_l_end": {
+      "root": "dyn_sidehair_b_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_sidehair_b_01_l",
+        "dyn_sidehair_c_01_l",
+        "dyn_sidehair_c_02_l"
+      ],
+      "distal": "dyn_sidehair_c_02_l",
+      "distal_rotates": true,
+      "influenced": 649,
+      "majority": 474
+    },
+    "dyn_sidetophair_04_l_end": {
+      "root": "dyn_sidetophair_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_sidetophair_01_l",
+        "dyn_sidetophair_02_l"
+      ],
+      "distal": "dyn_sidetophair_03_l",
+      "distal_rotates": false,
+      "influenced": 251,
+      "majority": 141
+    },
+    "dyn_backsidehair_a_04_l_end": {
+      "root": "dyn_backsidehair_a_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_backsidehair_a_01_l",
+        "dyn_backsidehair_a_02_l"
+      ],
+      "distal": "dyn_backsidehair_a_03_l",
+      "distal_rotates": false,
+      "influenced": 525,
+      "majority": 278
+    },
+    "dyn_backsidehair_a_04_r_end": {
+      "root": "dyn_backsidehair_a_01_r",
+      "segments": 3,
+      "rotating": [
+        "dyn_backsidehair_a_01_r",
+        "dyn_backsidehair_a_02_r"
+      ],
+      "distal": "dyn_backsidehair_a_03_r",
+      "distal_rotates": false,
+      "influenced": 1259,
+      "majority": 571
+    },
+    "dyn_sidehair_a_04_r_end": {
+      "root": "dyn_sidehair_a_01_r",
+      "segments": 3,
+      "rotating": [
+        "dyn_sidehair_a_01_r",
+        "dyn_sidehair_a_02_r"
+      ],
+      "distal": "dyn_sidehair_a_03_r",
+      "distal_rotates": false,
+      "influenced": 724,
+      "majority": 416
+    },
+    "dyn_sidehair_b_03_r_end": {
+      "root": "dyn_sidehair_a_01_r",
+      "segments": 3,
+      "rotating": [
+        "dyn_sidehair_a_01_r",
+        "dyn_sidehair_b_01_r",
+        "dyn_sidehair_b_02_r"
+      ],
+      "distal": "dyn_sidehair_b_02_r",
+      "distal_rotates": true,
+      "influenced": 494,
+      "majority": 312
+    },
+    "dyn_backhair_04_l_end": {
+      "root": "dyn_backhair_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_backhair_01_l",
+        "dyn_backhair_02_l"
+      ],
+      "distal": "dyn_backhair_03_l",
+      "distal_rotates": false,
+      "influenced": 802,
+      "majority": 258
+    },
+    "dyn_backhair_04_r_end": {
+      "root": "dyn_backhair_01_r",
+      "segments": 3,
+      "rotating": [
+        "dyn_backhair_01_r",
+        "dyn_backhair_02_r"
+      ],
+      "distal": "dyn_backhair_03_r",
+      "distal_rotates": false,
+      "influenced": 659,
+      "majority": 455
+    },
+    "dyn_backsidehair_b_01_r_end": {
+      "root": "dyn_backsidehair_b_04_r",
+      "segments": 3,
+      "rotating": [
+        "dyn_backsidehair_b_02_r"
+      ],
+      "distal": "dyn_backsidehair_b_02_r",
+      "distal_rotates": true,
+      "influenced": 1177,
+      "majority": 394
+    },
+    "dyn_backsidehair_c_03_r_end": {
+      "root": "dyn_backsidehair_b_04_r",
+      "segments": 5,
+      "rotating": [
+        "dyn_backsidehair_b_02_r",
+        "dyn_backsidehair_c_01_r",
+        "dyn_backsidehair_c_02_r"
+      ],
+      "distal": "dyn_backsidehair_c_02_r",
+      "distal_rotates": true,
+      "influenced": 426,
+      "majority": 303
+    },
+    "dyn_frontlowhair_04_l_end": {
+      "root": "dyn_frontlowhair_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_frontlowhair_01_l",
+        "dyn_frontlowhair_02_l"
+      ],
+      "distal": "dyn_frontlowhair_03_l",
+      "distal_rotates": false,
+      "influenced": 527,
+      "majority": 389
+    },
+    "dyn_backlowhair_04_l_end": {
+      "root": "dyn_backlowhair_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_backlowhair_01_l",
+        "dyn_backlowhair_02_l"
+      ],
+      "distal": "dyn_backlowhair_03_l",
+      "distal_rotates": false,
+      "influenced": 1106,
+      "majority": 257
+    },
+    "dyn_sidehair_a_04_l_end": {
+      "root": "dyn_sidehair_a_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_sidehair_a_01_l",
+        "dyn_sidehair_a_02_l"
+      ],
+      "distal": "dyn_sidehair_a_03_l",
+      "distal_rotates": false,
+      "influenced": 767,
+      "majority": 602
+    },
+    "dyn_backlowhair_04_r_end": {
+      "root": "dyn_backlowhair_01_r",
+      "segments": 3,
+      "rotating": [
+        "dyn_backlowhair_01_r",
+        "dyn_backlowhair_02_r"
+      ],
+      "distal": "dyn_backlowhair_03_r",
+      "distal_rotates": false,
+      "influenced": 825,
+      "majority": 191
+    },
+    "dyn_frontsidehair_a_03_r_end": {
+      "root": "dyn_frontsidehair_a_01_r",
+      "segments": 2,
+      "rotating": [
+        "dyn_frontsidehair_a_01_r",
+        "dyn_frontsidehair_a_02_r"
+      ],
+      "distal": "dyn_frontsidehair_a_02_r",
+      "distal_rotates": true,
+      "influenced": 363,
+      "majority": 143
+    },
+    "dyn_fronthair_a_04_l_end": {
+      "root": "dyn_fronthair_a_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_fronthair_a_01_l",
+        "dyn_fronthair_a_02_l"
+      ],
+      "distal": "dyn_fronthair_a_03_l",
+      "distal_rotates": false,
+      "influenced": 830,
+      "majority": 316
+    },
+    "dyn_fronthair_b_03_r_end": {
+      "root": "dyn_fronthair_b_01_r",
+      "segments": 2,
+      "rotating": [
+        "dyn_fronthair_b_01_r",
+        "dyn_fronthair_b_02_r"
+      ],
+      "distal": "dyn_fronthair_b_02_r",
+      "distal_rotates": true,
+      "influenced": 402,
+      "majority": 166
+    },
+    "dyn_fronthair_b_03_l_end": {
+      "root": "dyn_fronthair_b_01_l",
+      "segments": 2,
+      "rotating": [
+        "dyn_fronthair_b_01_l",
+        "dyn_fronthair_b_02_l"
+      ],
+      "distal": "dyn_fronthair_b_02_l",
+      "distal_rotates": true,
+      "influenced": 235,
+      "majority": 115
+    },
+    "dyn_sidehair_d_03_l_end": {
+      "root": "dyn_sidehair_d_01_l",
+      "segments": 2,
+      "rotating": [
+        "dyn_sidehair_d_01_l",
+        "dyn_sidehair_d_02_l"
+      ],
+      "distal": "dyn_sidehair_d_02_l",
+      "distal_rotates": true,
+      "influenced": 99,
+      "majority": 67
+    },
+    "dyn_frontlowhair_04_r_end": {
+      "root": "dyn_frontlowhair_01_r",
+      "segments": 3,
+      "rotating": [
+        "dyn_frontlowhair_01_r",
+        "dyn_frontlowhair_02_r"
+      ],
+      "distal": "dyn_frontlowhair_03_r",
+      "distal_rotates": false,
+      "influenced": 446,
+      "majority": 273
+    },
+    "dyn_fronthair_a_04_m_end": {
+      "root": "dyn_fronthair_a_01_m",
+      "segments": 3,
+      "rotating": [
+        "dyn_fronthair_a_01_m",
+        "dyn_fronthair_a_02_m"
+      ],
+      "distal": "dyn_fronthair_a_03_m",
+      "distal_rotates": false,
+      "influenced": 673,
+      "majority": 457
+    },
+    "dyn_fronthair_b_04_m_end": {
+      "root": "dyn_fronthair_b_01_m",
+      "segments": 3,
+      "rotating": [
+        "dyn_fronthair_b_01_m",
+        "dyn_fronthair_b_02_m"
+      ],
+      "distal": "dyn_fronthair_b_03_m",
+      "distal_rotates": false,
+      "influenced": 594,
+      "majority": 389
+    },
+    "dyn_fronthair_c_05_r_end": {
+      "root": "dyn_fronthair_c_01_r",
+      "segments": 4,
+      "rotating": [
+        "dyn_fronthair_c_01_r",
+        "dyn_fronthair_c_02_r"
+      ],
+      "distal": "dyn_fronthair_c_04_r",
+      "distal_rotates": false,
+      "influenced": 103,
+      "majority": 67
+    },
+    "dyn_fronthair_a_05_r_end": {
+      "root": "dyn_fronthair_a_01_r",
+      "segments": 4,
+      "rotating": [
+        "dyn_fronthair_a_01_r",
+        "dyn_fronthair_a_02_r"
+      ],
+      "distal": "dyn_fronthair_a_04_r",
+      "distal_rotates": false,
+      "influenced": 194,
+      "majority": 97
+    },
+    "dyn_fronthair_c_04_m_end": {
+      "root": "dyn_fronthair_c_01_m",
+      "segments": 3,
+      "rotating": [
+        "dyn_fronthair_c_01_m",
+        "dyn_fronthair_c_02_m"
+      ],
+      "distal": "dyn_fronthair_c_03_m",
+      "distal_rotates": false,
+      "influenced": 193,
+      "majority": 141
+    },
+    "dyn_backtophair_05_l_end": {
+      "root": "dyn_backtophair_01_l",
+      "segments": 4,
+      "rotating": [
+        "dyn_backtophair_01_l",
+        "dyn_backtophair_02_l"
+      ],
+      "distal": "dyn_backtophair_04_l",
+      "distal_rotates": false,
+      "influenced": 122,
+      "majority": 73
+    },
+    "dyn_leftbacktophair_04_l_end": {
+      "root": "dyn_leftbacktophair_01_l",
+      "segments": 3,
+      "rotating": [
+        "dyn_leftbacktophair_01_l",
+        "dyn_leftbacktophair_02_l"
+      ],
+      "distal": "dyn_leftbacktophair_03_l",
+      "distal_rotates": false,
+      "influenced": 134,
+      "majority": 75
+    }
+  },
+  "residual": {
+    "fringe_centre": {
+      "n": 987,
+      "mount": "頭",
+      "fraction_in_frame": 1.0,
+      "p95_mm": 1.5538,
+      "peak_mm": 3.842,
+      "peak_frame": 75,
+      "calm_p95_mm": 0.4366,
+      "p95_px": 0.598,
+      "calm_p95_px": 0.2387,
+      "calm_R53_vs_R52_px": 0.0442
+    },
+    "fringe_outer": {
+      "n": 1698,
+      "mount": "頭",
+      "fraction_in_frame": 1.0,
+      "p95_mm": 1.2269,
+      "peak_mm": 4.24,
+      "peak_frame": 329,
+      "calm_p95_mm": 0.499,
+      "p95_px": 0.5521,
+      "calm_p95_px": 0.3388,
+      "calm_R53_vs_R52_px": 0.0507
+    },
+    "lateral": {
+      "n": 3326,
+      "mount": "頭",
+      "fraction_in_frame": 1.0,
+      "p95_mm": 2.9292,
+      "peak_mm": 7.725,
+      "peak_frame": 329,
+      "calm_p95_mm": 1.1679,
+      "p95_px": 1.2374,
+      "calm_p95_px": 0.7106,
+      "calm_R53_vs_R52_px": 0.0931
+    },
+    "low_front": {
+      "n": 662,
+      "mount": "頭",
+      "fraction_in_frame": 1.0,
+      "p95_mm": 1.7891,
+      "peak_mm": 4.045,
+      "peak_frame": 75,
+      "calm_p95_mm": 0.5942,
+      "p95_px": 0.7436,
+      "calm_p95_px": 0.2702,
+      "calm_R53_vs_R52_px": 0.0481
+    },
+    "rear": {
+      "n": 4806,
+      "mount": "頭",
+      "fraction_in_frame": 1.0,
+      "p95_mm": 2.3384,
+      "peak_mm": 11.653,
+      "peak_frame": 75,
+      "calm_p95_mm": 0.988,
+      "p95_px": 0.9046,
+      "calm_p95_px": 0.4735,
+      "calm_R53_vs_R52_px": 0.1491
+    },
+    "crown": {
+      "n": 469,
+      "mount": "頭",
+      "fraction_in_frame": 1.0,
+      "p95_mm": 3.2401,
+      "peak_mm": 12.162,
+      "peak_frame": 329,
+      "calm_p95_mm": 1.4864,
+      "p95_px": 1.2887,
+      "calm_p95_px": 0.9781,
+      "calm_R53_vs_R52_px": 0.45
+    },
+    "ribbon": {
+      "n": 429,
+      "mount": "上半身3",
+      "fraction_in_frame": 0.955,
+      "p95_mm": 34.7966,
+      "peak_mm": 101.81,
+      "peak_frame": 455,
+      "calm_p95_mm": 6.2846,
+      "p95_px": 11.8765,
+      "calm_p95_px": 3.0807,
+      "calm_R53_vs_R52_px": 0.7071
+    },
+    "tab_l": {
+      "n": 90,
+      "mount": "左腕",
+      "fraction_in_frame": 0.965,
+      "p95_mm": 34.2195,
+      "peak_mm": 62.087,
+      "peak_frame": 1,
+      "calm_p95_mm": 34.8454,
+      "p95_px": 21.3965,
+      "calm_p95_px": 22.1161,
+      "calm_R53_vs_R52_px": 0.0505
+    },
+    "tab_r": {
+      "n": 151,
+      "mount": "右腕",
+      "fraction_in_frame": 0.999,
+      "p95_mm": 72.6562,
+      "peak_mm": 84.537,
+      "peak_frame": 483,
+      "calm_p95_mm": 73.7518,
+      "p95_px": 44.0037,
+      "calm_p95_px": 45.1537,
+      "calm_R53_vs_R52_px": 0.113
+    },
+    "pleats": {
+      "n": 523,
+      "mount": "下半身",
+      "fraction_in_frame": 0.847,
+      "p95_mm": 5.653,
+      "peak_mm": 18.038,
+      "peak_frame": 453,
+      "calm_p95_mm": 5.3897,
+      "p95_px": 2.6698,
+      "calm_p95_px": 2.57,
+      "calm_R53_vs_R52_px": 0.3058
+    },
+    "skirt": {
+      "n": 158,
+      "mount": "下半身",
+      "fraction_in_frame": 0.653,
+      "p95_mm": 51.0963,
+      "peak_mm": 101.678,
+      "peak_frame": 349,
+      "calm_p95_mm": 50.6256,
+      "p95_px": 18.7436,
+      "calm_p95_px": 19.2736,
+      "calm_R53_vs_R52_px": 0.5372
+    }
+  }
+}

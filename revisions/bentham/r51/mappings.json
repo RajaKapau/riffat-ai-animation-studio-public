@@ -1,0 +1,132 @@
+{
+  "脸": {
+    "material": "MI_BenthamDefault_C_Face01_A",
+    "role": "face",
+    "maps": {
+      "base": "T_BenthamDefault_Face01_A_D.png",
+      "sdf": "T_BenthamDefault_Face01_A_SDF.png",
+      "ao": "T_BenthamDefault_Face01_A_DynAO.png",
+      "spec": "T_BenthamDefault_Face01_A_Specular.png"
+    }
+  },
+  "眼睛": {
+    "material": "MI_BenthamDefault_C_Pupil01_A",
+    "role": "pupil",
+    "maps": {
+      "base": "T_BenthamDefault_Pupil01_A_D.png",
+      "normal": "T_BenthamDefault_Pupil01_A_N.png",
+      "sdf": "T_BenthamDefault_Face01_A_SDF.png",
+      "caustic": "T_BenthamDefault_Pupil01_A_Caustic.png"
+    }
+  },
+  "瞳环": {
+    "material": "MI_BenthamDefault_C_IrisRing01_A",
+    "role": "keep",
+    "maps": {
+      "base": "T_BenthamDefault_EyeTrans01_A_D.png",
+      "sdf": "T_BenthamDefault_Face01_A_SDF.png"
+    }
+  },
+  "眼角膜": {
+    "material": "MI_BenthamDefault_C_Cornea01_A",
+    "role": "cornea",
+    "maps": {
+      "base": "T_BenthamDefault_Pupil01_A_D.png",
+      "sdf": "T_BenthamDefault_Face01_A_SDF.png",
+      "glow": "T_BenthamDefault_Pupil01_A_E.png"
+    }
+  },
+  "睫毛影": {
+    "material": "MI_BenthamDefault_C_LashShadow01_A",
+    "role": "keep",
+    "maps": {
+      "base": "T_BenthamDefault_EyeTrans01_A_D.png"
+    }
+  },
+  "表情": {
+    "material": "MI_BenthamDefault_C_Special01_A",
+    "role": "keep",
+    "maps": {
+      "base": "T_BenthamDefault_Special01_A_D.png",
+      "sdf": "T_BenthamDefault_Face01_A_SDF.png",
+      "spec": "T_BenthamDefault_Face01_A_Specular.png"
+    }
+  },
+  "皮肤": {
+    "material": "MI_BenthamDefault_C_Skin01_A",
+    "role": "skin",
+    "maps": {
+      "base": "T_BenthamDefault_Skin01_A_D.png",
+      "normal": "T_BenthamDefault_Skin01_A_N.png",
+      "mra": "T_BenthamDefault_Skin01_A_MRA.png"
+    }
+  },
+  "衣服": {
+    "material": "MI_BenthamDefault_C_Body01_A",
+    "role": "fabric",
+    "maps": {
+      "base": "T_BenthamDefault_Body01_A_D.png",
+      "normal": "T_BenthamDefault_Body01_A_N.png",
+      "mra": "T_BenthamDefault_Body01_A_MRA.png",
+      "aniso": "T_BenthamDefault_Body01_A_AnisoMaskSP.png"
+    }
+  },
+  "衣服2": {
+    "material": "MI_BenthamDefault_C_Body01_B01",
+    "role": "cloth",
+    "maps": {
+      "base": "T_BenthamDefault_Body01_B_D.png",
+      "normal": "T_BenthamDefault_Body01_B_N.png",
+      "mra": "T_BenthamDefault_Body01_B_MRA.png",
+      "aniso": "T_BenthamDefault_Body01_B_AnisoMaskSP.png"
+    }
+  },
+  "衣服3": {
+    "material": "MI_BenthamDefault_C_Body01_B02",
+    "role": "stocking",
+    "maps": {
+      "base": "T_BenthamDefault_Body01_B_D.png",
+      "normal": "T_BenthamDefault_Body01_B_N.png",
+      "mra": "T_BenthamDefault_Body01_B_MRA.png"
+    }
+  },
+  "头饰": {
+    "material": "MI_BenthamDefault_C_Hat01_A",
+    "role": "metal",
+    "maps": {
+      "base": "T_BenthamDefault_Hat01_A_D.png",
+      "normal": "T_BenthamDefault_Hat01_A_N.png",
+      "mra": "T_BenthamDefault_Hat01_A_MRA.png"
+    }
+  },
+  "头发": {
+    "material": "MI_BenthamDefault_C_Hair01_A01",
+    "role": "hair",
+    "maps": {
+      "base": "T_BenthamDefault_Hair01_A_D.png",
+      "normal": "T_BenthamDefault_Hair01_A_N.png",
+      "aniso": "T_BenthamDefault_Hair01_A_AnisoMaskPS.png",
+      "prom": "T_BenthamDefault_Hair01_A_PromMask.png"
+    }
+  },
+  "头发2": {
+    "material": "MI_BenthamDefault_C_Hair01_A02",
+    "role": "hair",
+    "maps": {
+      "base": "T_BenthamDefault_Hair01_A_D.png",
+      "normal": "T_BenthamDefault_Hair01_A_N.png",
+      "aniso": "T_BenthamDefault_Hair01_A_AnisoMaskPS.png",
+      "prom": "T_BenthamDefault_Hair01_A_PromMask.png"
+    }
+  },
+  "Legblade01_A": {
+    "material": "MI_BenthamDefault_C_Legblade01_A",
+    "role": "keep",
+    "maps": {}
+  },
+  "Legblade01_B": {
+    "material": "MI_BenthamDefault_C_Legblade01_B",
+    "role": "keep",
+    "maps": {}
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "frame_aspect": 0.5625,
+  "sensor": 36,
+  "head": 8,
+  "eyes": [
+    10,
+    15
+  ],
+  "pupils": [
+    13,
+    18
+  ],
+  "shoulders": [
+    162,
+    225
+  ],
+  "elbows": [
+    164,
+    227
+  ],
+  "wrists": [
+    166,
+    229
+  ],
+  "upper_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+  ],
+  "hair_slots": [
+    10,
+    11,
+    12
+  ],
+  "rig_front": [
+    0,
+    -1,
+    0
+  ],
+  "portrait": [
+    0,
+    2,
+    4
+  ],
+  "cu": {
+    "A": {
+      "angles": [
+        20,
+        35,
+        41
+      ],
+      "elevation": -1,
+      "span": 0.87,
+      "lens": 76,
+      "head_gain": 0.56,
+      "arm": 0,
+      "eye_gain": 0.36,
+      "right_arm": 0
+    },
+    "B": {
+      "angles": [
+        14,
+        26,
+        31
+      ],
+      "elevation": -3,
+      "span": 0.82,
+      "lens": 68,
+      "head_gain": 0.68,
+      "arm": 11,
+      "eye_gain": 0.43,
+      "right_arm": 6
+    },
+    "C": {
+      "angles": [
+        35,
+        53,
+        56
+      ],
+      "elevation": 1,
+      "span": 0.89,
+      "lens": 72,
+      "head_gain": 0.53,
+      "arm": 7,
+      "eye_gain": 0.4,
+      "right_arm": 3
+    },
+    "D": {
+      "angles": [
+        18,
+        41,
+        47
+      ],
+      "elevation": -1,
+      "span": 0.84,
+      "lens": 74,
+      "head_gain": 0.78,
+      "arm": 9,
+      "eye_gain": 0.43,
+      "right_arm": 5
+    }
+  },
+  "nc": {
+    "A": {
+      "angle": -15,
+      "elevation": 5,
+      "lens": 68,
+      "head_gain": 0.65,
+      "eye_gain": 0.35
+    },
+    "B": {
+      "angle": -20,
+      "elevation": 7,
+      "lens": 63,
+      "head_gain": 0.66,
+      "eye_gain": 0.36
+    },
+    "C": {
+      "angle": -30,
+      "elevation": 10,
+      "lens": 54,
+      "head_gain": 0.68,
+      "eye_gain": 0.37
+    },
+    "D": {
+      "angle": -17.5,
+      "elevation": 8,
+      "lens": 58,
+      "head_gain": 0.79,
+      "eye_gain": 0.36
+    }
+  },
+  "eye_limit": 5.5,
+  "head_limit": [
+    24,
+    33
+  ],
+  "damping": 1.45,
+  "minimum_nc_span": 1.21
+}

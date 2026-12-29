@@ -1,0 +1,7 @@
+-r revisions/bentham/r61/scripts/requirements.txt
+scipy>=1.14,<2
+Pillow>=11
+jsonschema>=4,<5
+matplotlib>=3.9,<4
+moderngl>=5.12,<6
+glcontext>=3,<4

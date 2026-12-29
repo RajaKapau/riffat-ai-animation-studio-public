@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "rig": "Bentham_arm",
+  "mesh": "Bentham_mesh",
+  "height": 1.8,
+  "sole_ceiling": 0.18,
+  "forefoot_y": -0.045,
+  "hip_width": 0.166,
+  "side_sign": 1,
+  "roles": {
+    "root": "全ての親",
+    "center": "センター",
+    "groove": "グルーブ",
+    "waist": "腰",
+    "pelvis": "下半身",
+    "spine": "上半身",
+    "thorax": "上半身2",
+    "chest": "上半身3",
+    "neck": "首",
+    "head": "頭",
+    "eyeL": "左目",
+    "eyeR": "右目",
+    "hipL": "左足",
+    "kneeL": "左ひざ",
+    "ankleL": "左足首",
+    "toeL": "左足先EX",
+    "shoulderL": "左肩",
+    "armL": "左腕",
+    "elbowL": "左ひじ",
+    "wristL": "左手首",
+    "hipR": "右足",
+    "kneeR": "右ひざ",
+    "ankleR": "右足首",
+    "toeR": "右足先EX",
+    "shoulderR": "右肩",
+    "armR": "右腕",
+    "elbowR": "右ひじ",
+    "wristR": "右手首"
+  },
+  "face_slot": 0,
+  "baseline": {
+    "bust_size": 7,
+    "bust_shape": 1,
+    "Bounce": 4
+  },
+  "min_height": 0.004,
+  "preview_maps": {
+    "2": "tex/T_BenthamDefault_EyeTrans01_A_D.png",
+    "4": "tex/T_BenthamDefault_EyeTrans01_A_D.png",
+    "5": "tex/T_BenthamDefault_Special01_A_D.png",
+    "13": "tex/T_BenthamDefault_Legblade01_A_D.png"
+  },
+  "body_weight": {
+    "legs": 0.2,
+    "trunk": 0.42,
+    "arms": 0.05,
+    "head": 0.08
+  },
+  "checks": {
+    "fabric": 7,
+    "torso": [
+      6,
+      7,
+      8
+    ],
+    "skirt": 8,
+    "leg": 9,
+    "skin": 6,
+    "stress_edge": [
+      18007,
+      18008
+    ],
+    "regions": {
+      "anchor": {
+        "z_min": 1.31,
+        "z_max": 1.37,
+        "width": 0.1
+      },
+      "trim": {
+        "width": 0.16,
+        "y_max": -0.02,
+        "z_min": 1.22,
+        "z_max": 1.48
+      },
+      "skirt": {
+        "z_max": 0.99,
+        "width": 0.2
+      },
+      "leg": {
+        "z_min": 0.68
+      },
+      "panel": {
+        "z_min": 1.24,
+        "y_max": -0.085,
+        "width": 0.15
+      },
+      "skin": {
+        "z_min": 1.25,
+        "z_max": 1.425
+      },
+      "arm": {
+        "x_outer": 0.2
+      }
+    }
+  }
+}

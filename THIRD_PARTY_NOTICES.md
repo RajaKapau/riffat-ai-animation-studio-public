@@ -1,0 +1,32 @@
+# Hak dan dependensi
+
+Kode asli proyek yang dapat didistribusikan dilisensikan di bawah GPL-3.0-only sesuai LICENSE. Pemegang hak adalah kontributor masing-masing. Pastikan hak atas setiap kontribusi baru sebelum penggabungan. Pertahankan atribusi dan sumber yang sesuai saat redistribusi. Ketentuan ini tidak mencakup aset atau pustaka eksternal.
+
+## Runtime dan alat
+
+Tidak ada installer biner, driver, wheel, add-on, shader pihak ketiga atau model dalam pohon ini. Periksa versi dan isi distribusi yang sebenarnya sebelum membundel perangkat lunak lain.
+
+| Komponen | Ketentuan dan batas |
+|---|---|
+| Blender 4.3.2 dan validasi lama 4.5 LTS, bpy, bmesh, mathutils | Blender GPL-2.0-or-later dengan komponen tersendiri. Skrip integrasi diusulkan GPL-3.0-only. Cycles dan OpenImageDenoise upstream Apache-2.0. |
+| MMD Tools 4.5.14, VRM Add-on 4.10.5 | Manifest yang ditinjau menyebut GPL-3.0-or-later untuk MMD Tools dan MIT serta GPL-3.0-or-later untuk VRM. Instal terpisah, baca ketentuan tiap komponen. |
+| Python, NumPy, SciPy | PSF-2.0, BSD-3-Clause, BSD-3-Clause. Distribusi wheel dapat menambahkan BLAS dan runtime lain. |
+| OpenCV headless, Pillow, Matplotlib, jsonschema | OpenCV Apache-2.0, wrapper opencv-python MIT, Pillow 13 MIT-CMU, Matplotlib lisensi berbasis PSF, jsonschema MIT. Codec wheel terpisah. |
+| ModernGL, glcontext, Mesa EGL, LLVM | ModernGL dan glcontext MIT. Mesa terutama MIT dengan komponen lain, LLVM Apache-2.0 WITH LLVM-exception. |
+| Binding oidn 0.2.1 | Apache-2.0 menurut metadata paket.  Opsional untuk denoise historis E.2. Verifikasi hak wrapper dan library terkemas sesuai build sebelum bundling. R6.1 memakai denoiser Blender. |
+| FFmpeg dan ffprobe, libx264, AAC | FFmpeg LGPL-2.1-or-later atau GPL sesuai build. libx264 GPL atau lisensi komersial. Gunakan build yang sah. Hak paten codec menurut yurisdiksi terpisah. |
+| NVIDIA RTX, CUDA, OptiX, nvidia-smi | Proprietary, syarat NVIDIA pada host. Tidak ada SDK atau driver yang disalin. |
+| Bash, Git, GNU coreutils, grep, sed, awk, GCC, OpenMP, C++ runtime | Alat sistem eksternal. Bash/coreutils GNU GPLv3+, Git GPLv2, GCC GPLv3+ dan pengecualian runtime yang berlaku. Implementasi awk bervariasi. |
+| rclone, curl, xz, unzip, ImageMagick dan DejaVu | MIT, curl license, XZ lintas komponen, Info-ZIP, ImageMagick License dan ketentuan font DejaVu/Bitstream. Semua dipasang terpisah. |
+| apt, pip dan pustaka host | apt GPL, pip MIT. X11 dan GL bergantung distribusi. Audit ulang bila membuat image atau paket dependensi. |
+
+## Referensi dan konten
+
+- Bentham MMD oleh SheepyLord / Happy Elements K.K. Bars Motion + Camera Edit oleh AlizeeMMD. Izin distribusi PMX, animasi VMD, properti, tekstur, musik dan video tidak diberikan oleh proyek ini. Periksa hak pencipta koreografi, komposisi dan rekaman secara terpisah.
+- Pixiv VRM dan CMU motion tunduk pada ketentuan aset masing-masing. VSCO 2 Community Edition ditandai CC0 di sumber, periksa sampel yang dipakai. Fox melibatkan CC0 dan CC BY 4.0, lihat kredit pada revisions/scene_runner/fox_test.py. Tidak disertakan. Data trend sintetis hanya merujuk sumber.
+- Referensi shader lama meliputi PaoloESAN/gacha-setup, Endfield Toon Addon dan endfieldtools (GPLv3), Endfield Character Rendering dan NiloCat (MIT), silverpalace-blender (CC BY 4.0), Filament (Apache-2.0) serta studi shader game. Tidak ada library shader atau cuplikan media eksternal yang dilisensikan ulang. Eksperimen C lama memerlukan library eksternal. Baseline memakai graf Pearlescent proyek.
+- Arsip pemulihan R4 tidak memberikan izin redistribusi kode yang jelas. Direktori r4original dikecualikan. Sampler check_scene.py tetap berasal dari skill proyek yang tercatat terpisah sebelum pemulihan. Referensi visual dan antarmuka dependensi tidak mengalihkan hak atas implementasi pihak ketiga. Nama produk digunakan untuk identifikasi. Tidak ada klaim afiliasi.
+
+Pustaka Python transitif mengikuti pemberitahuan distribusinya masing-masing. Termasuk attrs, referencing, rpds-py, jsonschema-specifications, fonttools, packaging, pyparsing, kiwisolver, contourpy, cycler, python-dateutil, tzdata dan typing-extensions. Daftar versi lingkungan uji serta metadata lisensi ditinjau terpisah dari lisensi kode proyek. Jangan menyertakan virtual environment atau dependensi terkompilasi ke Git.
+
+Pada lingkungan uji, attrs, fonttools, jsonschema beserta specifications, pyparsing, referencing dan rpds-py berlisensi MIT. Contourpy, cycler, kiwisolver dan python-dateutil memakai keluarga BSD. Packaging Apache-2.0 atau BSD-2-Clause, tzdata Apache-2.0, typing-extensions PSF-2.0. Ketentuan wheel tertentu dapat berbeda.

@@ -1,0 +1,212 @@
+{
+  "Bentham-AD": {
+    "frames": 575,
+    "size": [
+      1256,
+      640
+    ],
+    "fps": 30,
+    "seconds": 19.1667,
+    "audio_seconds": 19.166,
+    "peak_delta_at": [
+      72,
+      71,
+      72,
+      71
+    ],
+    "mean_change": [
+      1.780801773071289,
+      1.8524667024612427,
+      1.784252405166626,
+      1.8188117742538452
+    ],
+    "offset_peak_vs_A": [
+      0,
+      0,
+      0
+    ]
+  },
+  "Front": {
+    "frames": 575,
+    "size": [
+      1256,
+      640
+    ],
+    "fps": 30,
+    "seconds": 19.1667,
+    "audio_seconds": 19.166,
+    "peak_delta_at": [
+      72,
+      72,
+      72,
+      72
+    ],
+    "mean_change": [
+      1.780868411064148,
+      1.7908697128295898,
+      1.8464550971984863,
+      1.786425232887268
+    ],
+    "offset_peak_vs_A": [
+      0,
+      0,
+      0
+    ]
+  },
+  "Side": {
+    "frames": 575,
+    "size": [
+      1256,
+      640
+    ],
+    "fps": 30,
+    "seconds": 19.1667,
+    "audio_seconds": 19.166,
+    "peak_delta_at": [
+      71,
+      71,
+      71,
+      71
+    ],
+    "mean_change": [
+      1.85390305519104,
+      1.7884763479232788,
+      1.797229290008545,
+      1.8188234567642212
+    ],
+    "offset_peak_vs_A": [
+      0,
+      0,
+      0
+    ]
+  },
+  "Rear": {
+    "frames": 366,
+    "size": [
+      1256,
+      640
+    ],
+    "fps": 30,
+    "seconds": 12.2,
+    "audio_seconds": 0,
+    "peak_delta_at": [
+      79,
+      79,
+      79,
+      79
+    ],
+    "mean_change": [
+      1.0991413593292236,
+      1.1115528345108032,
+      1.1727933883666992,
+      1.1036845445632935
+    ],
+    "offset_peak_vs_A": [
+      0,
+      0,
+      0
+    ],
+    "repeated_pair_error": 0.010829505510628223,
+    "successive_pose_error": 1.6288275718688965
+  },
+  "Quarter": {
+    "frames": 366,
+    "size": [
+      1256,
+      640
+    ],
+    "fps": 30,
+    "seconds": 12.2,
+    "audio_seconds": 0,
+    "peak_delta_at": [
+      123,
+      123,
+      123,
+      123
+    ],
+    "mean_change": [
+      0.9008041024208069,
+      0.9130687713623047,
+      0.9881575107574463,
+      0.9149941802024841
+    ],
+    "offset_peak_vs_A": [
+      0,
+      0,
+      0
+    ],
+    "repeated_pair_error": 0.0144010279327631,
+    "successive_pose_error": 1.343438744544983
+  },
+  "Slow": {
+    "frames": 488,
+    "size": [
+      1256,
+      640
+    ],
+    "fps": 30,
+    "seconds": 16.2667,
+    "audio_seconds": 0,
+    "peak_delta_at": [
+      245,
+      245,
+      245,
+      245
+    ],
+    "mean_change": [
+      0.6643273234367371,
+      0.6499971747398376,
+      0.6619505882263184,
+      0.6383799910545349
+    ],
+    "repeated_pair_error": 0.017922120168805122,
+    "successive_pose_error": 1.2920223474502563
+  },
+  "Bars-ABCD": {
+    "frames": 108,
+    "size": [
+      1048,
+      616
+    ],
+    "fps": 30,
+    "seconds": 3.6,
+    "audio_seconds": 0,
+    "peak_delta_at": [
+      37,
+      37,
+      37,
+      37
+    ],
+    "mean_change": [
+      3.8130767345428467,
+      3.917248010635376,
+      4.158083438873291,
+      4.092319965362549
+    ],
+    "offset_peak_vs_A": [
+      0,
+      0,
+      0
+    ],
+    "repeated_pair_error": 0.015361087396740913,
+    "successive_pose_error": 5.42842435836792
+  },
+  "Bars-D": {
+    "frames": 261,
+    "size": [
+      252,
+      448
+    ],
+    "fps": 30,
+    "seconds": 8.7,
+    "audio_seconds": 8.7,
+    "peak_delta_at": [
+      202
+    ],
+    "mean_change": [
+      4.652877330780029
+    ],
+    "repeated_pair_error": 0.004020883701741695,
+    "successive_pose_error": 6.773752689361572
+  }
+}

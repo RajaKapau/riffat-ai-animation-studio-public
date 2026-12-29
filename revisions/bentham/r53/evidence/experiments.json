@@ -1,0 +1,44 @@
+{
+  "rebuild_static_and_curves_match": true,
+  "rebuilt_scene_frames_per_variant": 13,
+  "repeat_arrays": {
+    "D.npz": true,
+    "C.npz": true,
+    "A.npz": true,
+    "layers.npz": true,
+    "B.npz": true
+  },
+  "unguarded_D": {
+    "bodice_trim": [
+      273671,
+      575,
+      6.408756256103516
+    ],
+    "skirt_leg": [
+      8,
+      1,
+      2.7112932205200195
+    ],
+    "panel_skin": [
+      0,
+      0,
+      0.0
+    ],
+    "panel_arm": [
+      1,
+      1,
+      2.0472748279571533
+    ],
+    "hair_face": [
+      276809,
+      575,
+      10.722295761108398
+    ],
+    "ribbon_upper": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  "solver": "fit 5145 105 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 0.0032000002"
+}

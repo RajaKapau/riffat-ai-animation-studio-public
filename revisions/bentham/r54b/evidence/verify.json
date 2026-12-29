@@ -1,0 +1,42 @@
+{
+  "Blender": "4.3.2",
+  "default": "R5.4B • D",
+  "static_match": true,
+  "shape_keys": 93,
+  "bones": 688,
+  "files": 28,
+  "actions": {
+    "C": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1354,
+      "action_sha": "b554314e60e82a0949ea15c74d7a3815af4a22dcf761712917c6a320f06d6951",
+      "seconds": 14.245
+    },
+    "A": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1354,
+      "action_sha": "f34f5be551fae11e75d4a86cdb54b3ccbaa3ea6d52c4fa8c793e4a96f28059f6",
+      "seconds": 11.89
+    },
+    "B": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1354,
+      "action_sha": "8bd5ff9b3570e2f4f52b325d089aeb15120dbc9f92e82db0ddfcb468919752d4",
+      "seconds": 15.261
+    },
+    "D": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1354,
+      "action_sha": "0fbff4be36c8820fdf5df0b351c4ffd5e9ac708768ca8a77da5154fdebe29200",
+      "seconds": 16.264
+    }
+  }
+}

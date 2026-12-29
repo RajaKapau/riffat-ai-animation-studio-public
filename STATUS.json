@@ -1,0 +1,45 @@
+{
+  "snapshot": "R6.1",
+  "migration": "SYS-05",
+  "publication": "approved",
+  "target": "RajaKapau/riffat-ai-animation-studio-public",
+  "baseline": "Bentham Final V3",
+  "artistic": "approved",
+  "render": "completed_owner_report",
+  "configuration": "revisions/bentham/r61/PRODUCTION_CONFIG.json",
+  "assets": {
+    "Bentham-Final-V3-VastAI.zip": {
+      "sha256": "02552d61ec4868684f5ea8059e100ec690400276fcf363d57ba106ae96b95961",
+      "bytes": 423212947
+    },
+    "D2-Scene.zip": {
+      "bytes": 332417621,
+      "sha256": "7714c0ebf7958cf1db8049d20d90d77b6f86b367c263528ccffbd9bcee7866e0"
+    },
+    "E2-Delta.zip": {
+      "bytes": 881219,
+      "sha256": "77d7007fde70cb2121bb6ea80d1290d250c9d0449478d735147bcfa620c4aba4"
+    }
+  },
+  "production": {
+    "source": "owner report",
+    "completed_frames": 575,
+    "blender": "4.3.2",
+    "gpu": "RTX 3080 20 GB",
+    "device": "OptiX",
+    "profile": "high",
+    "max_samples": 128,
+    "estimated_hours": 3.213,
+    "estimated_cost_usd": 0.398,
+    "peak_vram_mib": 2163,
+    "encoding": "success",
+    "assessment": "cukup puas",
+    "observation": "low GPU utilization",
+    "hypothesis": "possible CPU bottleneck, unconfirmed"
+  },
+  "canonical": "https://github.com/RajaKapau/riffat-ai-animation-studio-public",
+  "branch": "main",
+  "development": "public-first",
+  "license": "GPL-3.0-only",
+  "priority": "Render efficiency, GPU utilization and cost at constant visual quality"
+}

@@ -1,0 +1,295 @@
+{
+  "01-Utuh": {
+    "file": "01-Utuh.mp4",
+    "size": 8774515,
+    "frames": 575,
+    "width": 1084,
+    "height": 846,
+    "audio": true,
+    "fps": 30,
+    "segments": [
+      [
+        "wide",
+        1,
+        575,
+        1
+      ]
+    ],
+    "decoded": true,
+    "luma_rgb_mean_range": [
+      113.61,
+      117.22
+    ],
+    "audio_origin_correlation": 0.99814
+  },
+  "02-Rambut": {
+    "file": "02-Rambut.mp4",
+    "size": 10040580,
+    "frames": 789,
+    "width": 576,
+    "height": 1300,
+    "audio": false,
+    "fps": 30,
+    "segments": [
+      [
+        "front",
+        1,
+        53,
+        1
+      ],
+      [
+        "front",
+        87,
+        147,
+        1
+      ],
+      [
+        "profile",
+        1,
+        53,
+        1
+      ],
+      [
+        "back",
+        1,
+        53,
+        1
+      ],
+      [
+        "back",
+        215,
+        257,
+        1
+      ],
+      [
+        "front",
+        1,
+        53,
+        2
+      ],
+      [
+        "front",
+        87,
+        147,
+        2
+      ],
+      [
+        "profile",
+        1,
+        53,
+        2
+      ],
+      [
+        "back",
+        1,
+        53,
+        2
+      ],
+      [
+        "back",
+        215,
+        257,
+        2
+      ]
+    ],
+    "decoded": true,
+    "luma_rgb_mean_range": [
+      118.95,
+      128.56
+    ],
+    "max_repeated_frame_mae": 0.1659
+  },
+  "03-Aksesori": {
+    "file": "03-Aksesori.mp4",
+    "size": 7796783,
+    "frames": 639,
+    "width": 576,
+    "height": 1300,
+    "audio": false,
+    "fps": 30,
+    "segments": [
+      [
+        "ribbon",
+        87,
+        158,
+        1
+      ],
+      [
+        "belt",
+        215,
+        257,
+        1
+      ],
+      [
+        "rim",
+        87,
+        135,
+        1
+      ],
+      [
+        "cuff",
+        87,
+        135,
+        1
+      ],
+      [
+        "ribbon",
+        87,
+        158,
+        2
+      ],
+      [
+        "belt",
+        215,
+        257,
+        2
+      ],
+      [
+        "rim",
+        87,
+        135,
+        2
+      ],
+      [
+        "cuff",
+        87,
+        135,
+        2
+      ]
+    ],
+    "decoded": true,
+    "luma_rgb_mean_range": [
+      113.82,
+      128.96
+    ],
+    "max_repeated_frame_mae": 0.0991
+  },
+  "04-ABCD": {
+    "file": "04-ABCD.mp4",
+    "size": 7241533,
+    "frames": 543,
+    "width": 804,
+    "height": 948,
+    "audio": false,
+    "fps": 30,
+    "segments": [
+      [
+        "front",
+        1,
+        53,
+        1
+      ],
+      [
+        "front",
+        87,
+        150,
+        1
+      ],
+      [
+        "ribbon",
+        87,
+        150,
+        1
+      ],
+      [
+        "front",
+        1,
+        53,
+        2
+      ],
+      [
+        "front",
+        87,
+        150,
+        2
+      ],
+      [
+        "ribbon",
+        87,
+        150,
+        2
+      ]
+    ],
+    "decoded": true,
+    "luma_rgb_mean_range": [
+      117.2,
+      123.75
+    ],
+    "max_repeated_frame_mae": 0.1946
+  },
+  "05-Frasa": {
+    "file": "05-Frasa.mp4",
+    "size": 1756492,
+    "frames": 87,
+    "width": 576,
+    "height": 1300,
+    "audio": true,
+    "fps": 30,
+    "segments": [
+      [
+        "front",
+        87,
+        173,
+        1
+      ]
+    ],
+    "decoded": true,
+    "luma_rgb_mean_range": [
+      147.74,
+      155.12
+    ],
+    "audio_origin_correlation": 0.9978
+  },
+  "06-Poni": {
+    "file": "06-Poni.mp4",
+    "size": 1099016,
+    "frames": 53,
+    "width": 576,
+    "height": 1300,
+    "audio": true,
+    "fps": 30,
+    "segments": [
+      [
+        "front",
+        1,
+        53,
+        1
+      ]
+    ],
+    "decoded": true,
+    "luma_rgb_mean_range": [
+      122.95,
+      126.3
+    ],
+    "audio_origin_correlation": 0.99968
+  },
+  "07-Cycles": {
+    "file": "07-Cycles.mp4",
+    "size": 1314694,
+    "frames": 132,
+    "width": 432,
+    "height": 1012,
+    "audio": false,
+    "fps": 30,
+    "segments": [
+      [
+        "detail",
+        11,
+        54,
+        1
+      ],
+      [
+        "detail",
+        11,
+        54,
+        2
+      ]
+    ],
+    "decoded": true,
+    "luma_rgb_mean_range": [
+      135.52,
+      138.52
+    ],
+    "max_repeated_frame_mae": 0.2062
+  }
+}

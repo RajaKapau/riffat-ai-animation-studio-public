@@ -1,0 +1,29 @@
+{
+  "provider": "synthetic-demo",
+  "synthetic": true,
+  "approved_manual": true,
+  "scope": "demo-only",
+  "region": "ID",
+  "metric": "views",
+  "utc": "2026-01-01T12:00:00Z",
+  "items": [
+    {
+      "trend_id": "A",
+      "source_url": "https://example.invalid/ref/A",
+      "idea": "Eksplorasi pola cahaya A",
+      "counter": 36
+    },
+    {
+      "trend_id": "B",
+      "source_url": "https://example.invalid/ref/B",
+      "idea": "Eksplorasi pola cahaya B",
+      "counter": 55
+    },
+    {
+      "trend_id": "D",
+      "source_url": "https://example.invalid/ref/D",
+      "idea": "Eksplorasi pola cahaya D",
+      "counter": 80
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "hair": [
+    {
+      "order": 1,
+      "peak_after_frames": 2,
+      "stable_to_5pct_after_frames": 6
+    },
+    {
+      "order": 2,
+      "peak_after_frames": 2,
+      "stable_to_5pct_after_frames": 7
+    }
+  ],
+  "ribbon": [
+    {
+      "order": 1,
+      "peak_after_frames": 2,
+      "stable_to_5pct_after_frames": 13
+    },
+    {
+      "order": 6,
+      "peak_after_frames": 5,
+      "stable_to_5pct_after_frames": 16
+    }
+  ],
+  "tab": [
+    {
+      "order": 1,
+      "peak_after_frames": 2,
+      "stable_to_5pct_after_frames": 9
+    },
+    {
+      "order": 2,
+      "peak_after_frames": 2,
+      "stable_to_5pct_after_frames": 10
+    }
+  ],
+  "pleat": [
+    {
+      "order": 1,
+      "peak_after_frames": 2,
+      "stable_to_5pct_after_frames": 10
+    },
+    {
+      "order": 3,
+      "peak_after_frames": 3,
+      "stable_to_5pct_after_frames": 10
+    }
+  ]
+}

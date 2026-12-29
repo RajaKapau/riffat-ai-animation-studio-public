@@ -1,0 +1,232 @@
+{
+  "fps": 30.0,
+  "frames": 575,
+  "excluded": 52,
+  "max_retained_shoulder_deg_per_frame": 9.127,
+  "windows": [
+    {
+      "exclude": [
+        64,
+        78
+      ],
+      "seconds_half_open": [
+        2.1,
+        2.6
+      ],
+      "out": {
+        "source": [
+          44,
+          63
+        ],
+        "output": [
+          44,
+          80
+        ],
+        "mean_speed": 0.5278
+      },
+      "incoming": {
+        "source": [
+          79,
+          89
+        ],
+        "output": [
+          74,
+          89
+        ],
+        "mean_speed": 0.6667
+      },
+      "settled": 81,
+      "peaks": {
+        "eye": [
+          71,
+          -62.64
+        ],
+        "shoulder": [
+          71,
+          -61.37
+        ],
+        "hip": [
+          71,
+          -61.78
+        ],
+        "ankle": [
+          71,
+          -61.4
+        ]
+      },
+      "shoulder_rate_at_handles": [
+        3.91,
+        -4.5
+      ],
+      "shoulder_turn_deg": -406.65
+    },
+    {
+      "exclude": [
+        191,
+        203
+      ],
+      "seconds_half_open": [
+        6.3333,
+        6.7667
+      ],
+      "out": {
+        "source": [
+          184,
+          190
+        ],
+        "output": [
+          184,
+          196
+        ],
+        "mean_speed": 0.5
+      },
+      "incoming": {
+        "source": [
+          204,
+          216
+        ],
+        "output": [
+          197,
+          216
+        ],
+        "mean_speed": 0.6316
+      },
+      "settled": 208,
+      "peaks": {
+        "eye": [
+          198,
+          83.21
+        ],
+        "shoulder": [
+          198,
+          89.65
+        ],
+        "hip": [
+          198,
+          82.55
+        ],
+        "ankle": [
+          198,
+          98.33
+        ]
+      },
+      "shoulder_rate_at_handles": [
+        -7.35,
+        3.64
+      ],
+      "shoulder_turn_deg": 438.99
+    },
+    {
+      "exclude": [
+        324,
+        335
+      ],
+      "seconds_half_open": [
+        10.7667,
+        11.1667
+      ],
+      "out": {
+        "source": [
+          311,
+          323
+        ],
+        "output": [
+          311,
+          333
+        ],
+        "mean_speed": 0.5455
+      },
+      "incoming": {
+        "source": [
+          336,
+          347
+        ],
+        "output": [
+          327,
+          347
+        ],
+        "mean_speed": 0.55
+      },
+      "settled": 334,
+      "peaks": {
+        "eye": [
+          330,
+          74.67
+        ],
+        "shoulder": [
+          330,
+          70.96
+        ],
+        "hip": [
+          330,
+          74.85
+        ],
+        "ankle": [
+          330,
+          77.63
+        ]
+      },
+      "shoulder_rate_at_handles": [
+        -8.73,
+        0.59
+      ],
+      "shoulder_turn_deg": 324.85
+    },
+    {
+      "exclude": [
+        446,
+        457
+      ],
+      "seconds_half_open": [
+        14.8333,
+        15.2333
+      ],
+      "out": {
+        "source": [
+          438,
+          445
+        ],
+        "output": [
+          438,
+          449
+        ],
+        "mean_speed": 0.6364
+      },
+      "incoming": {
+        "source": [
+          458,
+          469
+        ],
+        "output": [
+          450,
+          469
+        ],
+        "mean_speed": 0.5789
+      },
+      "settled": 461,
+      "peaks": {
+        "eye": [
+          452,
+          84.72
+        ],
+        "shoulder": [
+          452,
+          91.22
+        ],
+        "hip": [
+          452,
+          95.46
+        ],
+        "ankle": [
+          452,
+          93.99
+        ]
+      },
+      "shoulder_rate_at_handles": [
+        -6.67,
+        4.38
+      ],
+      "shoulder_turn_deg": 438.38
+    }
+  ]
+}

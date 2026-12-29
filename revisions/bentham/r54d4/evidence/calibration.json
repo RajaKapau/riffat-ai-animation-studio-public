@@ -1,0 +1,92 @@
+{
+  "centers_m": [
+    [
+      0.057778373325991506,
+      -0.13506335284337578,
+      1.3612648045098164
+    ],
+    [
+      -0.05992590499414743,
+      -0.13242360734634348,
+      1.3629384778108837
+    ]
+  ],
+  "vertical_reference_m": 0.012317917155640734,
+  "area_m2": 0.11309929542633425,
+  "angular_speed_rad_s": 36.69389464807966,
+  "G": {
+    "controls": {
+      "size": 7,
+      "shape": 1,
+      "vertical_bounce": 4,
+      "lateral_response": 4,
+      "forward_backward_response": 4,
+      "angular_inertia": 4,
+      "elasticity": 7,
+      "damping": 6
+    },
+    "hz": [
+      1.8977110655094485,
+      2.315207499921527
+    ],
+    "damping": [
+      0.62,
+      0.72
+    ],
+    "travel_m": 0.01725,
+    "load_limits": [
+      1.9394716896145159,
+      1.5569570124080452
+    ]
+  },
+  "H": {
+    "controls": {
+      "size": 7,
+      "shape": 1,
+      "vertical_bounce": 4,
+      "lateral_response": 7,
+      "forward_backward_response": 7,
+      "angular_inertia": 7,
+      "elasticity": 7,
+      "damping": 6
+    },
+    "hz": [
+      1.8977110655094485,
+      2.315207499921527
+    ],
+    "damping": [
+      0.62,
+      0.72
+    ],
+    "travel_m": 0.01725,
+    "load_limits": [
+      1.9394716896145159,
+      1.5569570124080452
+    ]
+  },
+  "I": {
+    "controls": {
+      "size": 7,
+      "shape": 1,
+      "vertical_bounce": 4,
+      "lateral_response": 10,
+      "forward_backward_response": 10,
+      "angular_inertia": 10,
+      "elasticity": 7,
+      "damping": 6
+    },
+    "hz": [
+      1.8977110655094485,
+      2.315207499921527
+    ],
+    "damping": [
+      0.62,
+      0.72
+    ],
+    "travel_m": 0.01725,
+    "load_limits": [
+      1.9394716896145159,
+      1.5569570124080452
+    ]
+  }
+}

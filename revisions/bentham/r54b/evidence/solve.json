@@ -1,0 +1,20 @@
+{
+  "B": {
+    "solve_seconds": 1.093,
+    "controls": 197,
+    "sha256": "ec6ad9788a86e23eaf0bb00a4de579aa749058eca7c732828a33706f3f5ea93c",
+    "exact_repeat": true
+  },
+  "C": {
+    "solve_seconds": 0.955,
+    "controls": 197,
+    "sha256": "bb8fa787d9fca86fd45ccd6a0807d70c5850d3fd293f92896acd71d2a556855a",
+    "exact_repeat": true
+  },
+  "D": {
+    "solve_seconds": 1.194,
+    "controls": 197,
+    "sha256": "705c67c2076a4585f8adc11a38131d942eb7a9cded3343d563bac2d36e372cc8",
+    "exact_repeat": true
+  }
+}

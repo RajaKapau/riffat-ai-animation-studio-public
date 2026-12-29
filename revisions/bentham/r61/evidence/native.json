@@ -1,0 +1,166 @@
+{
+  "legacy": [
+    [
+      "Turquesa",
+      "mmd_root.show_meshes"
+    ],
+    [
+      "Carmesi",
+      "mmd_root.show_meshes"
+    ],
+    [
+      "MMD_Camera",
+      "mmd_camera.angle"
+    ],
+    [
+      "MMD_Camera",
+      "mmd_camera.is_perspective"
+    ],
+    [
+      "MMD_Camera.001",
+      "mmd_camera.angle"
+    ],
+    [
+      "MMD_Camera.001",
+      "mmd_camera.is_perspective"
+    ],
+    [
+      "Bentham",
+      "mmd_root.show_meshes"
+    ],
+    [
+      "Bentham_arm",
+      "pose.bones[\"左足ＩＫ\"].mmd_ik_toggle"
+    ],
+    [
+      "Bentham_arm",
+      "pose.bones[\"右足ＩＫ\"].mmd_ik_toggle"
+    ],
+    [
+      "Bentham_arm",
+      "pose.bones[\"左つま先ＩＫ\"].mmd_ik_toggle"
+    ],
+    [
+      "Bentham_arm",
+      "pose.bones[\"右つま先ＩＫ\"].mmd_ik_toggle"
+    ]
+  ],
+  "frames": 575,
+  "vertices": 79313,
+  "mesh_m": 5.960464477539063e-08,
+  "camera": 0.0,
+  "reflection": 2.975698853990849e-08,
+  "materials": {
+    "脸": 66,
+    "眼睛": 95,
+    "瞳环": 10,
+    "眼角膜": 95,
+    "睫毛影": 10,
+    "表情": 10,
+    "皮肤": 59,
+    "衣服": 109,
+    "衣服2": 84,
+    "衣服3": 86,
+    "头饰": 83,
+    "头发": 94,
+    "头发2": 97,
+    "Legblade01_A": 21,
+    "Legblade01_B": 2
+  },
+  "textures": 27,
+  "external_files": 28,
+  "packed": 0,
+  "actions": 88,
+  "curves": 32078,
+  "shape_keys": 289,
+  "active": {
+    "Object Turquesa": "Bar2Motion_display",
+    "Object Turquesa_arm": "Bar2Motion_bone",
+    "Object Carmesi": "Barras Motion_display",
+    "Object Carmesi_arm": "Barras Motion_bone",
+    "Object camera": "camera_camera_dis",
+    "Object MMD_Camera": "camera_camera",
+    "Object Camara  Edit": "Camara  Edit_camera_dis",
+    "Object MMD_Camera.001": "Camara  Edit_camera",
+    "Object Bentham": "D3A B 动作_display",
+    "Object Bentham_arm": "D3A B D2 • H1 Clearance",
+    "Object T01": "T01Action",
+    "Object BARS • Amethyst": "BARS • AmethystAction",
+    "Object Stella": "StellaAction",
+    "Object Stella.001": "Stella.001Action",
+    "Object Stella.002": "Stella.002Action",
+    "Object Stella.003": "Stella.003Action",
+    "Object Stella.004": "Stella.004Action",
+    "Object Stella.005": "Stella.005Action",
+    "Object Amethyst | R3 spring reference": "Amethyst | baseline R3",
+    "Object C.1 • Portrait": "D2 • CU2 Placement",
+    "Camera C.1 • Portrait": "D2 • CU2 Optics",
+    "Camera C3 • A": "C3 • A Lens",
+    "Camera C3 • B": "C3 • B Lens",
+    "Camera C3 • C": "C3 • C Lens",
+    "Camera C3 • D": "C3 • D Lens",
+    "Camera Camera": "CameraAction",
+    "Camera Camera.001": "Camera.001Action",
+    "Camera Vertical": "VerticalAction",
+    "Key Key": "Bar2Motion_facial",
+    "Key Key.001": "Barras Motion_facial",
+    "Key Key.002": "D4.1 G30",
+    "ShaderNodeTree Shader Nodetree": "Shader NodetreeAction"
+  },
+  "compositor": [
+    [
+      "R_LAYERS",
+      "GLARE"
+    ],
+    [
+      "GLARE",
+      "HUE_SAT"
+    ],
+    [
+      "HUE_SAT",
+      "COMPOSITE"
+    ]
+  ],
+  "visible_arm": [
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    319,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    454,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466
+  ],
+  "arm_peak_cm2": 13.415645599365234,
+  "strain": {
+    "frame": 351,
+    "peak_pct": 28.60802459716797,
+    "p99_pct": 15.380720138549805,
+    "vertices": [
+      20963,
+      20969
+    ],
+    "pixel_extent": 2.185753777984917,
+    "arm_visible_cm2": 0.0
+  }
+}

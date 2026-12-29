@@ -1,0 +1,24 @@
+{
+  "credit": "VSCO 2 CE / VSCO 1 Percussion. Recorded by Sam Gossner & Simon Dalzell. Sample cutting Elan Hickler/Soundemote.",
+  "source": "https://versilian-studios.com/vsco-community/",
+  "repo": "https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "usage": "CC0. Commercial reuse and derivatives permitted. No attribution required. Mono resampling, trim, fades, normalization and new arrangement of recorded one-shots. No full performance.",
+  "samples": {
+    "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/bass/bdrum_muted_mp_1.wav": "62d8589563678873e7f9b7d1dbd41b4f52fd5bd47a5aa2a3b194a732c4bff31e",
+    "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/other/Bongos/LowBongo1.wav": "7917b559efd687c07baa6516cb83eaefe6cbdacff1626366d7fb35155d52e2a4",
+    "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/snare/drum1/snare1_nosnare_fff_3.wav": "078666a339f44a01f98b83967d6f4edda2ce9b3c6351a9457b60e86852d84db5",
+    "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/other/ethnic/congo/open/ethnicLowOpen_hit_mp_1.wav": "18aeafd2cefffb28ee5592efa7a5afa98d70521e14e427a90a29f0e7af8a1dfb"
+  },
+  "pattern": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    3,
+    2,
+    1
+  ],
+  "zoom": 0.045
+}

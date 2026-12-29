@@ -1,0 +1,338 @@
+{
+  "version": "1.2.0",
+  "game": "silver-palace",
+  "mesh": "Bentham_mesh",
+  "rig": "Bentham_arm",
+  "uv": "UVMap",
+  "head": "頭",
+  "source": "Combat",
+  "materials": {
+    "脸": [
+      "MI_BenthamDefault_C_Face01_A",
+      "face"
+    ],
+    "眼睛": [
+      "MI_BenthamDefault_C_Pupil01_A",
+      "pupil"
+    ],
+    "瞳环": [
+      "MI_BenthamDefault_C_IrisRing01_A",
+      "keep"
+    ],
+    "眼角膜": [
+      "MI_BenthamDefault_C_Cornea01_A",
+      "cornea"
+    ],
+    "睫毛影": [
+      "MI_BenthamDefault_C_LashShadow01_A",
+      "keep"
+    ],
+    "表情": [
+      "MI_BenthamDefault_C_Special01_A",
+      "keep"
+    ],
+    "皮肤": [
+      "MI_BenthamDefault_C_Skin01_A",
+      "skin"
+    ],
+    "衣服": [
+      "MI_BenthamDefault_C_Body01_A",
+      "fabric"
+    ],
+    "衣服2": [
+      "MI_BenthamDefault_C_Body01_B01",
+      "cloth"
+    ],
+    "衣服3": [
+      "MI_BenthamDefault_C_Body01_B02",
+      "stocking"
+    ],
+    "头饰": [
+      "MI_BenthamDefault_C_Hat01_A",
+      "metal"
+    ],
+    "头发": [
+      "MI_BenthamDefault_C_Hair01_A01",
+      "hair"
+    ],
+    "头发2": [
+      "MI_BenthamDefault_C_Hair01_A02",
+      "hair"
+    ],
+    "Legblade01_A": [
+      "MI_BenthamDefault_C_Legblade01_A",
+      "keep"
+    ],
+    "Legblade01_B": [
+      "MI_BenthamDefault_C_Legblade01_B",
+      "keep"
+    ]
+  },
+  "refinement": {
+    "key": "Atelier • Upper contour",
+    "exclude": "Tailoring • Support",
+    "mask": [
+      "皮肤",
+      "衣服",
+      "衣服2"
+    ],
+    "forward": [
+      0,
+      -1,
+      0
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      1.327,
+      1.383,
+      1.458
+    ],
+    "depth": [
+      0.045,
+      0.135
+    ],
+    "width": [
+      0.079,
+      0.142
+    ],
+    "center": [
+      0.002,
+      0.05,
+      0.77
+    ],
+    "projection": 0.01,
+    "spread": 0.002,
+    "band": [
+      1.26,
+      1.327,
+      0.115,
+      0.117
+    ],
+    "upper": [
+      1.356,
+      1.41,
+      0.111,
+      0.111
+    ],
+    "levels": {
+      "A": 0,
+      "B": 0.33,
+      "C": 0.65,
+      "D": 1
+    },
+    "preview": "D"
+  },
+  "checks": {
+    "panel": "衣服",
+    "skin": "皮肤",
+    "arms": [
+      "衣服",
+      "衣服2",
+      "皮肤"
+    ],
+    "arm_start": 0.2,
+    "panel_limits": [
+      1.24,
+      0.085,
+      0.15
+    ],
+    "skin_limits": [
+      1.25,
+      1.425
+    ],
+    "trim_width": 0.014,
+    "contour": [
+      0.125,
+      0.093,
+      1.24,
+      1.465,
+      0.1,
+      1.265,
+      1.413
+    ],
+    "peak": [
+      1.25,
+      1.45,
+      0.115
+    ]
+  },
+  "review": [
+    {
+      "angle": 0,
+      "span": 0.81,
+      "aspect": 1.25,
+      "target": [
+        0,
+        -0.042,
+        1.39
+      ]
+    },
+    {
+      "angle": 45,
+      "span": 0.81,
+      "aspect": 1.25,
+      "target": [
+        0,
+        -0.042,
+        1.39
+      ]
+    },
+    {
+      "angle": 90,
+      "span": 0.81,
+      "aspect": 1.25,
+      "target": [
+        0,
+        -0.042,
+        1.39
+      ]
+    },
+    {
+      "angle": 0,
+      "span": 1.97,
+      "aspect": 1.45,
+      "target": [
+        0,
+        0,
+        0.918
+      ]
+    },
+    {
+      "frame": 15
+    },
+    {
+      "frame": 95
+    },
+    {
+      "angle": 90,
+      "span": 0.39,
+      "aspect": 1.15,
+      "target": [
+        0,
+        -0.091,
+        1.372
+      ]
+    },
+    {
+      "angle": 45,
+      "span": 0.47,
+      "aspect": 1.15,
+      "target": [
+        0,
+        -0.083,
+        1.372
+      ]
+    },
+    {
+      "frame": 61
+    },
+    {
+      "frame": 325
+    },
+    {
+      "angle": 0,
+      "span": 1.31,
+      "aspect": 1.5,
+      "target": [
+        0,
+        -0.042,
+        1.215
+      ]
+    },
+    {
+      "frame": 210
+    },
+    {
+      "frame": 351
+    }
+  ],
+  "controls": {
+    "bust_size": 5,
+    "bust_shape": 1.0,
+    "bounce": 4
+  },
+  "source_scene": "698297a83dccb8dfe18bd79a198fea20da8c7881eba7f86b3bc12a545a85c603",
+  "size": {
+    "baseline": 5,
+    "interpolation": false,
+    "anchors": {
+      "6": {
+        "height": [
+          1.271,
+          1.332,
+          1.371,
+          1.454
+        ],
+        "depth": [
+          0.036,
+          0.14
+        ],
+        "width": [
+          0.07,
+          0.156
+        ],
+        "projection": 0.009,
+        "spread": 0.0046,
+        "lateral_radius": 0.102,
+        "center_gain": 0.61
+      },
+      "7": {
+        "height": [
+          1.269,
+          1.338,
+          1.376,
+          1.463
+        ],
+        "depth": [
+          0.028,
+          0.143
+        ],
+        "width": [
+          0.067,
+          0.155
+        ],
+        "projection": 0.0155,
+        "spread": 0.0073,
+        "lateral_radius": 0.1,
+        "center_gain": 0.56
+      }
+    },
+    "guards": {
+      "placket": [
+        0.007,
+        0.057
+      ],
+      "outer": [
+        0.041,
+        0.112
+      ],
+      "armhole": [
+        0.094,
+        0.19
+      ],
+      "placket_height": [
+        1.267,
+        1.317,
+        1.375,
+        1.454
+      ],
+      "placket_depth": [
+        0.049,
+        0.117
+      ],
+      "hem": [
+        1.275,
+        1.345
+      ]
+    }
+  }
+}

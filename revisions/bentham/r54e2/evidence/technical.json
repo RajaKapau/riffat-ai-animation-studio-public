@@ -1,0 +1,424 @@
+{
+  "view": [
+    "AgX",
+    "AgX - High Contrast",
+    0.18000000715255737,
+    1.0
+  ],
+  "lighting": {
+    "Studio • Key": [
+      "AREA",
+      234.89999389648438,
+      [
+        1.0,
+        0.7850000262260437,
+        0.6499999761581421
+      ],
+      [
+        1.926999807357788,
+        2.3869998455047607,
+        3.261000156402588
+      ]
+    ],
+    "Studio • Fill": [
+      "AREA",
+      68.04000091552734,
+      [
+        0.5600000023841858,
+        0.6899999976158142,
+        1.0
+      ],
+      [
+        -1.9610000848770142,
+        2.3510000705718994,
+        1.569000005722046
+      ]
+    ],
+    "Studio • Edge": [
+      "AREA",
+      121.5,
+      [
+        0.5299999713897705,
+        0.6600000262260437,
+        1.0
+      ],
+      [
+        -1.3489999771118164,
+        -1.1770000457763672,
+        2.378999948501587
+      ]
+    ],
+    "Studio • Crown": [
+      "AREA",
+      89.63999938964844,
+      [
+        1.0,
+        0.7900000214576721,
+        0.6600000262260437
+      ],
+      [
+        0.32500001788139343,
+        -1.2129998207092285,
+        3.7829999923706055
+      ]
+    ],
+    "Studio • Bounce": [
+      "AREA",
+      10.260000228881836,
+      [
+        1.0,
+        0.6200000047683716,
+        0.47999998927116394
+      ],
+      [
+        0.34299999475479126,
+        1.5769999027252197,
+        -0.014999866485595703
+      ]
+    ]
+  },
+  "textures": {
+    "T_BenthamDefault_Body01_A_AnisoMaskSP.png": {
+      "size": [
+        512,
+        512
+      ],
+      "space": "Non-Color",
+      "sha256": "f81c62e00b797cf487b055a6c313047f97dbd533277dc5eb6d121d881cd17f28"
+    },
+    "T_BenthamDefault_Body01_A_D.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "sRGB",
+      "sha256": "0a396425cbd8f82e3560dd7eaf920fdfa9f12098447b5e8d18a3a96d240532c6"
+    },
+    "T_BenthamDefault_Body01_A_MRA.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color",
+      "sha256": "d740d64ec0602824a291dda0c9e8221804a7accbeecabf3da04cd510148dccc5"
+    },
+    "T_BenthamDefault_Body01_A_N.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color",
+      "sha256": "e521da023230294e288b20160406c61c3d4a9c6b62cc09c2cb0c230c8b017208"
+    },
+    "T_BenthamDefault_Body01_B_D.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "sRGB",
+      "sha256": "2cc39e0a4013563b9f5eef866406b2ae5627e918f41adab83e903314090624ef"
+    },
+    "T_BenthamDefault_Body01_B_MRA.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color",
+      "sha256": "7ad76f83aabb5903ad74844469054de2df054ecb53cef5e05575554e0f73af5c"
+    },
+    "T_BenthamDefault_Body01_B_N.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color",
+      "sha256": "0bfed00909950fc3830836f55477cf84f9cd1ec3dc73f1fb18b551a8d075a9b3"
+    },
+    "T_BenthamDefault_EyeTrans01_A_D.png": {
+      "size": [
+        256,
+        256
+      ],
+      "space": "sRGB",
+      "sha256": "4faa6eac2b365290367a9b02e6bb98d56ba86bf1c47a4af7d57d147d6feb0846"
+    },
+    "T_BenthamDefault_Face01_A_D.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "sRGB",
+      "sha256": "9df613379ec98450ced351a3bf6304ec5f1b0023e7fe26ca32b1ef253b9f71a9"
+    },
+    "T_BenthamDefault_Face01_A_DynAO.png": {
+      "size": [
+        512,
+        512
+      ],
+      "space": "Non-Color",
+      "sha256": "a1fe1c1708d1aecd06938d5c0f5449d8bc09a933adf2976bca2fb41b3519d796"
+    },
+    "T_BenthamDefault_Face01_A_SDF.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color",
+      "sha256": "1e44215ccb2511a90299dc7ff8abdd442496244cd870c1a5381b42a799eeb210"
+    },
+    "T_BenthamDefault_Face01_A_Specular.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color",
+      "sha256": "00c8b4012e257639cbec45d1a46d1d73faca6b42eef06c7c58f6a130ec282bfb"
+    },
+    "T_BenthamDefault_Hair01_A_AnisoMaskPS.png": {
+      "size": [
+        512,
+        512
+      ],
+      "space": "Non-Color",
+      "sha256": "8da61aa09684887ff0bcd1e3466f0bef9e16652fe92518f546aca08f1509b2e0"
+    },
+    "T_BenthamDefault_Hair01_A_D.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "sRGB",
+      "sha256": "3666649b1bcd3ce8812887793562970f3130de414f32399dcf3198913ba1d2dc"
+    },
+    "T_BenthamDefault_Hair01_A_N.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color",
+      "sha256": "0afae3826900b4ecfed4f2985a8a4369759ffc3c96306c10f248a90834d95a38"
+    },
+    "T_BenthamDefault_Hat01_A_D.png": {
+      "size": [
+        512,
+        512
+      ],
+      "space": "sRGB",
+      "sha256": "2e8a785a91aa4c4899aa4db88fab9a554c8c090af8c4aa74fc9e5d3bb0714119"
+    },
+    "T_BenthamDefault_Hat01_A_MRA.png": {
+      "size": [
+        256,
+        256
+      ],
+      "space": "Non-Color",
+      "sha256": "622e148e0996ac89ffc75e7031c81a02b991c5fd6bef4497dd8e1f7e10c9e1ca"
+    },
+    "T_BenthamDefault_Hat01_A_N.png": {
+      "size": [
+        512,
+        512
+      ],
+      "space": "Non-Color",
+      "sha256": "7e8e7c9ca90e18800607b6e6a676702ef365d37230f1c1d060eae51528dc4afe"
+    },
+    "T_BenthamDefault_Legblade01_A_D.png": {
+      "size": [
+        1024,
+        512
+      ],
+      "space": "sRGB",
+      "sha256": "87e9c1481fac9988e6d9fb17c146714e4fab93a41bcd2fff6754f9b2971b714d"
+    },
+    "T_BenthamDefault_Pupil01_A_Caustic.png": {
+      "size": [
+        256,
+        256
+      ],
+      "space": "Non-Color",
+      "sha256": "e474d32190f1e8c6c69c31b6dd76da3ed339394eb11125f04655bee9b96e61c8"
+    },
+    "T_BenthamDefault_Pupil01_A_D.png": {
+      "size": [
+        512,
+        512
+      ],
+      "space": "sRGB",
+      "sha256": "d5f579f225202b39eb954be8d9fec0ec906b6118de1c599202f58b0f417083f9"
+    },
+    "T_BenthamDefault_Pupil01_A_E.png": {
+      "size": [
+        256,
+        256
+      ],
+      "space": "Non-Color",
+      "sha256": "5f17e00b897fad1b786a54454d4c08903c8161d5d121567eebf87d3d97db51f2"
+    },
+    "T_BenthamDefault_Pupil01_A_N.png": {
+      "size": [
+        64,
+        64
+      ],
+      "space": "Non-Color",
+      "sha256": "256d849f523e1e27ab466b150df08f907bb3c79fb2873df387da9e14b40907d2"
+    },
+    "T_BenthamDefault_Skin01_A_D.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "sRGB",
+      "sha256": "a8612df910cba6b937754ec3a560ac28dae29b4b0d80f963af28ef12946a49ab"
+    },
+    "T_BenthamDefault_Skin01_A_MRA.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color",
+      "sha256": "e6f128de2794e464ed0f72360593bc73b7d8a5dc04fdc7761cffb649d97a5e9e"
+    },
+    "T_BenthamDefault_Skin01_A_N.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color",
+      "sha256": "4a51feee9fe333839bf78275db59e74268bc0559849c00a2898aa70c6f20f8c4"
+    },
+    "T_BenthamDefault_Special01_A_D.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "sRGB",
+      "sha256": "d7b9702bfcee745a1c593ee5d21bd7dd5c203ff729668e267471150c12f29c5b"
+    }
+  },
+  "visible_arm": [
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    319,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    454,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466
+  ],
+  "strain": [
+    {
+      "frame": 348,
+      "peak_pct": 2.6065826416015625,
+      "p99_pct": 2.0136053562164307,
+      "vertices": [
+        20963,
+        20969
+      ],
+      "pixel_extent": 3.417574092846836,
+      "arm_visible_cm2": 0.0
+    },
+    {
+      "frame": 349,
+      "peak_pct": 10.761141777038574,
+      "p99_pct": 7.058255195617676,
+      "vertices": [
+        20963,
+        20969
+      ],
+      "pixel_extent": 2.6838101609819165,
+      "arm_visible_cm2": 0.0
+    },
+    {
+      "frame": 350,
+      "peak_pct": 25.319076538085938,
+      "p99_pct": 14.063119888305664,
+      "vertices": [
+        20963,
+        20969
+      ],
+      "pixel_extent": 2.260178815924054,
+      "arm_visible_cm2": 0.0
+    },
+    {
+      "frame": 351,
+      "peak_pct": 28.60802459716797,
+      "p99_pct": 15.380720138549805,
+      "vertices": [
+        20963,
+        20969
+      ],
+      "pixel_extent": 2.185753777984917,
+      "arm_visible_cm2": 0.0
+    },
+    {
+      "frame": 352,
+      "peak_pct": 26.390911102294922,
+      "p99_pct": 14.740500450134277,
+      "vertices": [
+        20963,
+        20969
+      ],
+      "pixel_extent": 2.237360298614807,
+      "arm_visible_cm2": 0.0
+    },
+    {
+      "frame": 353,
+      "peak_pct": 18.441177368164062,
+      "p99_pct": 11.38876724243164,
+      "vertices": [
+        20963,
+        20969
+      ],
+      "pixel_extent": 2.430633089004691,
+      "arm_visible_cm2": 0.0
+    },
+    {
+      "frame": 354,
+      "peak_pct": 7.981061935424805,
+      "p99_pct": 5.516934394836426,
+      "vertices": [
+        20963,
+        20969
+      ],
+      "pixel_extent": 2.783380526635211,
+      "arm_visible_cm2": 0.0
+    }
+  ],
+  "materials": {
+    "脸": 49,
+    "眼睛": 56,
+    "瞳环": 10,
+    "眼角膜": 56,
+    "睫毛影": 10,
+    "表情": 10,
+    "皮肤": 40,
+    "衣服": 75,
+    "衣服2": 55,
+    "衣服3": 57,
+    "头饰": 54,
+    "头发": 68,
+    "头发2": 71,
+    "Legblade01_A": 21,
+    "Legblade01_B": 2
+  }
+}

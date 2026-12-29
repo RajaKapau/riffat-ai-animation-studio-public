@@ -1,0 +1,474 @@
+{
+  "mesh": "Bentham_mesh",
+  "rig": "Bentham_arm",
+  "baseline": {
+    "bust_size": 7,
+    "bust_shape": 1,
+    "Bounce": 4
+  },
+  "checks": {
+    "fabric": 7,
+    "torso": [
+      6,
+      7,
+      8
+    ],
+    "skirt": 8,
+    "leg": 9,
+    "skin": 6,
+    "stress_edge": [
+      18007,
+      18008
+    ],
+    "regions": {
+      "anchor": {
+        "z_min": 1.31,
+        "z_max": 1.37,
+        "width": 0.1
+      },
+      "trim": {
+        "width": 0.16,
+        "y_max": -0.02,
+        "z_min": 1.22,
+        "z_max": 1.48
+      },
+      "skirt": {
+        "z_max": 0.99,
+        "width": 0.2
+      },
+      "leg": {
+        "z_min": 0.68
+      },
+      "panel": {
+        "z_min": 1.24,
+        "y_max": -0.085,
+        "width": 0.15
+      },
+      "skin": {
+        "z_min": 1.25,
+        "z_max": 1.425
+      },
+      "arm": {
+        "x_outer": 0.2
+      }
+    },
+    "face": 0,
+    "hair": [
+      11,
+      12
+    ],
+    "ribbon_prefix": "dyn_belt_b_",
+    "ribbon_min": 0.48,
+    "exclude_root": 0.088,
+    "torso_hi": 1.43
+  },
+  "preview_maps": {
+    "2": "tex/T_BenthamDefault_EyeTrans01_A_D.png",
+    "4": "tex/T_BenthamDefault_EyeTrans01_A_D.png",
+    "5": "tex/T_BenthamDefault_Special01_A_D.png",
+    "13": "tex/T_BenthamDefault_Legblade01_A_D.png"
+  },
+  "version": 1,
+  "sha256": "d778716bdb682dc542a0338ae8c1047c13b802eee67cc88e218c6133c101f17e",
+  "fps": 30,
+  "frames": 575,
+  "action": "R5.3 • D",
+  "turns": [
+    [
+      64,
+      78
+    ],
+    [
+      191,
+      203
+    ],
+    [
+      324,
+      335
+    ],
+    [
+      446,
+      457
+    ]
+  ],
+  "steps": 10,
+  "presets": {
+    "B": {
+      "label": "Activated rig",
+      "intensity": 0.42,
+      "angular": 0.55,
+      "rate": 1.23,
+      "damping": 1.25,
+      "tip": 0.78,
+      "coupling": 0,
+      "delay": 0.3,
+      "clearance": false
+    },
+    "C": {
+      "label": "Free follow-through",
+      "intensity": 1.28,
+      "angular": 1.12,
+      "rate": 0.84,
+      "damping": 0.84,
+      "tip": 1.1,
+      "coupling": 0.32,
+      "delay": 1.28,
+      "clearance": false
+    },
+    "D": {
+      "label": "Layered response",
+      "intensity": 1.0,
+      "angular": 1.0,
+      "rate": 1.0,
+      "damping": 1.0,
+      "tip": 1.0,
+      "coupling": 0.5,
+      "delay": 1.0,
+      "clearance": true,
+      "strain": {
+        "center": 0.22,
+        "outer": 0.032,
+        "side": 0.049,
+        "rear": 0.05,
+        "low": 0.02,
+        "crown": 0.02,
+        "ribbon": 0.003,
+        "tab": 0.1,
+        "cuff": 0.02,
+        "pleats": 0.13,
+        "skirt": 0.28
+      },
+      "accessory": 1.29
+    }
+  },
+  "families": {
+    "center": {
+      "pattern": "dyn_fronthair_._0._m$",
+      "mount": "頭",
+      "class": "bangs",
+      "hz": 3.25,
+      "damping": 0.58,
+      "scale": 1.98,
+      "degrees": 10,
+      "lag": 0.48,
+      "gravity": 0.55,
+      "normal": [
+        0.42,
+        0.055
+      ],
+      "pivot": 0.8,
+      "clearance": 0.22
+    },
+    "outer": {
+      "pattern": "dyn_fronthair_._0._[lr]$",
+      "mount": "頭",
+      "class": "bangs",
+      "hz": 3.06,
+      "damping": 0.6,
+      "scale": 2.2,
+      "degrees": 9,
+      "lag": 0.55,
+      "gravity": 0.53,
+      "normal": [
+        0.58,
+        0.08
+      ],
+      "pivot": 0.78,
+      "clearance": 0.23
+    },
+    "side": {
+      "pattern": "dyn_(side|frontside)hair",
+      "mount": "頭",
+      "class": "side",
+      "hz": 2.75,
+      "damping": 0.52,
+      "scale": 2.16,
+      "degrees": 13,
+      "lag": 0.67,
+      "gravity": 0.6,
+      "normal": [
+        0.75,
+        0.13
+      ],
+      "pivot": 0.81,
+      "clearance": 0.25
+    },
+    "low": {
+      "pattern": "dyn_frontlowhair",
+      "mount": "頭",
+      "class": "side",
+      "hz": 2.45,
+      "damping": 0.58,
+      "scale": 2.22,
+      "degrees": 13.8,
+      "lag": 0.64,
+      "gravity": 0.53,
+      "normal": [
+        0.68,
+        0.12
+      ],
+      "pivot": 0.88,
+      "clearance": 0.25
+    },
+    "rear": {
+      "pattern": "dyn_back(side|low)?hair",
+      "mount": "頭",
+      "class": "rear",
+      "hz": 2.61,
+      "damping": 0.59,
+      "scale": 2.1,
+      "degrees": 11.4,
+      "lag": 0.58,
+      "gravity": 0.54,
+      "normal": [
+        0.9,
+        0.28
+      ],
+      "pivot": 0.79,
+      "clearance": 0.18
+    },
+    "crown": {
+      "pattern": "dyn_.*tophair",
+      "mount": "頭",
+      "class": "crown",
+      "hz": 3.55,
+      "damping": 0.65,
+      "scale": 2.6,
+      "degrees": 6,
+      "lag": 0.42,
+      "gravity": 0.42,
+      "normal": [
+        0.85,
+        0.1
+      ],
+      "pivot": 0.78,
+      "clearance": 0.15
+    },
+    "ribbon": {
+      "pattern": "dyn_belt_b",
+      "mount": "上半身3",
+      "class": "accessory",
+      "hz": 2.12,
+      "damping": 0.57,
+      "scale": 3.1,
+      "degrees": 5.6,
+      "lag": 0.6,
+      "gravity": 0.54,
+      "normal": [
+        0.93,
+        0.24
+      ],
+      "pivot": 0.92,
+      "clearance": 0.24,
+      "center": [
+        0,
+        0.03,
+        1.35
+      ],
+      "root": 0.16
+    },
+    "tab": {
+      "pattern": "dyn_belt_a",
+      "mount": "AUTO",
+      "class": "accessory",
+      "hz": 3.1,
+      "damping": 0.65,
+      "scale": 5.2,
+      "degrees": 7.5,
+      "lag": 0.48,
+      "gravity": 0.48,
+      "normal": [
+        1,
+        0.8
+      ],
+      "pivot": 0.68
+    },
+    "cuff": {
+      "pattern": "cuff_",
+      "mount": "AUTO",
+      "class": "cloth",
+      "hz": 3.65,
+      "damping": 0.7,
+      "scale": 6.5,
+      "degrees": 4.3,
+      "lag": 0.32,
+      "gravity": 0.45,
+      "normal": [
+        1,
+        0.75
+      ],
+      "pivot": 0.66
+    },
+    "pleats": {
+      "pattern": "dyn_.*kilt",
+      "mount": "下半身",
+      "class": "cloth",
+      "hz": 2.9,
+      "damping": 0.63,
+      "scale": 2.6,
+      "degrees": 9,
+      "lag": 0.6,
+      "gravity": 0.48,
+      "normal": [
+        0.78,
+        0.18
+      ],
+      "pivot": 0.89,
+      "clearance": 0.18
+    },
+    "skirt": {
+      "pattern": "スカート_",
+      "mount": "下半身",
+      "class": "cloth",
+      "hz": 2.62,
+      "damping": 0.61,
+      "scale": 2.65,
+      "degrees": 3.35,
+      "lag": 0.33,
+      "gravity": 0.39,
+      "normal": [
+        0.64,
+        0.015
+      ],
+      "pivot": 1.0,
+      "clearance": 0.25,
+      "free_from": 6,
+      "root": 0.25,
+      "shear": 0.55
+    }
+  },
+  "guard": {
+    "D": {
+      "side": [
+        [
+          63,
+          82,
+          0.25,
+          3.3
+        ],
+        [
+          190,
+          207,
+          0.25,
+          3.3
+        ],
+        [
+          323,
+          339,
+          0.25,
+          3.3
+        ],
+        [
+          445,
+          461,
+          0.25,
+          3.3
+        ]
+      ],
+      "rear": [
+        [
+          63,
+          82,
+          0.25,
+          3.3
+        ],
+        [
+          190,
+          207,
+          0.25,
+          3.3
+        ],
+        [
+          323,
+          339,
+          0.25,
+          3.3
+        ],
+        [
+          445,
+          461,
+          0.25,
+          3.3
+        ]
+      ],
+      "center": [
+        [
+          63,
+          82,
+          0.25,
+          3.3
+        ],
+        [
+          190,
+          207,
+          0.25,
+          3.3
+        ],
+        [
+          323,
+          339,
+          0.25,
+          3.3
+        ],
+        [
+          445,
+          461,
+          0.25,
+          3.3
+        ]
+      ],
+      "outer": [
+        [
+          63,
+          82,
+          0.25,
+          3.3
+        ],
+        [
+          190,
+          207,
+          0.25,
+          3.3
+        ],
+        [
+          323,
+          339,
+          0.25,
+          3.3
+        ],
+        [
+          445,
+          461,
+          0.25,
+          3.3
+        ]
+      ],
+      "pleats": [
+        [
+          63,
+          82,
+          0.25,
+          3.3
+        ],
+        [
+          190,
+          207,
+          0.25,
+          3.3
+        ],
+        [
+          323,
+          339,
+          0.25,
+          3.3
+        ],
+        [
+          445,
+          461,
+          0.25,
+          3.3
+        ]
+      ]
+    }
+  }
+}

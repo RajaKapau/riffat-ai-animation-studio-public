@@ -1,0 +1,202 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "frames",
+    "fps",
+    "steps",
+    "families",
+    "presets",
+    "guard"
+  ],
+  "properties": {
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "steps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "version": {
+      "const": 1
+    },
+    "frames": {
+      "type": "integer",
+      "minimum": 4
+    },
+    "families": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "pattern",
+          "mount",
+          "class",
+          "hz",
+          "damping",
+          "degrees",
+          "lag",
+          "gravity",
+          "normal",
+          "scale",
+          "pivot"
+        ],
+        "properties": {
+          "pattern": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mount": {
+            "type": "string"
+          },
+          "normal": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "gravity": {
+            "type": "number",
+            "minimum": 0
+          },
+          "hz": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "damping": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "scale": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "degrees": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "lag": {
+            "type": "number",
+            "minimum": 0
+          },
+          "pivot": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "root": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "intensity": {
+            "type": "number",
+            "minimum": 0
+          },
+          "clearance": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "presets": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "label",
+          "intensity",
+          "angular",
+          "rate",
+          "damping",
+          "tip",
+          "coupling",
+          "delay",
+          "clearance"
+        ],
+        "properties": {
+          "intensity": {
+            "type": "number",
+            "minimum": 0
+          },
+          "angular": {
+            "type": "number",
+            "minimum": 0
+          },
+          "rate": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "damping": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "tip": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "coupling": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "delay": {
+            "type": "number",
+            "minimum": 0
+          },
+          "clearance": {
+            "type": "boolean"
+          },
+          "strain": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "guard": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "prefixItems": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

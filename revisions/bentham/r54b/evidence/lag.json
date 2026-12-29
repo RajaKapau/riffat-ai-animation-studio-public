@@ -1,0 +1,158 @@
+{
+  "B": {
+    "center": {
+      "lag": 1,
+      "correlation": 0.7813,
+      "at_zero": 0.6809
+    },
+    "crown": {
+      "lag": 1,
+      "correlation": 0.8568,
+      "at_zero": 0.8046
+    },
+    "low": {
+      "lag": 1,
+      "correlation": 0.5423,
+      "at_zero": 0.4105
+    },
+    "outer": {
+      "lag": 1,
+      "correlation": 0.7566,
+      "at_zero": 0.6886
+    },
+    "pleats": {
+      "lag": 1,
+      "correlation": 0.8577,
+      "at_zero": 0.7492
+    },
+    "rear": {
+      "lag": 1,
+      "correlation": 0.4383,
+      "at_zero": 0.3757
+    },
+    "ribbon": {
+      "lag": 2,
+      "correlation": 0.6738,
+      "at_zero": 0.4334
+    },
+    "side": {
+      "lag": 1,
+      "correlation": 0.1478,
+      "at_zero": 0.1159
+    },
+    "skirt": {
+      "lag": 1,
+      "correlation": 0.9567,
+      "at_zero": 0.9384
+    },
+    "tab": {
+      "lag": 0,
+      "correlation": 0.9569,
+      "at_zero": 0.9569
+    }
+  },
+  "C": {
+    "center": {
+      "lag": 2,
+      "correlation": 0.843,
+      "at_zero": 0.4533
+    },
+    "crown": {
+      "lag": 2,
+      "correlation": 0.8699,
+      "at_zero": 0.5395
+    },
+    "low": {
+      "lag": 3,
+      "correlation": 0.6226,
+      "at_zero": 0.181
+    },
+    "outer": {
+      "lag": 2,
+      "correlation": 0.7798,
+      "at_zero": 0.4802
+    },
+    "pleats": {
+      "lag": 2,
+      "correlation": 0.8189,
+      "at_zero": 0.3885
+    },
+    "rear": {
+      "lag": 2,
+      "correlation": 0.5998,
+      "at_zero": 0.2973
+    },
+    "ribbon": {
+      "lag": 5,
+      "correlation": 0.3737,
+      "at_zero": -0.0938
+    },
+    "side": {
+      "lag": 2,
+      "correlation": 0.3368,
+      "at_zero": 0.226
+    },
+    "skirt": {
+      "lag": 2,
+      "correlation": 0.9693,
+      "at_zero": 0.7892
+    },
+    "tab": {
+      "lag": 1,
+      "correlation": 0.9722,
+      "at_zero": 0.866
+    }
+  },
+  "D": {
+    "center": {
+      "lag": 1,
+      "correlation": 0.8329,
+      "at_zero": 0.5981
+    },
+    "crown": {
+      "lag": 1,
+      "correlation": 0.92,
+      "at_zero": 0.7195
+    },
+    "low": {
+      "lag": 2,
+      "correlation": 0.7527,
+      "at_zero": 0.4398
+    },
+    "outer": {
+      "lag": 1,
+      "correlation": 0.842,
+      "at_zero": 0.6433
+    },
+    "pleats": {
+      "lag": 2,
+      "correlation": 0.7905,
+      "at_zero": 0.3512
+    },
+    "rear": {
+      "lag": 2,
+      "correlation": 0.703,
+      "at_zero": 0.4321
+    },
+    "ribbon": {
+      "lag": 4,
+      "correlation": 0.5271,
+      "at_zero": -0.0192
+    },
+    "side": {
+      "lag": 1,
+      "correlation": 0.5542,
+      "at_zero": 0.4335
+    },
+    "skirt": {
+      "lag": 2,
+      "correlation": 0.4158,
+      "at_zero": 0.2472
+    },
+    "tab": {
+      "lag": 1,
+      "correlation": 0.9791,
+      "at_zero": 0.9103
+    }
+  }
+}

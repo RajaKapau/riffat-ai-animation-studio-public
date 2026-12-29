@@ -1,0 +1,487 @@
+{
+  "frames": 575,
+  "face_width_mm": 168.66243,
+  "fixed_curves_sampled": 491,
+  "fixed_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    13,
+    14
+  ],
+  "protected_edge": [
+    18007,
+    18008
+  ],
+  "mesh_finite": true,
+  "subsets": {
+    "fringe_centre": {
+      "vertices": 987,
+      "carrier": "頭",
+      "p95_mm": 4.67671,
+      "steady_p95_mm": 4.25125,
+      "peak_mm": 8.61884,
+      "peak_frame": 54,
+      "added_p95_mm": 4.85965,
+      "projected_p95_pct_face": 1.95101,
+      "steady_peak_frame": 53,
+      "jerk_p95_mm_per_frame3": 1.28609,
+      "return_95_127_p95_mm": 2.0321,
+      "median_vector_mm": [
+        -1.38789,
+        -0.35387,
+        -0.17448
+      ]
+    },
+    "fringe_outer": {
+      "vertices": 1698,
+      "carrier": "頭",
+      "p95_mm": 3.20829,
+      "steady_p95_mm": 2.84232,
+      "peak_mm": 9.34189,
+      "peak_frame": 54,
+      "added_p95_mm": 4.04353,
+      "projected_p95_pct_face": 1.37515,
+      "steady_peak_frame": 53,
+      "jerk_p95_mm_per_frame3": 0.86875,
+      "return_95_127_p95_mm": 1.14409,
+      "median_vector_mm": [
+        -0.43347,
+        -0.15716,
+        -0.18281
+      ]
+    },
+    "lateral": {
+      "vertices": 3326,
+      "carrier": "頭",
+      "p95_mm": 5.75518,
+      "steady_p95_mm": 4.51891,
+      "peak_mm": 12.55259,
+      "peak_frame": 21,
+      "added_p95_mm": 7.70303,
+      "projected_p95_pct_face": 2.33583,
+      "steady_peak_frame": 21,
+      "jerk_p95_mm_per_frame3": 1.76911,
+      "return_95_127_p95_mm": 2.06509,
+      "median_vector_mm": [
+        -0.94077,
+        -0.15128,
+        -0.27792
+      ]
+    },
+    "low_front": {
+      "vertices": 662,
+      "carrier": "頭",
+      "p95_mm": 6.49253,
+      "steady_p95_mm": 4.68383,
+      "peak_mm": 13.66757,
+      "peak_frame": 207,
+      "added_p95_mm": 7.40245,
+      "projected_p95_pct_face": 2.40025,
+      "steady_peak_frame": 53,
+      "jerk_p95_mm_per_frame3": 1.33541,
+      "return_95_127_p95_mm": 2.43941,
+      "median_vector_mm": [
+        -1.72834,
+        -0.79247,
+        -0.39614
+      ]
+    },
+    "rear": {
+      "vertices": 4806,
+      "carrier": "頭",
+      "p95_mm": 7.04293,
+      "steady_p95_mm": 5.75123,
+      "peak_mm": 24.42706,
+      "peak_frame": 208,
+      "added_p95_mm": 8.29798,
+      "projected_p95_pct_face": 2.70374,
+      "steady_peak_frame": 53,
+      "jerk_p95_mm_per_frame3": 1.46585,
+      "return_95_127_p95_mm": 2.31262,
+      "median_vector_mm": [
+        -0.38085,
+        -0.11527,
+        -0.19363
+      ]
+    },
+    "crown": {
+      "vertices": 469,
+      "carrier": "頭",
+      "p95_mm": 5.43898,
+      "steady_p95_mm": 4.11063,
+      "peak_mm": 13.98434,
+      "peak_frame": 199,
+      "added_p95_mm": 4.86629,
+      "projected_p95_pct_face": 1.86065,
+      "steady_peak_frame": 53,
+      "jerk_p95_mm_per_frame3": 1.72915,
+      "return_95_127_p95_mm": 1.61969,
+      "median_vector_mm": [
+        -0.30834,
+        0.0091,
+        -0.30319
+      ]
+    },
+    "ribbon": {
+      "vertices": 429,
+      "carrier": "上半身3",
+      "p95_mm": 37.27546,
+      "steady_p95_mm": 9.79406,
+      "peak_mm": 106.80278,
+      "peak_frame": 455,
+      "added_p95_mm": 8.30999,
+      "projected_p95_pct_face": 5.09453,
+      "steady_peak_frame": 105,
+      "jerk_p95_mm_per_frame3": 3.16194,
+      "return_95_127_p95_mm": 5.00355,
+      "median_vector_mm": [
+        0.2206,
+        3.38449,
+        -1.68253
+      ]
+    },
+    "tab_l": {
+      "vertices": 90,
+      "carrier": "左腕",
+      "p95_mm": 33.24191,
+      "steady_p95_mm": 33.95826,
+      "peak_mm": 61.64993,
+      "peak_frame": 1,
+      "added_p95_mm": 1.10111,
+      "projected_p95_pct_face": 16.59969,
+      "steady_peak_frame": 1,
+      "jerk_p95_mm_per_frame3": 3.48654,
+      "return_95_127_p95_mm": 3.73975,
+      "median_vector_mm": [
+        0.02433,
+        -2.90602,
+        -0.21473
+      ]
+    },
+    "tab_r": {
+      "vertices": 151,
+      "carrier": "右腕",
+      "p95_mm": 71.44218,
+      "steady_p95_mm": 72.6005,
+      "peak_mm": 83.95387,
+      "peak_frame": 317,
+      "added_p95_mm": 2.8154,
+      "projected_p95_pct_face": 40.80926,
+      "steady_peak_frame": 483,
+      "jerk_p95_mm_per_frame3": 3.35044,
+      "return_95_127_p95_mm": 4.90227,
+      "median_vector_mm": [
+        -0.26282,
+        -3.28789,
+        -0.22843
+      ]
+    },
+    "pleats": {
+      "vertices": 523,
+      "carrier": "下半身",
+      "p95_mm": 7.12108,
+      "steady_p95_mm": 6.80237,
+      "peak_mm": 18.64319,
+      "peak_frame": 453,
+      "added_p95_mm": 5.83275,
+      "projected_p95_pct_face": 3.22179,
+      "steady_peak_frame": 348,
+      "jerk_p95_mm_per_frame3": 0.8609,
+      "return_95_127_p95_mm": 4.86263,
+      "median_vector_mm": [
+        -0.08578,
+        -0.04797,
+        2.12215
+      ]
+    },
+    "skirt": {
+      "vertices": 158,
+      "carrier": "下半身",
+      "p95_mm": 51.05743,
+      "steady_p95_mm": 50.5727,
+      "peak_mm": 101.61292,
+      "peak_frame": 349,
+      "added_p95_mm": 0.76865,
+      "projected_p95_pct_face": 26.46229,
+      "steady_peak_frame": 349,
+      "jerk_p95_mm_per_frame3": 4.19161,
+      "return_95_127_p95_mm": 14.99279,
+      "median_vector_mm": [
+        0.31323,
+        -0.0189,
+        1.10242
+      ]
+    },
+    "cuff_L": {
+      "vertices": 215,
+      "carrier": "左ひじ",
+      "p95_mm": 0.33287,
+      "steady_p95_mm": 0.2968,
+      "peak_mm": 0.80542,
+      "peak_frame": 318,
+      "added_p95_mm": 0.36765,
+      "projected_p95_pct_face": 0.14738,
+      "steady_peak_frame": 472,
+      "jerk_p95_mm_per_frame3": 0.06372,
+      "return_95_127_p95_mm": 0.08623,
+      "median_vector_mm": [
+        0.05821,
+        -0.00676,
+        -0.00392
+      ]
+    },
+    "cuff_R": {
+      "vertices": 215,
+      "carrier": "右ひじ",
+      "p95_mm": 0.35411,
+      "steady_p95_mm": 0.32279,
+      "peak_mm": 0.88338,
+      "peak_frame": 82,
+      "added_p95_mm": 0.51132,
+      "projected_p95_pct_face": 0.13759,
+      "steady_peak_frame": 242,
+      "jerk_p95_mm_per_frame3": 0.0631,
+      "return_95_127_p95_mm": 0.14577,
+      "median_vector_mm": [
+        0.06375,
+        -0.0108,
+        0.00594
+      ]
+    }
+  },
+  "angles": {
+    "center": {
+      "controls": 9,
+      "active": 9,
+      "p95_deg_s": 21.09317,
+      "max_deg_s": 52.70959,
+      "peak_angle_deg": 2.95731,
+      "impulse_peak_s": 0.06667,
+      "settle5_s": 0.2,
+      "undershoot_pct": 2.95196,
+      "delay_frames": 0.144
+    },
+    "crown": {
+      "controls": 10,
+      "active": 10,
+      "p95_deg_s": 14.71428,
+      "max_deg_s": 44.99365,
+      "peak_angle_deg": 2.41007,
+      "impulse_peak_s": 0.03333,
+      "settle5_s": 0.2,
+      "undershoot_pct": 0.98046,
+      "delay_frames": 0.126
+    },
+    "cuff": {
+      "controls": 8,
+      "active": 8,
+      "p95_deg_s": 6.72883,
+      "max_deg_s": 21.8739,
+      "peak_angle_deg": 1.22441,
+      "impulse_peak_s": 0.03333,
+      "settle5_s": 0.23333,
+      "undershoot_pct": 0.25332,
+      "delay_frames": 0.0
+    },
+    "low": {
+      "controls": 6,
+      "active": 6,
+      "p95_deg_s": 21.01862,
+      "max_deg_s": 44.73756,
+      "peak_angle_deg": 3.8603,
+      "impulse_peak_s": 0.06667,
+      "settle5_s": 0.26667,
+      "undershoot_pct": 3.23789,
+      "delay_frames": 0.192
+    },
+    "outer": {
+      "controls": 18,
+      "active": 18,
+      "p95_deg_s": 18.05509,
+      "max_deg_s": 40.92339,
+      "peak_angle_deg": 2.92924,
+      "impulse_peak_s": 0.06667,
+      "settle5_s": 0.21667,
+      "undershoot_pct": 2.35214,
+      "delay_frames": 0.165
+    },
+    "pleats": {
+      "controls": 15,
+      "active": 15,
+      "p95_deg_s": 13.24458,
+      "max_deg_s": 37.37763,
+      "peak_angle_deg": 2.95148,
+      "impulse_peak_s": 0.06667,
+      "settle5_s": 0.23333,
+      "undershoot_pct": 1.50493,
+      "delay_frames": 0.18
+    },
+    "rear": {
+      "controls": 23,
+      "active": 23,
+      "p95_deg_s": 23.62751,
+      "max_deg_s": 78.91787,
+      "peak_angle_deg": 4.45884,
+      "impulse_peak_s": 0.06667,
+      "settle5_s": 0.23333,
+      "undershoot_pct": 2.76939,
+      "delay_frames": 0.174
+    },
+    "ribbon": {
+      "controls": 12,
+      "active": 12,
+      "p95_deg_s": 20.97184,
+      "max_deg_s": 44.43328,
+      "peak_angle_deg": 5.37632,
+      "impulse_peak_s": 0.08333,
+      "settle5_s": 0.28333,
+      "undershoot_pct": 3.61691,
+      "delay_frames": 0.45
+    },
+    "side": {
+      "controls": 17,
+      "active": 17,
+      "p95_deg_s": 28.26653,
+      "max_deg_s": 82.67766,
+      "peak_angle_deg": 5.41976,
+      "impulse_peak_s": 0.06667,
+      "settle5_s": 0.33333,
+      "undershoot_pct": 6.03124,
+      "delay_frames": 0.201
+    },
+    "skirt": {
+      "controls": 75,
+      "active": 75,
+      "p95_deg_s": 4.46195,
+      "max_deg_s": 11.95513,
+      "peak_angle_deg": 1.04537,
+      "impulse_peak_s": 0.1,
+      "settle5_s": 0.3,
+      "undershoot_pct": 2.14085,
+      "delay_frames": 0.693
+    },
+    "tab": {
+      "controls": 4,
+      "active": 4,
+      "p95_deg_s": 10.71219,
+      "max_deg_s": 30.26354,
+      "peak_angle_deg": 2.15991,
+      "impulse_peak_s": 0.05,
+      "settle5_s": 0.21667,
+      "undershoot_pct": 1.03939,
+      "delay_frames": 0.072
+    }
+  },
+  "hair_weighted": 83,
+  "active": 83,
+  "paths": 29,
+  "tips": 29,
+  "median_chain_relative_mm": 5.17847,
+  "contacts": {
+    "bodice_trim": {
+      "pairs": 273671,
+      "frames": 575,
+      "deep_pairs": 33322,
+      "proxy_max_mm": 6.40876,
+      "proxy_peak_frame": 321,
+      "peak_pairs": 524,
+      "count_peak_frame": 329
+    },
+    "skirt_leg": {
+      "pairs": 0,
+      "frames": 0,
+      "deep_pairs": 0,
+      "proxy_max_mm": 0.0,
+      "proxy_peak_frame": 1,
+      "peak_pairs": 0,
+      "count_peak_frame": 1
+    },
+    "panel_skin": {
+      "pairs": 0,
+      "frames": 0,
+      "deep_pairs": 0,
+      "proxy_max_mm": 0.0,
+      "proxy_peak_frame": 1,
+      "peak_pairs": 0,
+      "count_peak_frame": 1
+    },
+    "panel_arm": {
+      "pairs": 0,
+      "frames": 0,
+      "deep_pairs": 0,
+      "proxy_max_mm": 0.0,
+      "proxy_peak_frame": 1,
+      "peak_pairs": 0,
+      "count_peak_frame": 1
+    },
+    "hair_face": {
+      "pairs": 282133,
+      "frames": 575,
+      "deep_pairs": 153102,
+      "proxy_max_mm": 10.72449,
+      "proxy_peak_frame": 75,
+      "peak_pairs": 704,
+      "count_peak_frame": 69
+    },
+    "ribbon_upper": {
+      "pairs": 0,
+      "frames": 0,
+      "deep_pairs": 0,
+      "proxy_max_mm": 0.0,
+      "proxy_peak_frame": 1,
+      "peak_pairs": 0,
+      "count_peak_frame": 1
+    },
+    "hair_eye": {
+      "pairs": 0,
+      "frames": 0,
+      "deep_pairs": 0,
+      "proxy_max_mm": 0.0,
+      "proxy_peak_frame": 1,
+      "peak_pairs": 0,
+      "count_peak_frame": 1
+    },
+    "hair_neck": {
+      "pairs": 1385767,
+      "frames": 575,
+      "deep_pairs": 739030,
+      "proxy_max_mm": 10.38473,
+      "proxy_peak_frame": 242,
+      "peak_pairs": 5430,
+      "count_peak_frame": 67
+    },
+    "fringe_bob": {
+      "pairs": 847647,
+      "frames": 575,
+      "deep_pairs": 432587,
+      "proxy_max_mm": 16.32527,
+      "proxy_peak_frame": 73,
+      "peak_pairs": 1589,
+      "count_peak_frame": 331
+    },
+    "tabs_torso": {
+      "pairs": 0,
+      "frames": 0,
+      "deep_pairs": 0,
+      "proxy_max_mm": 0.0,
+      "proxy_peak_frame": 1,
+      "peak_pairs": 0,
+      "count_peak_frame": 1
+    },
+    "loose_armBack": {
+      "pairs": 0,
+      "frames": 0,
+      "deep_pairs": 0,
+      "proxy_max_mm": 0.0,
+      "proxy_peak_frame": 1,
+      "peak_pairs": 0,
+      "count_peak_frame": 1
+    }
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Riffat secondary motion profile v1",
+  "$defs": {
+    "family": {
+      "type": "object",
+      "required": [
+        "anchor",
+        "point",
+        "mass",
+        "hz",
+        "damping",
+        "force",
+        "gravity",
+        "pattern",
+        "limit",
+        "gain",
+        "retain",
+        "lag"
+      ],
+      "properties": {
+        "anchor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "point": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "mass": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "hz": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "stiffness": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "damping": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "force": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gravity": {
+          "type": "number"
+        },
+        "pattern": {
+          "type": "string",
+          "format": "regex"
+        },
+        "limit": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gain": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "retain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "lag": {
+          "type": "number",
+          "minimum": 0
+        },
+        "protected": {
+          "type": "string",
+          "minLength": 1
+        },
+        "protected_gain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "gains": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "minItems": 9,
+      "maxItems": 9
+    }
+  },
+  "type": "object",
+  "required": [
+    "version",
+    "sha256",
+    "rig",
+    "mesh",
+    "action",
+    "reference",
+    "axes",
+    "keys",
+    "roles",
+    "height",
+    "checks",
+    "preview_maps",
+    "baseline",
+    "fit",
+    "clearance",
+    "families",
+    "bounce",
+    "presets",
+    "parameters",
+    "guard"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rig": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mesh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "axes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "keys": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minProperties": 1
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minProperties": 1
+    },
+    "height": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "checks": {
+      "type": "object"
+    },
+    "preview_maps": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minProperties": 1
+    },
+    "baseline": {
+      "type": "object",
+      "required": [
+        "bust_size",
+        "bust_shape",
+        "Bounce"
+      ],
+      "properties": {
+        "bust_size": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "bust_shape": {
+          "type": "number"
+        },
+        "Bounce": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      },
+      "additionalProperties": false
+    },
+    "fit": {
+      "type": "object",
+      "required": [
+        "slots",
+        "poses",
+        "seam_radius",
+        "threshold",
+        "elastic",
+        "stitch",
+        "anchor",
+        "cap"
+      ],
+      "properties": {
+        "slots": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1
+        },
+        "poses": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1
+        },
+        "seam_radius": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "threshold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "elastic": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "stitch": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "anchor": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "cap": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "clearance": {
+      "type": "object",
+      "required": [
+        "neckline_vertex",
+        "neck_z",
+        "neck_length",
+        "y",
+        "neck_width",
+        "neck_vector",
+        "hem_material",
+        "hem_x",
+        "hem_y",
+        "hem_band",
+        "hem_z",
+        "hem_height"
+      ],
+      "properties": {
+        "neckline_vertex": {
+          "type": "number"
+        },
+        "neck_z": {
+          "type": "number"
+        },
+        "neck_length": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "neck_width": {
+          "type": "number"
+        },
+        "neck_vector": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "hem_material": {
+          "type": "number"
+        },
+        "hem_x": {
+          "type": "number"
+        },
+        "hem_y": {
+          "type": "number"
+        },
+        "hem_band": {
+          "type": "number"
+        },
+        "hem_z": {
+          "type": "number"
+        },
+        "hem_height": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "families": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/family"
+      },
+      "minProperties": 1
+    },
+    "bounce": {
+      "type": "object",
+      "required": [
+        "anchor",
+        "point",
+        "mass",
+        "hz",
+        "damping",
+        "force",
+        "gravity",
+        "gain",
+        "limit",
+        "ceilings",
+        "substeps"
+      ],
+      "properties": {
+        "anchor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "point": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "mass": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "hz": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "stiffness": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "damping": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "force": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gravity": {
+          "type": "number"
+        },
+        "gain": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "limit": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "ceilings": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "substeps": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "presets": {
+      "type": "object",
+      "required": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "properties": {
+        "A": {
+          "$ref": "#/$defs/gains"
+        },
+        "B": {
+          "$ref": "#/$defs/gains"
+        },
+        "C": {
+          "$ref": "#/$defs/gains"
+        },
+        "D": {
+          "$ref": "#/$defs/gains"
+        }
+      },
+      "additionalProperties": false
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 9,
+      "uniqueItems": true
+    },
+    "guard": {
+      "type": "object",
+      "required": [
+        "arm",
+        "gate_family",
+        "apply_to",
+        "release_dps",
+        "guard_seconds",
+        "blend_seconds",
+        "ease_seconds"
+      ],
+      "properties": {
+        "arm": {
+          "type": "object",
+          "required": [
+            "source_triangle",
+            "radius",
+            "allowed",
+            "displacement"
+          ],
+          "properties": {
+            "source_triangle": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "radius": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "allowed": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "displacement": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "additionalProperties": false
+        },
+        "gate_family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "apply_to": {
+          "enum": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "release_dps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "guard_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "blend_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "ease_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

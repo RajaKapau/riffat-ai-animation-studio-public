@@ -1,0 +1,174 @@
+{
+  "static": {
+    "assets": "7db99374698d80bf5fedcb954efde81fe100f484db17cbd5d8bec12d30eee32a",
+    "vertices": 79313,
+    "uv": "2fd75324729dc35a839eae366d5fde2943f281fc5b2b43c7f6b159ca063eb1bc",
+    "topology": "2531aea77b8e36307ee5fee6db4236bc8c46ea755af35087b77befc7b76cb013",
+    "basis_and_keys": "67333abce296eea8b45b4ccb9a93ff5e0d51a54d0cdcfb997f45de1452b7cd41",
+    "rest": "0e33cd03421ddc011214fee6ff4997141d455f4c83809f5f8116d2db5722f024",
+    "skin": "ea9227fb823971873baca26c0cc07d4c59cee4d5a4975840b85dd34c7ded6d92",
+    "materials": "9aefcdabd959e05e0b78ddb4195108a8f8340273c3bb935ed02373e7dc9c088b",
+    "world": "941f6133019daaf69e67d2a1bcb16794d41ff5a697f5d3054eb5d82aa538bf61",
+    "compositor": "5abdf93b9686774acbeebf726a0b0052db6644389584167549990b89beac5be4",
+    "view": "05eec01122c8e02eda41bac96c2f54a1b42e41d63333f78f941eec578eeaac47",
+    "lamps": "148843f299d86b28c9da22c461817a82c9bb1ab359fd4798a78674b333658b40",
+    "original_curves": "565b6355e8f0f0ea93310a502fb02997b404d9facf04fda1c799eca3061d0bf5",
+    "external_curves": "c124480a5598d04d34cc9eec9b35b1f35203c4106c6848184ab3877e67e4578d",
+    "constraints": "70ac7813bdc131efc95ad0cb247de1e5129a6f22ce74f993975cd67b2db07c82",
+    "drivers": "1281e8b482bc883126a913be19a5ba04d3edbe92b50014ce9bb008229eb68dbc",
+    "physics": "f344e202ffa1957596244a4f6072d800977e1efa257dbce93024ba92f9dd11d1"
+  },
+  "default": "E",
+  "physics": "R5.3 \u2022 D",
+  "files": 28,
+  "size": 7,
+  "shape": 1.0,
+  "bounce": 4,
+  "checks": {
+    "E": {
+      "frames": 15,
+      "max_clip_matrix_error": 2.2140523796565503e-06,
+      "cuts_held": [
+        69,
+        210,
+        319,
+        460
+      ],
+      "mesh_exact": 0
+    },
+    "A": {
+      "frames": 11,
+      "max_clip_matrix_error": 0.0,
+      "cuts_held": [],
+      "mesh_exact": 0
+    },
+    "B": {
+      "frames": 11,
+      "max_clip_matrix_error": 3.3368213401274716e-06,
+      "cuts_held": [],
+      "mesh_exact": 0
+    },
+    "C": {
+      "frames": 11,
+      "max_clip_matrix_error": 2.813890371378136e-06,
+      "cuts_held": [],
+      "mesh_exact": 0
+    },
+    "D": {
+      "frames": 18,
+      "max_clip_matrix_error": 1.819941116032453e-06,
+      "cuts_held": [
+        69,
+        116,
+        210,
+        256,
+        319,
+        398,
+        460
+      ],
+      "mesh_exact": 0
+    }
+  },
+  "delivery": {
+    "R54-Scene.zip": {
+      "sha256": "2451f8f1a02252c741005c94c4d49c7535c2186b1cf4884af72d8c1cc49aadb3",
+      "bytes": 102734588,
+      "parts": [
+        29360128,
+        29360128,
+        29360128,
+        14654204
+      ],
+      "rejoined_equal": true
+    },
+    "R54-Review.zip": {
+      "sha256": "703ffcee2ec7201517db07238dd72ed197b0f356c259a6521ffc363f9a071279",
+      "bytes": 44110531,
+      "parts": [
+        29360128,
+        14750403
+      ],
+      "rejoined_equal": true
+    },
+    "Scene.blend": "14e3aa3b98e61b02a69cb809ead311c21a472c9033167be313a9b77503a16336"
+  },
+  "check_scene": {
+    "blender": "4.3.2",
+    "fps": 30.0,
+    "engine": "CYCLES",
+    "rows": [
+      {
+        "frame": 1,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.7361844842585705,
+        "low_z": 0.003999888896942139,
+        "local_delta": 0.0,
+        "world_delta": 0.0
+      },
+      {
+        "frame": 97,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 1.0,
+        "low_z": 0.0040786415338516235,
+        "local_delta": 1.5061404705047607,
+        "world_delta": 0.625565110036287
+      },
+      {
+        "frame": 192,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.7966663724736172,
+        "low_z": 0.004000090062618256,
+        "local_delta": 1.4812885522842407,
+        "world_delta": 0.5878801677518404
+      },
+      {
+        "frame": 288,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.738088333564485,
+        "low_z": 0.0040370505303144455,
+        "local_delta": 1.5157654285430908,
+        "world_delta": 0.7421438581763887
+      },
+      {
+        "frame": 384,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 1.0,
+        "low_z": 0.004267498850822449,
+        "local_delta": 1.4822492599487305,
+        "world_delta": 0.5937459661226403
+      },
+      {
+        "frame": 479,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.7577824568481838,
+        "low_z": 0.004178956151008606,
+        "local_delta": 1.5086497068405151,
+        "world_delta": 0.7660906013133852
+      },
+      {
+        "frame": 575,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.6662842157023439,
+        "low_z": 0.003999829757958651,
+        "local_delta": 1.5077199935913086,
+        "world_delta": 0.7571730684217785
+      },
+      {
+        "frame": 1,
+        "mesh": "Bentham_mesh",
+        "vertices": 79313,
+        "in_frustum": 0.7361844842585705,
+        "low_z": 0.003999888896942139,
+        "local_delta": 0.0,
+        "world_delta": 0.0
+      }
+    ]
+  }
+}

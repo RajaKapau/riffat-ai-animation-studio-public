@@ -1,0 +1,13 @@
+# Perubahan
+
+## SYS-05
+
+Pengembangan public-first. GPL-3.0-only untuk kode asli. Sumber pemulihan R4 dikecualikan dari riwayat distribusi.
+
+## SYS-04
+
+Konsolidasi sumber lintas revisi hingga R6.1, pengelolaan storage, validasi arsip dan tes. Riwayat mandiri, manifest eksternal, hasil produksi pemilik dan panduan tugas. Keputusan publikasi masih terbuka.
+
+## R6.1
+
+Bentham Final V3 menjadi produksi pertama. G30, MG-B dan V3 dipilih. Pengukuran produksi menggantikan perkiraan CPU lama sebagai acuan perencanaan. Lihat knowledge/PRODUCTION.md.

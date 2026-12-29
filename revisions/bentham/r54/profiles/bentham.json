@@ -1,0 +1,41 @@
+{
+  "pupil": 1, "watch_edge": [17567, 17569],
+  "height": 1.78,
+  "eyes": [
+    "eyeL",
+    "eyeR"
+  ],
+  "body": [
+    "chest",
+    "pelvis"
+  ],
+  "face": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "hair": [
+    10,
+    11,
+    12
+  ],
+  "maskEyes": [
+    1,
+    2
+  ],
+  "mesh": "Bentham_mesh",
+  "sha256": "d778716bdb682dc542a0338ae8c1047c13b802eee67cc88e218c6133c101f17e",
+  "sensor": 36,
+  "aspect": 0.5625,
+  "near": 0.1,
+  "far": 1000,
+  "safe": [
+    0.09,
+    0.83,
+    0.12,
+    0.78
+  ]
+}

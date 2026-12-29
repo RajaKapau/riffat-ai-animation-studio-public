@@ -1,0 +1,50 @@
+{
+  "Blender": "4.3.2",
+  "default": "R5.4B.1 • E",
+  "static_match": true,
+  "shape_keys": 157,
+  "bones": 688,
+  "files": 28,
+  "actions": {
+    "C": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1418,
+      "action_sha": "99668a39ce69e84b969f72a6f972a76f421bccb75b49a6402ea3d9949f83706e",
+      "seconds": 78.585
+    },
+    "D": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1418,
+      "action_sha": "8999545cb1e744dacab57f99e1847a5e254ba6dcf899ef98d489be0d54a33248",
+      "seconds": 88.484
+    },
+    "E": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1418,
+      "action_sha": "51ca6bd34e7f15e265d8133d8e76c60d96e0928505e846be051669e59918332b",
+      "seconds": 73.406
+    },
+    "A": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1418,
+      "action_sha": "436b7f9cf96f8d508ad178ecfe650ff29d8c75128edf7358d0c318da09462497",
+      "seconds": 11.499
+    },
+    "B": {
+      "matches": 575,
+      "seek": 8,
+      "subframe_repeats": 6,
+      "curves": 1418,
+      "action_sha": "7ee173e314a9e935c6e71978c9e50d88da6b3484b5ad219d9e4697d5e91b4ef3",
+      "seconds": 28.859
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "game": "Silver Palace",
+  "channels": {
+    "sdf": [
+      0,
+      1
+    ],
+    "spec": 1,
+    "ao": 0,
+    "caustic": 0,
+    "aniso": 0,
+    "satin": 1,
+    "metal": 0,
+    "rough": 1,
+    "occlusion": 2,
+    "normal_y": -1
+  },
+  "presets": {
+    "Velvet": {
+      "hair": 0.54,
+      "hair_spec": 0.34,
+      "face": 0.34,
+      "skin": 0.58,
+      "cloth": 0.64,
+      "iris": 1.37,
+      "satin": 0.37,
+      "sss": 0.075,
+      "ao": 0.23
+    },
+    "Quartz": {
+      "hair": 0.51,
+      "hair_spec": 0.275,
+      "face": 0.27,
+      "skin": 0.44,
+      "cloth": 0.6,
+      "iris": 1.05,
+      "satin": 0.53,
+      "sss": 0.058,
+      "ao": 0.17
+    },
+    "Opal": {
+      "hair": 0.415,
+      "hair_spec": 0.86,
+      "hair_base": 0.77,
+      "face": 0.245,
+      "skin": 0.425,
+      "cloth": 0.6,
+      "iris": 0.92,
+      "satin": 0.43,
+      "sss": 0.052,
+      "ao": 0.17,
+      "strand": 0.76,
+      "eye_chroma": 1.15,
+      "cornea": 0.08
+    },
+    "Pearlescent": {
+      "hair": 0.415,
+      "hair_spec": 0.74,
+      "hair_base": 0.725,
+      "face": 0.265,
+      "skin": 0.425,
+      "cloth": 0.6,
+      "iris": 0.975,
+      "satin": 0.43,
+      "sss": 0.052,
+      "ao": 0.17,
+      "strand": 0.76,
+      "eye_chroma": 1.15,
+      "cornea": 0.08,
+      "glint_y": 0.521,
+      "glint_x": 0.3
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "distribution": "external only",
+  "root": "output/storage",
+  "verification": "Use STATUS.json for archive sizes and sha256. Verify the inner manifest before execution.",
+  "inputs": [
+    {
+      "name": "Bentham-Final-V3-VastAI.zip",
+      "stage": "standalone runner",
+      "extract": "output/storage/R6.1/Bentham-Final-V3",
+      "includes": [
+        "Scene.blend",
+        "textures/",
+        "waw 2.wav",
+        "assets/MG-B/"
+      ]
+    },
+    {
+      "name": "D2-Scene.zip",
+      "stage": "build",
+      "extract": "output/storage/recovery/run/d2"
+    },
+    {
+      "name": "E2-Delta.zip",
+      "stage": "build",
+      "extract": "output/storage/R5.4E.2/extracted"
+    },
+    {
+      "name": "Release-native.npz, G30.npy, audit-G30.npz",
+      "stage": "historical comparison only",
+      "instructions": "revisions/bentham/r61/REBUILD.md"
+    },
+    {
+      "name": "R53-Scene.zip, R4.zip, direct.7z, 动作.vmd, Bars.zip",
+      "stage": "legacy intake",
+      "entry": "tools/rec04.py",
+      "required_for_runner": false
+    }
+  ]
+}

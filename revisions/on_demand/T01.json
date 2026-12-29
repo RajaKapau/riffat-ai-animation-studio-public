@@ -1,0 +1,8 @@
+{
+  "character": "Kirana-A05",
+  "scene": "Kirana-A05-T03-QA.zip",
+  "action": "T01.KiranaAction",
+  "music": "music.wav",
+  "template": "T01",
+  "review_sha256": "bbc2da3ec00ff15a3775ad47c5a2e2f56875b524cba80399652e00c61e9e3ad6"
+}

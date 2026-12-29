@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "game": "silver-palace",
+  "mesh": "Bentham_mesh",
+  "rig": "Bentham_arm",
+  "uv": "UVMap",
+  "head": "頭",
+  "source": "Combat",
+  "materials": {
+    "脸": [
+      "MI_BenthamDefault_C_Face01_A",
+      "face"
+    ],
+    "眼睛": [
+      "MI_BenthamDefault_C_Pupil01_A",
+      "pupil"
+    ],
+    "瞳环": [
+      "MI_BenthamDefault_C_IrisRing01_A",
+      "keep"
+    ],
+    "眼角膜": [
+      "MI_BenthamDefault_C_Cornea01_A",
+      "cornea"
+    ],
+    "睫毛影": [
+      "MI_BenthamDefault_C_LashShadow01_A",
+      "keep"
+    ],
+    "表情": [
+      "MI_BenthamDefault_C_Special01_A",
+      "keep"
+    ],
+    "皮肤": [
+      "MI_BenthamDefault_C_Skin01_A",
+      "skin"
+    ],
+    "衣服": [
+      "MI_BenthamDefault_C_Body01_A",
+      "fabric"
+    ],
+    "衣服2": [
+      "MI_BenthamDefault_C_Body01_B01",
+      "cloth"
+    ],
+    "衣服3": [
+      "MI_BenthamDefault_C_Body01_B02",
+      "stocking"
+    ],
+    "头饰": [
+      "MI_BenthamDefault_C_Hat01_A",
+      "metal"
+    ],
+    "头发": [
+      "MI_BenthamDefault_C_Hair01_A01",
+      "hair"
+    ],
+    "头发2": [
+      "MI_BenthamDefault_C_Hair01_A02",
+      "hair"
+    ],
+    "Legblade01_A": [
+      "MI_BenthamDefault_C_Legblade01_A",
+      "keep"
+    ],
+    "Legblade01_B": [
+      "MI_BenthamDefault_C_Legblade01_B",
+      "keep"
+    ]
+  },
+  "shots": [
+    [
+      15,
+      "Portrait",
+      [
+        0.085,
+        0.14,
+        1.595
+      ],
+      0,
+      0.53
+    ],
+    [
+      1,
+      "ThreeQuarter",
+      [
+        0.1,
+        0.15,
+        1.595
+      ],
+      -8,
+      0.55
+    ],
+    [
+      198,
+      "Profile",
+      [
+        0.08,
+        0,
+        1.555
+      ],
+      23,
+      0.565
+    ],
+    [
+      95,
+      "Medium",
+      [
+        0.1,
+        0.13,
+        1.24
+      ],
+      -4,
+      1.19
+    ],
+    [
+      330,
+      "Rear",
+      [
+        0.16,
+        0.06,
+        1.24
+      ],
+      -16,
+      1.18
+    ],
+    [
+      121,
+      "Full",
+      [
+        0.07,
+        0.1,
+        0.94
+      ],
+      0,
+      2.28
+    ]
+  ]
+}

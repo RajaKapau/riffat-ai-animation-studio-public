@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "sha256": "9541d35c46757ec8c7eec29171311b37ede532db7a79e3232fc807294317ac38",
+  "action": "R5.2 • D",
+  "mesh": "Bentham_mesh",
+  "rig": "Bentham_arm",
+  "reference": "Amethyst | R3 spring reference",
+  "axes": [
+    "Lateral",
+    "Depth",
+    "Lift"
+  ],
+  "keys": {
+    "size": "Atelier • Size 7",
+    "support": "Atelier • Upper contour",
+    "lining": "Neckline • lining",
+    "lateral": "Bodice • Lateral",
+    "depth": "Bodice • Depth",
+    "lift": "Bodice • Lift",
+    "hem": "Hem • clearance"
+  },
+  "roles": {
+    "root": "全ての親",
+    "center": "センター",
+    "groove": "グルーブ",
+    "waist": "腰",
+    "pelvis": "下半身",
+    "spine": "上半身",
+    "thorax": "上半身2",
+    "chest": "上半身3",
+    "neck": "首",
+    "head": "頭",
+    "eyeL": "左目",
+    "eyeR": "右目",
+    "hipL": "左足",
+    "kneeL": "左ひざ",
+    "ankleL": "左足首",
+    "toeL": "左足先EX",
+    "shoulderL": "左肩",
+    "armL": "左腕",
+    "elbowL": "左ひじ",
+    "wristL": "左手首",
+    "hipR": "右足",
+    "kneeR": "右ひざ",
+    "ankleR": "右足首",
+    "toeR": "右足先EX",
+    "shoulderR": "右肩",
+    "armR": "右腕",
+    "elbowR": "右ひじ",
+    "wristR": "右手首"
+  },
+  "checks": {
+    "fabric": 7,
+    "torso": [
+      6,
+      7,
+      8
+    ],
+    "skirt": 8,
+    "leg": 9,
+    "skin": 6,
+    "stress_edge": [
+      18007,
+      18008
+    ],
+    "regions": {
+      "anchor": {
+        "z_min": 1.31,
+        "z_max": 1.37,
+        "width": 0.1
+      },
+      "trim": {
+        "width": 0.16,
+        "y_max": -0.02,
+        "z_min": 1.22,
+        "z_max": 1.48
+      },
+      "skirt": {
+        "z_max": 0.99,
+        "width": 0.2
+      },
+      "leg": {
+        "z_min": 0.68
+      },
+      "panel": {
+        "z_min": 1.24,
+        "y_max": -0.085,
+        "width": 0.15
+      },
+      "skin": {
+        "z_min": 1.25,
+        "z_max": 1.425
+      },
+      "arm": {
+        "x_outer": 0.2
+      }
+    },
+    "face": 0,
+    "hair": [
+      11,
+      12
+    ],
+    "ribbon_prefix": "dyn_belt_b_",
+    "ribbon_min": 0.48,
+    "exclude_root": 0.088,
+    "torso_hi": 1.43
+  },
+  "baseline": {
+    "bust_size": 7,
+    "bust_shape": 1,
+    "Bounce": 4
+  },
+  "preview_maps": {
+    "2": "tex/T_BenthamDefault_EyeTrans01_A_D.png",
+    "4": "tex/T_BenthamDefault_EyeTrans01_A_D.png",
+    "5": "tex/T_BenthamDefault_Special01_A_D.png",
+    "13": "tex/T_BenthamDefault_Legblade01_A_D.png"
+  },
+  "height": 1.8,
+  "fit": {
+    "slots": [
+      7,
+      8
+    ],
+    "poses": [
+      94,
+      72,
+      351,
+      197,
+      1
+    ],
+    "seam_radius": 0.0003,
+    "threshold": 0.14,
+    "elastic": 0.06,
+    "stitch": 2.0,
+    "anchor": 0.04,
+    "cap": 0.0032
+  },
+  "clearance": {
+    "neckline_vertex": 15783,
+    "neck_z": 1.368,
+    "neck_length": 0.029,
+    "y": -0.09,
+    "neck_width": 0.028,
+    "neck_vector": [
+      0,
+      -0.0006,
+      -0.0046
+    ],
+    "hem_material": 8,
+    "hem_x": 0.03,
+    "hem_y": -0.023,
+    "hem_band": 0.039,
+    "hem_z": 0.967,
+    "hem_height": 0.0029
+  },
+  "families": {
+    "hair": {
+      "pattern": "^dyn_.*hair.*_0([12])_[lrm]$",
+      "anchor": "head",
+      "point": [
+        0,
+        0.028,
+        1.68
+      ],
+      "mass": 0.08,
+      "hz": 3.55,
+      "damping": 0.74,
+      "force": 8.0,
+      "limit": 0.054,
+      "gravity": 0.19,
+      "gain": 0.53,
+      "lag": 0.48,
+      "retain": 0.52,
+      "protected": "front|sidehair",
+      "protected_gain": 0.36
+    },
+    "skirt": {
+      "pattern": "^スカート_([13])_[0-9]+$",
+      "anchor": "pelvis",
+      "point": [
+        0,
+        -0.08,
+        0.94
+      ],
+      "mass": 0.38,
+      "hz": 2.85,
+      "damping": 0.66,
+      "force": 9.0,
+      "limit": 0.071,
+      "gravity": 0.15,
+      "gain": 0.42,
+      "lag": 0.41,
+      "retain": 0.48
+    },
+    "pleat": {
+      "pattern": "^dyn_(?:side|back)kilt_0([123])_[lrm]$",
+      "anchor": "pelvis",
+      "point": [
+        0,
+        0.14,
+        1.06
+      ],
+      "mass": 0.18,
+      "hz": 3.25,
+      "damping": 0.65,
+      "force": 9.0,
+      "limit": 0.058,
+      "gravity": 0.15,
+      "gain": 0.46,
+      "lag": 0.43,
+      "retain": 1
+    },
+    "ribbon": {
+      "pattern": "^dyn_belt_b_0([1-6])_[lr]$",
+      "anchor": "chest",
+      "point": [
+        0,
+        0.12,
+        1.25
+      ],
+      "mass": 0.055,
+      "hz": 2.48,
+      "damping": 0.61,
+      "force": 11.0,
+      "limit": 0.073,
+      "gravity": 0.105,
+      "gain": 0.33,
+      "lag": 0.57,
+      "retain": 1
+    },
+    "tab": {
+      "pattern": "^dyn_belt_a_0([12])_[lr]1?$",
+      "anchor": "chest",
+      "point": [
+        0,
+        0.05,
+        1.45
+      ],
+      "mass": 0.034,
+      "hz": 3.4,
+      "damping": 0.66,
+      "force": 9.0,
+      "limit": 0.061,
+      "gravity": 0.11,
+      "gain": 0.6,
+      "lag": 0.55,
+      "retain": 1
+    }
+  },
+  "bounce": {
+    "anchor": "chest",
+    "point": [
+      0,
+      -0.142,
+      1.345
+    ],
+    "mass": 1.0,
+    "hz": 3.02,
+    "damping": 0.62,
+    "force": 9.0,
+    "limit": [
+      0.005,
+      0.006,
+      0.014
+    ],
+    "gravity": 0.055,
+    "gain": [
+      0.5,
+      0.65,
+      1.72
+    ],
+    "ceilings": [
+      1.95,
+      2.0,
+      2.52
+    ],
+    "substeps": 8
+  },
+  "presets": {
+    "A": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "B": [
+      0.35,
+      0.3,
+      0.32,
+      0.28,
+      0.35,
+      0.2,
+      0.42,
+      0.34,
+      0.38
+    ],
+    "C": [
+      0.86,
+      0.84,
+      0.83,
+      0.87,
+      0.93,
+      0.48,
+      0.78,
+      0.7,
+      0.75
+    ],
+    "D": [
+      0.76,
+      0.93,
+      0.94,
+      0.94,
+      1,
+      0.58,
+      1,
+      1,
+      1
+    ]
+  },
+  "parameters": [
+    "hair",
+    "skirt",
+    "pleat",
+    "ribbon",
+    "tab",
+    "bounce_mix",
+    "tailor",
+    "seam",
+    "hem"
+  ],
+  "guard": {
+    "arm": {
+      "source_triangle": 24253,
+      "radius": 0.033,
+      "allowed": [
+        7,
+        8
+      ],
+      "displacement": [
+        0,
+        0.00425,
+        0
+      ]
+    },
+    "gate_family": "skirt",
+    "apply_to": "D",
+    "release_dps": 245,
+    "guard_seconds": 0.255,
+    "blend_seconds": 0.21,
+    "ease_seconds": 0.108
+  }
+}
