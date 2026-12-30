@@ -1,0 +1,32 @@
+{
+  "schema": "artist_controls/v1",
+  "scope": "production_002_only",
+  "production": "Gratia-NewYear67",
+  "engine": "EEVEE",
+  "shader": "Silver Palace Native",
+  "shader_source": "Gacha Setup 3.9.6",
+  "profile": "A",
+  "body_size": {"scale_version": "relative_v1", "baseline_level": 5, "selected_level": 7, "target_volume_ratio": 1.20},
+  "body_shape": {"scale_version": "relative_v1", "baseline_level": 5, "selected_level": 5, "preserve_original_contour": true},
+  "vertical_bounce": {"enabled": true, "selected_level": 3, "scale": "historical_1_to_5"},
+  "elastic_flexibility": {"enabled": true, "scale_version": "dev_02_1", "selected_level": 9},
+  "hair_dynamics": {"selected_level": 5, "reference": "calibrated_native_pmx"},
+  "cloth_dynamics": {"selected_level": 5, "reference": "calibrated_native_pmx"},
+  "accessory_dynamics": {"selected_level": 5, "reference": "calibrated_native_pmx"},
+  "facial_expression": {"selected_level": 5, "source_intensity_ratio": 1.0},
+  "camera": {"source": "Camera_9x16.vmd", "mode": "adapted_source_framing", "projection": "ORTHO", "aim_pmx": [-1.13, 16.95, -1.6], "height_pmx": 22.6, "pitch_mmd": -0.06},
+  "lighting": {"style": "neutral", "reference": "P2.1 A"},
+  "background": {"style": "dynamic_festive", "theme": "New Year 2027", "cues": [0, 141, 156, 184, 202]},
+  "motion": {"source": "NewYear67", "first_frame": 0, "last_frame": 239, "fps": 30, "preserve_source_timing": true, "audio": null},
+  "output": {"width": 1080, "height": 1920, "fps": 30, "frames": 240, "duration_seconds": 8},
+  "calibration": {
+    "meters_per_pmx_unit": 0.08,
+    "bullet": {"version": "3.24", "substeps": 4, "settle_substeps": 120, "iterations": 24, "kinematic_volume_ratios": {"14": 1.2}},
+    "local": {"carrier": "上半身3", "bind_centers": [[-0.78, 17.46, -1.92], [0.78, 17.46, -1.92]], "reference_radius": 0.91, "extent": [2.27, 1.58, 1.08], "taper": 0.54, "depth_start": 1.4, "depth_width": 1, "max_delay_frames": 0.68},
+    "torso_map": {"上半身": "上半身", "上半身1": "上半身2", "上半身2": "上半身3"},
+    "face_aliases": {"にこり": "にこり2", "口角上げ右": "にやり２1", "口角上げ左": "にやり２", "口横狭め": "口横缩げ", "下眼上": "じと目1"},
+    "lower_lid": {"source": "下眼上", "mask_max_bind_y": 20.94, "vertical": "absolute_up"},
+    "reach": {"wrist": "右手首", "offset_pmx": [-0.42, -0.75, 0.82], "smooth_window": [134, 150, 158, 175]},
+    "prop": {"scale": 1.28, "offset_pmx": [0, 1.18, -1.48], "support_clearance_pmx": 0.001, "bite": [150, 155], "release": [183, 189]}
+  }
+}

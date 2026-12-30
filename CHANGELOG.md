@@ -1,5 +1,9 @@
 # Perubahan
 
+## P2.2–P2.4 · Gratia NewYear67
+
+Owner memilih Eevee Native A. Tambahkan pemetaan rig dan ekspresi, kontak segitiga, keyframe Blender, proksi volume relative_v1, Level 9 lokal, kalibrasi PMX Bullet, diagnosis permukaan dan grafis perayaan. [QC](knowledge/NY67-PREVIEW.md) mencakup 240 sampel geometri dan validasi Eevee terbatas. Preview privat menunggu persetujuan. Preset Bentham tetap.
+
 ## P2.1 · Gratia dan audit Tahun Baru 2027
 
 Pulihkan UV wajah kedua dengan verifikasi posisi dan UV0. Tambahkan peran cincin iris dan bayangan bulu mata serta perbarui kornea Cycles. Catat perbandingan statis CPU dan rencana interaksi properti. NewYear67 menggantikan input sebelumnya. Belum ada integrasi motion atau perubahan default.

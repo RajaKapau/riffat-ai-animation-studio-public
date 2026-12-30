@@ -28,7 +28,7 @@ void write(const btTransform &tr, double *m) {
 }
 }
 
-// Input arrays are validated by physics.py. data initially contains every bone
+// Input arrays are validated by pmx_physics.py. data initially contains every bone
 // delta relative to bind, sampled at video frames. Only dynamic entries change.
 extern "C" void bake(int count, int nj, int nf, int substeps, int settle,
                      double dt, double gravity, const double *body,

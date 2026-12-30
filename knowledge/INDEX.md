@@ -4,6 +4,7 @@ Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
 
 | Tugas | Dokumen atau entri |
 |---|---|
+| Production 002, preview, kontrol dan QC | [Gratia P2.2–P2.4](NY67-PREVIEW.md) |
 | Production 002, shader statis dan batas uji | [Gratia P2.1](GRATIA.md) |
 | Tahun Baru 2027, retarget dan interaksi properti | [NewYear67](NEWYEAR67.md) |
 | Hasil produksi dan masalah terbuka | [Baseline V3](PRODUCTION.md) |

@@ -1,0 +1,437 @@
+{
+  "scope": "P2.2-P2.4 private preview, CPU only",
+  "source_checkpoint": "a87b16a002f5d927e10cf01f4c358b0ee15a752a",
+  "control_profile": "revisions/ny67/gratia.json",
+  "preview": {
+    "frames_decoded": 240,
+    "first": 0,
+    "last": 239,
+    "fps": 30,
+    "seconds": 8,
+    "width": 540,
+    "height": 960,
+    "audio": false,
+    "renderer": "llvmpipe / simplified shading"
+  },
+  "native": {
+    "engine": "EEVEE",
+    "blender": "5.2.6 LTS",
+    "frame": 140,
+    "size": [
+      648,
+      1152
+    ],
+    "samples": 16,
+    "face_crop_frames": [
+      149,
+      150,
+      151
+    ],
+    "crop_samples": 6,
+    "temporal_complete": false
+  },
+  "reopened": {
+    "frames": 240,
+    "missing_file_images": 0,
+    "background_files": 240,
+    "max_axis_error_mm": {
+      "character": 0.001221,
+      "props": 0.000458
+    },
+    "max_sdf_basis_error": 6.268e-08
+  },
+  "elastic_proxy": {
+    "roi_vertices": 5321,
+    "free_vertices": 4764,
+    "triangles": 8109,
+    "proxy_vertices": 603,
+    "volume_min": 1.1999999983972942,
+    "volume_max": 1.2000000016055186,
+    "strain_max": 0.208367256491357,
+    "size_strain": 0.1969012332526482,
+    "dynamic_strain": 0.11469551418334967,
+    "inversions": 0,
+    "size_peak_mm": 9.57453167958014,
+    "secondary_peak_mm": 5.512029002111608,
+    "secondary_axes_mm": [
+      5.465291854293747,
+      2.486804889876196,
+      2.0051327963486494
+    ],
+    "step_mm": 1.4946667644796743,
+    "locked_drift_mm": 0.0,
+    "frames": 240,
+    "peak_frame": 40
+  },
+  "physics": {
+    "raw_bodies": 356,
+    "raw_joints": 515,
+    "dynamic_bodies": 321,
+    "live_joints": 511,
+    "settings": {
+      "solver": "Bullet 3.24",
+      "fps": 30,
+      "steps_per_frame": 4,
+      "settle_substeps": 120,
+      "iterations": 24,
+      "m_per_pmx": 0.08,
+      "g": 9.81,
+      "kinematic_group_volume": {
+        "14": 1.2
+      }
+    },
+    "negative_distance_contacts": [
+      {
+        "groups": [
+          0,
+          1
+        ],
+        "samples": 378,
+        "frames": 205,
+        "deepest_at": 202,
+        "depth_mm": 0.7291872054338455
+      },
+      {
+        "groups": [
+          0,
+          14
+        ],
+        "samples": 514,
+        "frames": 240,
+        "deepest_at": 164,
+        "depth_mm": 47.45012283325195
+      },
+      {
+        "groups": [
+          1,
+          2
+        ],
+        "samples": 41,
+        "frames": 41,
+        "deepest_at": 35,
+        "depth_mm": 0.06365344859659672
+      },
+      {
+        "groups": [
+          1,
+          3
+        ],
+        "samples": 154,
+        "frames": 135,
+        "deepest_at": 19,
+        "depth_mm": 0.2959753945469856
+      },
+      {
+        "groups": [
+          2,
+          3
+        ],
+        "samples": 333,
+        "frames": 220,
+        "deepest_at": 189,
+        "depth_mm": 0.02265536691993475
+      },
+      {
+        "groups": [
+          2,
+          11
+        ],
+        "samples": 302,
+        "frames": 211,
+        "deepest_at": 1,
+        "depth_mm": 0.19015008583664894
+      }
+    ],
+    "limits": "Rigid proxies at video frames, not mesh contacts. Group 0-14 kinematic overlap exempt. Native mask excludes skirt-on-skirt contacts, cross joints retain authored limits. Level 9 motion is external to group 14 colliders. Pivot distances include authored slack."
+  },
+  "character_mesh": {
+    "status": "REVIEW",
+    "reference": "bind mesh, proper triangle crossings at output frames. Peak proxy is not penetration depth.",
+    "frames_with_crossings": 240,
+    "peaks": {
+      "inversion_candidates": {
+        "min": 68,
+        "max": 218,
+        "frame_of_max": 156
+      },
+      "collapsed": {
+        "min": 0,
+        "max": 0,
+        "frame_of_max": 0
+      },
+      "temporal_normal_turns_gt90": {
+        "min": 0,
+        "max": 18,
+        "frame_of_max": 64
+      },
+      "max_abs_strain": {
+        "min": 1.9482083320617676,
+        "max": 4.08620023727417,
+        "frame_of_max": 156
+      },
+      "max_abs_strain_ge1mm": {
+        "min": 1.9482083320617676,
+        "max": 3.811469554901123,
+        "frame_of_max": 210
+      },
+      "p99_abs_strain": {
+        "min": 0.16325682401657104,
+        "max": 0.24013343453407288,
+        "frame_of_max": 154
+      },
+      "seam_gap_max_mm": {
+        "min": 0.0,
+        "max": 0.1383649706840515,
+        "frame_of_max": 119
+      },
+      "seam_gaps_over_01mm": {
+        "min": 0,
+        "max": 2,
+        "frame_of_max": 85
+      }
+    },
+    "contacts": {
+      "face / face": {
+        "rest_pairs": 498,
+        "rest_peak_mm": 1.2547,
+        "rest_over_1mm": 4,
+        "frames": 240,
+        "pairs_min": 226,
+        "pairs_max": 503,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 46,
+        "peak_mm": 2.4187,
+        "peak_frame": 152
+      },
+      "face / eyes": {
+        "rest_pairs": 142,
+        "rest_peak_mm": 0.3141,
+        "rest_over_1mm": 0,
+        "frames": 240,
+        "pairs_min": 102,
+        "pairs_max": 367,
+        "frames_over_1mm": 166,
+        "pairs_over_1mm_max": 61,
+        "peak_mm": 2.0002,
+        "peak_frame": 181
+      },
+      "face / skin": {
+        "rest_pairs": 8,
+        "rest_peak_mm": 0.0,
+        "rest_over_1mm": 0,
+        "frames": 240,
+        "pairs_min": 2,
+        "pairs_max": 10,
+        "frames_over_1mm": 3,
+        "pairs_over_1mm_max": 1,
+        "peak_mm": 2.7368,
+        "peak_frame": 201
+      },
+      "face / hat": {
+        "rest_pairs": 744,
+        "rest_peak_mm": 1.5756,
+        "rest_over_1mm": 20,
+        "frames": 240,
+        "pairs_min": 744,
+        "pairs_max": 744,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 20,
+        "peak_mm": 1.5757,
+        "peak_frame": 154
+      },
+      "face / hair": {
+        "rest_pairs": 402,
+        "rest_peak_mm": 5.8972,
+        "rest_over_1mm": 223,
+        "frames": 240,
+        "pairs_min": 324,
+        "pairs_max": 523,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 248,
+        "peak_mm": 5.8975,
+        "peak_frame": 67
+      },
+      "eyes / eyes": {
+        "rest_pairs": 821,
+        "rest_peak_mm": 0.5027,
+        "rest_over_1mm": 0,
+        "frames": 240,
+        "pairs_min": 820,
+        "pairs_max": 824,
+        "frames_over_1mm": 0,
+        "pairs_over_1mm_max": 0,
+        "peak_mm": 0.503,
+        "peak_frame": 138
+      },
+      "eyes / hair": {
+        "rest_pairs": 0,
+        "rest_peak_mm": 0.0,
+        "rest_over_1mm": 0,
+        "frames": 1,
+        "pairs_min": 0,
+        "pairs_max": 4,
+        "frames_over_1mm": 0,
+        "pairs_over_1mm_max": 0,
+        "peak_mm": 0.0506,
+        "peak_frame": 34
+      },
+      "skin / skin": {
+        "rest_pairs": 0,
+        "rest_peak_mm": 0.0,
+        "rest_over_1mm": 0,
+        "frames": 240,
+        "pairs_min": 64,
+        "pairs_max": 100,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 56,
+        "peak_mm": 6.7909,
+        "peak_frame": 166
+      },
+      "skin / cloth": {
+        "rest_pairs": 2431,
+        "rest_peak_mm": 4.1707,
+        "rest_over_1mm": 717,
+        "frames": 240,
+        "pairs_min": 1794,
+        "pairs_max": 2199,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 593,
+        "peak_mm": 8.6559,
+        "peak_frame": 160
+      },
+      "skin / equipment": {
+        "rest_pairs": 859,
+        "rest_peak_mm": 4.1701,
+        "rest_over_1mm": 284,
+        "frames": 240,
+        "pairs_min": 895,
+        "pairs_max": 1209,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 541,
+        "peak_mm": 8.4817,
+        "peak_frame": 151
+      },
+      "skin / hair": {
+        "rest_pairs": 103,
+        "rest_peak_mm": 2.6762,
+        "rest_over_1mm": 22,
+        "frames": 240,
+        "pairs_min": 99,
+        "pairs_max": 103,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 23,
+        "peak_mm": 2.7048,
+        "peak_frame": 154
+      },
+      "cloth / cloth": {
+        "rest_pairs": 18857,
+        "rest_peak_mm": 11.11,
+        "rest_over_1mm": 6060,
+        "frames": 240,
+        "pairs_min": 19188,
+        "pairs_max": 19758,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 6429,
+        "peak_mm": 11.11,
+        "peak_frame": 16
+      },
+      "cloth / equipment": {
+        "rest_pairs": 53375,
+        "rest_peak_mm": 11.6023,
+        "rest_over_1mm": 21689,
+        "frames": 240,
+        "pairs_min": 53347,
+        "pairs_max": 54924,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 22281,
+        "peak_mm": 11.6024,
+        "peak_frame": 23
+      },
+      "cloth / hair": {
+        "rest_pairs": 321,
+        "rest_peak_mm": 6.0158,
+        "rest_over_1mm": 215,
+        "frames": 240,
+        "pairs_min": 793,
+        "pairs_max": 1823,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 1248,
+        "peak_mm": 12.4483,
+        "peak_frame": 169
+      },
+      "equipment / equipment": {
+        "rest_pairs": 12131,
+        "rest_peak_mm": 5.8837,
+        "rest_over_1mm": 4328,
+        "frames": 240,
+        "pairs_min": 12456,
+        "pairs_max": 13123,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 4958,
+        "peak_mm": 8.2885,
+        "peak_frame": 149
+      },
+      "equipment / hair": {
+        "rest_pairs": 757,
+        "rest_peak_mm": 8.2503,
+        "rest_over_1mm": 472,
+        "frames": 240,
+        "pairs_min": 1581,
+        "pairs_max": 2989,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 2049,
+        "peak_mm": 12.3219,
+        "peak_frame": 37
+      },
+      "hat / hat": {
+        "rest_pairs": 3655,
+        "rest_peak_mm": 7.9124,
+        "rest_over_1mm": 1229,
+        "frames": 240,
+        "pairs_min": 3656,
+        "pairs_max": 3846,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 1232,
+        "peak_mm": 7.9125,
+        "peak_frame": 103
+      },
+      "hat / hair": {
+        "rest_pairs": 1567,
+        "rest_peak_mm": 4.0195,
+        "rest_over_1mm": 415,
+        "frames": 240,
+        "pairs_min": 1315,
+        "pairs_max": 1501,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 411,
+        "peak_mm": 4.0129,
+        "peak_frame": 50
+      },
+      "hair / hair": {
+        "rest_pairs": 8156,
+        "rest_peak_mm": 15.8111,
+        "rest_over_1mm": 4312,
+        "frames": 240,
+        "pairs_min": 9044,
+        "pairs_max": 10192,
+        "frames_over_1mm": 240,
+        "pairs_over_1mm_max": 5836,
+        "peak_mm": 15.8416,
+        "peak_frame": 63
+      }
+    }
+  },
+  "props": {
+    "visible_character_prop_proper_crossings": 0,
+    "limitations": "Discrete frames, excludes coplanar triangles and containment. F150 closest point above mouth.",
+    "minimum_final_digit_spacing_px": 15.41
+  },
+  "minimum_projected_margin_px": {
+    "crown": 72.313,
+    "face": 301.932,
+    "hands": 180.191,
+    "props": 40.894
+  },
+  "approval": "PENDING",
+  "p25": "NOT STARTED"
+}

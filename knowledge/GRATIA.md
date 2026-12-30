@@ -1,6 +1,6 @@
 # Production 002 · P2.1 · Gratia
 
-**P2.1 · Evaluasi statis.** Persetujuan owner belum diberikan. Lihat [audit Tahun Baru 2027](NEWYEAR67.md) untuk perencanaan berikutnya. Bentham V3 tetap ditutup. DEV-02.1 Level 9–10 menunggu persetujuan shader.
+**Keputusan setelah P2.1.** Owner memilih A, Eevee Silver Palace Native. Audit dan rekomendasi di bawah merupakan catatan tahap statis. Lihat [hasil integrasi](NY67-PREVIEW.md) untuk status terkini.
 
 ## Audit sumber Gratia
 
@@ -88,4 +88,4 @@ Kontrol sebelum dan sesudah pergantian engine serta antarsampel cocok. [Fingerpr
 
 IoU membandingkan irisan dan gabungan mask alpha di atas 127/255. Perbedaan tepi transparan masih mungkin. Mahkota, jari dan kaki masuk bingkai penuh. Tidak terlihat pola pantulan kotak dominan pada still. Kilap dipertahankan. Uji ini belum memvalidasi flicker, kontak saat bergerak, atau kecocokan dengan tangkapan layar game.
 
-A memberi mata keemasan lebih cerah, warna kulit hangat dan batas cahaya lebih tegas. Noise terlihat pada beberapa bayangan poni, leher dan mahkota. B memberi pemisahan perak, biru dan emas yang jelas, rambut dan leher lebih halus serta pantulan logam lebih tajam. Bayangan hidung berbentuk oval lebih mencolok pada B. Rekomendasi awal B untuk tinjauan produksi dengan perhatian khusus pada bayangan hidung. A tetap kandidat bila owner mengutamakan warna dan ekspresi mata native. Belum ada penetapan engine. Lanjutkan sesuai [audit NewYear67](NEWYEAR67.md) setelah persetujuan owner.
+A memberi mata keemasan lebih cerah, warna kulit hangat dan batas cahaya lebih tegas. Noise terlihat pada beberapa bayangan poni, leher dan mahkota. B memberi pemisahan perak, biru dan emas yang jelas, rambut dan leher lebih halus serta pantulan logam lebih tajam. Bayangan hidung berbentuk oval lebih mencolok pada B. Rekomendasi awal B untuk tinjauan produksi dengan perhatian khusus pada bayangan hidung. A tetap kandidat bila owner mengutamakan warna dan ekspresi mata native. Owner kemudian menyetujui A untuk [NewYear67](NEWYEAR67.md).

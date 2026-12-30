@@ -2,6 +2,10 @@
 
 Pipeline animasi vertikal berbasis Blender untuk persiapan karakter, gerakan dan kamera, simulasi sekunder, material, grafis, pengujian dan produksi berurutan. Baseline pertama [Bentham Final V3](knowledge/PRODUCTION.md) telah dirender dan disetujui pemilik. [STATUS.json](STATUS.json) menyimpan keputusan aktif. Seluruh pengembangan aktif menggunakan [repositori publik](https://github.com/RajaKapau/riffat-ai-animation-studio-public) di branch utama main. Lihat [batas rekonstruksi](knowledge/RECOVERY.md).
 
+## Production 002 · Gratia NewYear67
+
+[Catatan P2.2–P2.4](knowledge/NY67-PREVIEW.md) memuat hasil QC dan cara memakai kembali modul. Profil [artist_controls/v1](revisions/ny67/gratia.json) khusus Gratia. Seluruh aset dan keluaran visual tetap privat. P2.5 menunggu Artistic Approval.
+
 ## Mulai tanpa aset
 
 Gunakan Linux x86-64, Python 3.12, Git dan FFmpeg dengan libx264, AAC dan ffprobe. Jalankan dari root. Pastikan direktori kerja tepercaya.
