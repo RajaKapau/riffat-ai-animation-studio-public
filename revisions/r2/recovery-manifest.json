@@ -1,0 +1,51 @@
+{
+  "scope": "Production 002 P2.R2 only",
+  "base": "b0ca12763ec58e06f41bfda98bb5f6ecf05a0aff",
+  "software": "Blender 5.2.6 LTS / EEVEE",
+  "autoexec": false,
+  "approval": "PENDING",
+  "redistribute": false,
+  "commercial_permission": "UNCONFIRMED",
+  "archive": "Gratia-R2-Scene.zip",
+  "scene": "Gratia-R2.blend",
+  "profiles": [
+    "A Native",
+    "B Cinematic",
+    "C Enhanced"
+  ],
+  "shared": [
+    "Gratia mesh",
+    "UV0",
+    "UV1",
+    "rig",
+    "shape keys",
+    "Numbers",
+    "camera",
+    "packed images"
+  ],
+  "motion": {
+    "frames": [
+      0,
+      239
+    ],
+    "fps": 30,
+    "silent": true,
+    "still": 210
+  },
+  "required_plate": {
+    "pattern": "white/%04d.png",
+    "start": 0,
+    "count": 240,
+    "width": 1080,
+    "height": 1920
+  },
+  "controls": "revisions/r2/gratia.json",
+  "fallback": "revisions/r1/gratia.json",
+  "private_adapters_required_for_rebuild": true,
+  "p25": "NOT STARTED",
+  "sha256": "74ed513f9f9f4d696ee65868a0818f147e67010212fbefc8db4c0ab1862b589b",
+  "bytes": 499393866,
+  "scene_sha256": "d221e73ffe690f13ab76fb2a51ab5f955e74fb1f65eac8159620ef20be07d8d5",
+  "artist_controls_sha256": "ab3c69b9430458ea564341fbb2416bc5ac17b115252ce4a6d5d42fea1e7d3474",
+  "internal_manifest": "recovery-private.json"
+}

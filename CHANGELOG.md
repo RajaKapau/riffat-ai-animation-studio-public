@@ -1,5 +1,9 @@
 # Perubahan
 
+## P2.R2 · Gratia NewYear67
+
+[Kontrol v3 dan bukti](knowledge/R2.md) mencakup kalibrasi kontur dengan volume tetap, distribusi respons per lapisan, pemisahan gerak rigid, kenaikan respons kain, aksesori, telinga dan paha, penyesuaian kamera vertikal tanpa zoom serta preset Eevee A/B/C. Tambahkan registri dan manifes pemulihan. Kontrol historis tetap tersedia. Belum ada Artistic Approval.
+
 ## P2.R1 · Gratia NewYear67
 
 Tambahkan tabel resmi Body Size relative_v1 beserta uji 10 level, audit gerak lokal, tekukan pasif, distribusi kain, medan elastis regional, koordinasi Bounce, pengaturan ekspresi per kanal, proyeksi vertikal, grafis berbasis peristiwa dan QC kamera serta temporal. [Kedua kandidat](knowledge/R1.md) menunggu Artistic Approval. Preset Bentham tetap.

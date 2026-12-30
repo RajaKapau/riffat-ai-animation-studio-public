@@ -1,6 +1,6 @@
 # Production 002 · P2.1 · Gratia
 
-**Keputusan setelah P2.1.** Owner memilih A, Eevee Silver Palace Native. Audit dan rekomendasi di bawah merupakan catatan tahap statis. Lihat [hasil integrasi](NY67-PREVIEW.md) untuk status terkini.
+**Keputusan setelah P2.1.** Owner memilih A, Eevee Silver Palace Native. Audit dan rekomendasi di bawah merupakan catatan tahap statis. Lihat [revisi terkini](R2.md) untuk status terkini.
 
 ## Audit sumber Gratia
 

@@ -4,7 +4,7 @@ Pipeline animasi vertikal berbasis Blender untuk persiapan karakter, gerakan dan
 
 ## Production 002 · Gratia NewYear67
 
-[Revisi P2.R1](knowledge/R1.md) memuat cara memakai modul dan hasil QC dua kandidat. Profil [artist_controls/v2](revisions/r1/gratia.json) khusus Gratia memakai Size 9, Shape 5 dan Elastic 10. Hanya Bounce yang berbeda. Lihat [tabel volume lokal](knowledge/RELATIVE.md). Seluruh aset dan keluaran visual tetap privat. P2.5 menunggu Artistic Approval.
+[Revisi P2.R2](knowledge/R2.md) membandingkan tiga tampilan Eevee pada satu pose. Profil [artist_controls/v3](revisions/r2/gratia.json) khusus Gratia memakai Size 9, Shape 7, Bounce 4 dan Elastic 10 dengan distributed_v2. [Registri](revisions/r2/registry.json) memisahkan kalibrasi baru dari preset historis. Lihat [tabel volume lokal](knowledge/RELATIVE.md). Seluruh aset dan keluaran visual tetap privat. P2.5 menunggu Artistic Approval.
 
 ## Mulai tanpa aset
 

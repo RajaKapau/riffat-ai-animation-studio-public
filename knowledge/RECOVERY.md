@@ -45,3 +45,7 @@ Untuk utilitas raster historis D.1 gunakan WORK_C1 untuk cache C.1 dan R54C_SOUR
 ## Batas SYS-05
 
 Sebanyak 19 berkas r4original dari arsip pemulihan dikecualikan karena izin redistribusi belum jelas. Rekonstruksi R4 dari PMX dan VMD mentah memerlukan implementasi impor yang berizin. Pemeriksaan hash input tidak memberikan hak redistribusi. Runner R6.1 dan jalur D2 dengan delta E2 tidak mengimpor modul tersebut. Jangan menambahkan isi arsip itu ke Git.
+
+## P2.R2 · Gratia
+
+Gunakan [manifes](../revisions/r2/recovery-manifest.json) untuk memeriksa SHA-256 arsip privat sebelum ekstraksi di lokasi baru. Periksa nama, ukuran dan hash entri terhadap recovery-private.json. Pertahankan Gratia-R2.blend dan seluruh white/ bersama. Buka tanpa autoexec di Blender 5.2.6 LTS dan pilih satu dari tiga scene. Untuk merekonstruksi dari PMX, sumber berizin dan pemetaan privat tetap diperlukan. Lihat [prosedur](R2.md) sebelum mengubah pose atau parameter.
