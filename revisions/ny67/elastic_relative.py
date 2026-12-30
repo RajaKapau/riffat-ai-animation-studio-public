@@ -3,6 +3,7 @@
 Positions are carrier-local, right/up/back. A single continuous spatial
 field drives fitted layers. Callers audit contacts on the full posed mesh.
 """
+import json
 import numpy as np
 from scipy.spatial import ConvexHull
 from importlib.util import module_from_spec, spec_from_file_location
@@ -15,11 +16,16 @@ _settings, _level = _dev02._settings, _dev02._level
 simulate, volume = _dev02.simulate, _dev02.volume
 
 
+_size = json.loads((Path(__file__).resolve().parents[1] /
+                    'universal/relative_v1.json').read_text())
+
+
 def volume_ratio(size, shape, version='relative_v1'):
-    """Only the neutral and owner-defined points are calibrated."""
-    if version != 'relative_v1' or shape != 5 or size not in (5, 7):
+    """Owner-defined local volume. The contour-preserving solver supports Shape 5."""
+    if (version != _size['version'] or type(shape) is not int or shape != 5
+            or type(size) is not int or str(size) not in _size['target_volume_ratio']):
         raise ValueError('unsupported relative size/shape calibration')
-    return {5: 1., 7: 1.20}[size]
+    return _size['target_volume_ratio'][str(size)]
 
 
 def hull(points, indices):

@@ -1,0 +1,20 @@
+{
+  "version": "relative_v1",
+  "control": "body_size",
+  "quantity": "local_volume_ratio",
+  "reference": "original_pmx_local_volume",
+  "baseline_level": 5,
+  "formula": "0.5 + 0.1 * level",
+  "target_volume_ratio": {
+    "1": 0.60,
+    "2": 0.70,
+    "3": 0.80,
+    "4": 0.90,
+    "5": 1.00,
+    "6": 1.10,
+    "7": 1.20,
+    "8": 1.30,
+    "9": 1.40,
+    "10": 1.50
+  }
+}

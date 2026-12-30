@@ -25,6 +25,14 @@ Untuk proyek baru baca knowledge/SURFACE.md dan knowledge/ADAPTIVE.md. Audit sea
 
 Owner menerima engineering DEV-02.1. Efek visual pada Bentham belum mencapai target. Semua level tetap opt-in. Owner memilih Level 9 khusus Production 002.
 
+## Body Size · relative_v1
+
+Gunakan [tabel resmi](revisions/universal/relative_v1.json) hanya saat versi relative_v1 dipilih. Rumus target_volume_ratio = 0,5 + 0,1 × level. Persentase mengukur volume lokal terhadap PMX asli. Jangan memakainya sebagai pengali panjang atau skala tubuh global. Kontur asli memakai Body Shape 5. Preset historis Bentham tetap menggunakan definisinya sendiri.
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Volume lokal | 60% | 70% | 80% | 90% | 100% | 110% | 120% | 130% | 140% | 150% |
+
 ## Production 002 · Gratia NewYear67
 
 Baca knowledge/GRATIA.md untuk UV1 dan pemetaan material, knowledge/NEWYEAR67.md untuk hak dan sumber, lalu knowledge/NY67-PREVIEW.md untuk checkpoint aktif. Gunakan revisions/ny67/gratia.json hanya untuk Gratia. Owner menyetujui Eevee A dari Gacha Setup 3.9.6. Motion, kamera dan properti hanya dari NewYear67 karya ⑨依くん. Pertahankan F000–239 pada 30 fps tanpa audio. Buka scene privat dengan autoexec mati. Pastikan seluruh bg tersedia dan 13 kanal properti terhubung. Jangan menambah simulasi kedua pada scene yang sudah memiliki keyframe hasil simulasi.

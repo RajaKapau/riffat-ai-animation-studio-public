@@ -9,9 +9,16 @@ class Relative(unittest.TestCase):
     def test_version_guard(self):
         self.assertEqual(volume_ratio(7, 5), 1.2)
         self.assertEqual(volume_ratio(5, 5), 1.)
-        for args in [(7, 5, 'historical'), (7, 1), (9, 5)]:
+        for args in [(7, 5, 'historical'), (7, 1), (0, 5), (11, 5), (True, 5), (9.0, 5)]:
             with self.assertRaises(ValueError):
                 volume_ratio(*args)
+
+    def test_all_owner_defined_volume_ratios(self):
+        expected = [.60, .70, .80, .90, 1., 1.10, 1.20, 1.30, 1.40, 1.50]
+        for level, ratio in enumerate(expected, 1):
+            with self.subTest(level=level):
+                self.assertEqual(volume_ratio(level, 5, 'relative_v1'), ratio)
+                self.assertAlmostEqual(volume_ratio(level, 5), .5 + .1*level)
 
     def test_lift_is_not_stacked(self):
         y = np.linspace(-.09, .09, 13)
@@ -41,6 +48,11 @@ class Relative(unittest.TestCase):
         size, dyn = solve(5)
         np.testing.assert_array_equal(size+dyn, 0.)
         pos[6:13, 0] = .03
+        for level in range(1, 11):
+            scale, rest_dyn = solve(level)
+            for shell in shells:
+                np.testing.assert_allclose(volume(x+scale+rest_dyn, shell)/volume(x, shell),
+                                           volume_ratio(level, 5), atol=1.e-7)
         size, dyn = solve(7)
         self.assertGreater(np.abs(dyn).max(), 1.e-4)
         np.testing.assert_array_equal((size+dyn)[:, free == 0], 0.)
