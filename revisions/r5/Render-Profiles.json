@@ -1,0 +1,11 @@
+{
+  "default":"high", "engine":"CYCLES", "blender":"5.2.6",
+  "width":1080,"height":1920,"first":0,"frames":240,"fps":30,"audio":null,
+  "backends":["OPTIX","CUDA"], "persistent":true,
+  "cycles":{"samples":128,"adaptive_min_samples":12,"adaptive_threshold":0.018,
+    "use_denoising":true,"denoiser":"OPENIMAGEDENOISE","use_adaptive_sampling":true,
+    "max_bounces":5,"diffuse_bounces":2,"glossy_bounces":3,"transparent_max_bounces":16,
+    "transmission_bounces":4,"volume_bounces":0,"sample_clamp_indirect":3.0},
+  "color":"Standard / 0 EV / Royal shoulder",
+  "encode":{"codec":"libx264","format":"yuv420p","crf":16,"preset":"slow"}
+}

@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# R6.1 bootstrap, with a version-matched headless Blender Python runtime.
+set -euo pipefail
+cd "$(dirname "$0")"
+unset PYTHONHOME PYTHONPATH
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export PYTHONNOUSERSITE=1
+sha256sum --quiet -c SHA256SUMS.txt
+exec 9>.render.lock
+flock -n 9 || { echo "Another runner owns this package"; exit 1; }
+[[ $(uname -sm) == 'Linux x86_64' ]] || { echo "Linux x86_64 required"; exit 1; }
+case "${1:-render}" in
+  render|--smoke-cpu|--verify|--check) ;;
+  *) echo "Usage: bash run [render|--smoke-cpu|--check|--verify]"; exit 2;;
+esac
+if [[ ! -x .venv/bin/python || ! -f .venv/.ready ]] || ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+    bash scripts/setup.sh
+fi
+exec .venv/bin/python -u scripts/production.py "${1:-render}"

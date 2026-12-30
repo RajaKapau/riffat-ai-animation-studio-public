@@ -1,0 +1,40 @@
+{
+  "base": "283423fe9dc17ea2617bf77c74bc3424c833f7fe",
+  "revision": "P2.R5",
+  "status": "FINAL REVIEW PENDING",
+  "private": true,
+  "redistribution": false,
+  "commercial_permission": "UNCONFIRMED",
+  "archive": "Gratia-NewYear67-Final.zip",
+  "bytes": 558663203,
+  "sha256": "2ee61fc03110772db0da03198317948735f95a42731bcdc3277fcf55d9e3f65e",
+  "root": "Gratia-NewYear67-Final",
+  "scene": "Scene.blend",
+  "software": "Blender 5.2.6 LTS",
+  "setup": "PyPI bpy 5.2.6 CPython 3.13 + FFmpeg, Linux x86_64",
+  "external_scene_files": [],
+  "autoexec": false,
+  "manifest_sha256": "7a199326cffb37afd6fe9c1f4a8d1b872d27e24965654f45ba7de0cd95783761",
+  "members": {
+    "Artist-Controls.json": "603775c607b0ebcbf6276236f25608d587efc46569d3716f6c7dada4b0fbd2ce",
+    "README.md": "00e52aa151a22bdfb5e5576d0ff73cd63c99b77379fd7ff76b55c3f71347c9de",
+    "Render-Profiles.json": "7e77e8943f6fedc2dd3865d0c4b8e9579568a6c79f75af01c478aa26565e7721",
+    "Scene.blend": "2a37cb1ae4ad1f95c2c3de259fd77b9a77dab0845b84e00548b8026cb57bc5ad",
+    "assets/Cinzel-OFL.txt": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+    "run": "b3623e60b1dfa20026f0c298b2a0f95b5b98548404c143e97986fa2524804c9b",
+    "scripts/performance.py": "6ff2171993dafc14b6b60b7a2f92169980ba6a1417c23b749846181d644fed57",
+    "scripts/production.py": "c14846321235290e2f60fc4592d661fc60c61ab1b95cbf2f3614dab7231c05cd",
+    "scripts/requirements.txt": "7df195fa40ec9747f087ec805e6f7f40eafe6be1852a86729e3d071001448087",
+    "scripts/sequence.py": "7260976bde09a51597a5c92e2c2406db5723d8e46d326a04a5401bdf7b8a3144",
+    "scripts/setup.sh": "92f623424f99f97c90ed5425f80c95029d403cfe2266ad9a8e7f8d381235c47c"
+  },
+  "command": "bash Gratia-NewYear67-Final/run",
+  "outputs": [
+    "Final.mp4",
+    "Final.mp4.sha256"
+  ],
+  "resume": "Preserve frames/ including backend.json, receipts and PNGs. Rerun identical command.",
+  "render": "NOT STARTED",
+  "gpu": "NOT TESTED",
+  "assets_published": false
+}
