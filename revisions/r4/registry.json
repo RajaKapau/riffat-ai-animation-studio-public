@@ -1,0 +1,21 @@
+{
+  "version": "studio_controls/3",
+  "extends": "../r3/registry.json",
+  "default_override": null,
+  "profiles": {
+    "artist_controls/v5": "gratia.json"
+  },
+  "secondary": {
+    "compliant_cards_v1": "locks.json",
+    "clearance": "gratia.json#/calibration/plate_guard"
+  },
+  "visual": {
+    "sp_cycles_motion/v1": "cycles_sp.json"
+  },
+  "elastic": {
+    "distributed_v2_extended": "elastic20.json",
+    "distributed_v2": "../r2/elastic_response.json",
+    "effective": "levels.json"
+  },
+  "compatibility": "Legacy solvers and presets unchanged. Use elastic20.solve explicitly. Recalibrate levels 11–20 for each torso, outfit and motion."
+}

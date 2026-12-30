@@ -1,0 +1,402 @@
+{
+  "1": {
+    "driver_level": 1,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "2": {
+    "driver_level": 2,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "3": {
+    "driver_level": 3,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "4": {
+    "driver_level": 4,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "5": {
+    "driver_level": 5,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "6": {
+    "driver_level": 6,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "7": {
+    "driver_level": 7,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "8": {
+    "driver_level": 8,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "9": {
+    "driver_level": 9,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "10": {
+    "driver_level": 10,
+    "stiffness": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "damping": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "transfer": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "fit_mix": 0.0
+  },
+  "11": {
+    "driver_level": 10,
+    "stiffness": [
+      0.976,
+      0.984,
+      0.972
+    ],
+    "damping": [
+      0.9879271228182775,
+      0.9919677414109795,
+      0.985900603509299
+    ],
+    "transfer": {
+      "lag_frames": 3.335,
+      "inner": 0.487,
+      "outer": 1.5,
+      "shear": 0.42400000000000004
+    },
+    "fit_mix": 0.057999999999999996
+  },
+  "12": {
+    "driver_level": 10,
+    "stiffness": [
+      0.952,
+      0.968,
+      0.944
+    ],
+    "damping": [
+      0.9757048734120374,
+      0.9838699100999074,
+      0.9715966241192895
+    ],
+    "transfer": {
+      "lag_frames": 3.47,
+      "inner": 0.474,
+      "outer": 1.54,
+      "shear": 0.448
+    },
+    "fit_mix": 0.11599999999999999
+  },
+  "13": {
+    "driver_level": 10,
+    "stiffness": [
+      0.928,
+      0.952,
+      0.916
+    ],
+    "damping": [
+      0.9633275663033837,
+      0.9757048734120374,
+      0.9570788891204319
+    ],
+    "transfer": {
+      "lag_frames": 3.605,
+      "inner": 0.461,
+      "outer": 1.58,
+      "shear": 0.47200000000000003
+    },
+    "fit_mix": 0.174
+  },
+  "14": {
+    "driver_level": 10,
+    "stiffness": [
+      0.904,
+      0.9359999999999999,
+      0.888
+    ],
+    "damping": [
+      0.950789145920377,
+      0.9674709297958259,
+      0.9423375191511797
+    ],
+    "transfer": {
+      "lag_frames": 3.74,
+      "inner": 0.448,
+      "outer": 1.62,
+      "shear": 0.496
+    },
+    "fit_mix": 0.23199999999999998
+  },
+  "15": {
+    "driver_level": 10,
+    "stiffness": [
+      0.88,
+      0.9199999999999999,
+      0.86
+    ],
+    "damping": [
+      0.938083151964686,
+      0.9591663046625438,
+      0.9273618495495703
+    ],
+    "transfer": {
+      "lag_frames": 3.875,
+      "inner": 0.435,
+      "outer": 1.6600000000000001,
+      "shear": 0.52
+    },
+    "fit_mix": 0.29
+  },
+  "16": {
+    "driver_level": 10,
+    "stiffness": [
+      0.856,
+      0.904,
+      0.832
+    ],
+    "damping": [
+      0.9252026804976302,
+      0.950789145920377,
+      0.9121403400793103
+    ],
+    "transfer": {
+      "lag_frames": 4.01,
+      "inner": 0.422,
+      "outer": 1.7,
+      "shear": 0.544
+    },
+    "fit_mix": 0.348
+  },
+  "17": {
+    "driver_level": 10,
+    "stiffness": [
+      0.8320000000000001,
+      0.888,
+      0.804
+    ],
+    "damping": [
+      0.9121403400793104,
+      0.9423375191511797,
+      0.8966604708583958
+    ],
+    "transfer": {
+      "lag_frames": 4.145,
+      "inner": 0.40900000000000003,
+      "outer": 1.74,
+      "shear": 0.5680000000000001
+    },
+    "fit_mix": 0.40599999999999997
+  },
+  "18": {
+    "driver_level": 10,
+    "stiffness": [
+      0.808,
+      0.872,
+      0.776
+    ],
+    "damping": [
+      0.8988882021697693,
+      0.9338094023943002,
+      0.8809086218218096
+    ],
+    "transfer": {
+      "lag_frames": 4.28,
+      "inner": 0.396,
+      "outer": 1.78,
+      "shear": 0.5920000000000001
+    },
+    "fit_mix": 0.46399999999999997
+  },
+  "19": {
+    "driver_level": 10,
+    "stiffness": [
+      0.784,
+      0.856,
+      0.748
+    ],
+    "damping": [
+      0.8854377448471462,
+      0.9252026804976302,
+      0.8648699324175861
+    ],
+    "transfer": {
+      "lag_frames": 4.415,
+      "inner": 0.383,
+      "outer": 1.82,
+      "shear": 0.616
+    },
+    "fit_mix": 0.522
+  },
+  "20": {
+    "driver_level": 10,
+    "stiffness": [
+      0.76,
+      0.84,
+      0.72
+    ],
+    "damping": [
+      0.8717797887081347,
+      0.916515138991168,
+      0.848528137423857
+    ],
+    "transfer": {
+      "lag_frames": 4.55,
+      "inner": 0.37,
+      "outer": 1.86,
+      "shear": 0.64
+    },
+    "fit_mix": 0.58
+  }
+}

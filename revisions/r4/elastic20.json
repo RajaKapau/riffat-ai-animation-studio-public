@@ -1,0 +1,12 @@
+{
+  "version": "distributed_v2_extended",
+  "legacy_solver": "../r2/elastic_field.py",
+  "legacy_levels": "../universal/flexibility.json",
+  "base": "../r2/elastic_response.json",
+  "level_1_to_10": "direct legacy dispatch",
+  "level_11_to_20": "t = (level - 10) / 10, linear interpolation from level 10 to endpoint, damping follows square root of stiffness",
+  "stiffness_fraction_at_20": [0.76, 0.84, 0.72],
+  "fitted_weight_mix_at_20": 0.58,
+  "transfer_at_20": {"inner": 0.37, "outer": 1.86, "lag_frames": 4.55, "shear": 0.64},
+  "limits": "opt-in torso only above level 10. Use level 10 travel and strain guards. Validate mesh pose, winding, contacts and settling per motion before use."
+}

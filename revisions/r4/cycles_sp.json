@@ -1,0 +1,29 @@
+{
+  "version": "sp_cycles_motion/v1",
+  "foundation": "../dual/profiles.json#/B",
+  "rig": "../bentham/r51c/profiles/lights.json#/L02",
+  "yaw": 180,
+  "height": 1.8,
+  "focus": [0, -0.08, 1.48],
+  "power": 0.41,
+  "neutral_mix": 0.43,
+  "view": "Standard",
+  "exposure_ev": 0,
+  "grade": {
+    "curve": [[0,0.001],[0.045,0.032],[0.18,0.179],[0.40,0.457],[0.68,0.731],[1,0.882],[1.66,0.969],[4,1]],
+    "saturation": 1.065, "shadow_red": 0.001, "shadow_blue": 0.004
+  },
+  "face_sdf_softness": 0.36,
+  "surface": {
+    "face":   {"bsdf":0.23,"distance":0.018,"ao":0.12,"spec":0.29},
+    "skin":   {"bsdf":0.36,"distance":0.028,"ao":0.17,"spec":0.31},
+    "pupil":  {"bsdf":0.13,"distance":0.006,"ao":0.06,"spec":0.38},
+    "cornea": {"bsdf":0.94,"distance":0,"ao":0,"spec":0.62},
+    "hair":   {"bsdf":0.33,"distance":0.023,"ao":0.26,"spec":0.38},
+    "fabric": {"bsdf":0.48,"distance":0.024,"ao":0.22,"spec":0.34},
+    "silk":   {"bsdf":0.57,"distance":0.021,"ao":0.21,"spec":0.39},
+    "metal":  {"bsdf":0.74,"distance":0.022,"ao":0.21,"spec":0.48}
+  },
+  "samples": 16, "threshold": 0.055, "min_samples": 6,
+  "max_bounces": 5, "transparent_max_bounces": 16
+}

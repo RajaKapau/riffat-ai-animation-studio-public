@@ -1,0 +1,49 @@
+{
+  "scope": "Production 002 P2.R4 only",
+  "base": "52c3471b064f77b50da518cbb4df2338c5b08e59",
+  "software": "Blender 5.2.6 LTS / CYCLES",
+  "autoexec": false,
+  "approval": "PENDING",
+  "redistribute": false,
+  "commercial_permission": "UNCONFIRMED",
+  "archive": "Gratia-R4-Scene.zip",
+  "scene": "Gratia-R4.blend",
+  "profiles": [
+    "R4 | Elastic 15 + Bounce OFF"
+  ],
+  "shared": [
+    "Gratia mesh",
+    "UV0",
+    "UV1",
+    "rig",
+    "shape keys",
+    "Numbers",
+    "camera",
+    "packed images"
+  ],
+  "motion": {
+    "frames": [
+      0,
+      239
+    ],
+    "fps": 30,
+    "silent": true,
+    "still": 210
+  },
+  "required_plate": {
+    "pattern": "limestone/%04d.jpg",
+    "start": 0,
+    "count": 240,
+    "width": 1080,
+    "height": 1920
+  },
+  "controls": "revisions/r4/gratia.json",
+  "fallback": "revisions/r3/gratia.json",
+  "private_adapters_required_for_rebuild": true,
+  "p25": "NOT STARTED",
+  "sha256": "063229d43f280a4418a27db14cac49b99e3893e86df062320f20a634c3ffde86",
+  "bytes": 663743650,
+  "scene_sha256": "4b1061426a3c5f8361e1629551c772dc15cd664ba49aafd61a7aea20b7480f59",
+  "artist_controls_sha256": "c331c356ee6ac467cf06506e01c4f2d5fbb9cb5658dd88b9c68366b205b5b8b5",
+  "internal_manifest": "recovery-private.json"
+}

@@ -1,0 +1,16 @@
+{
+  "version": "compliant_cards_v1",
+  "hair_level": 7,
+  "ear_r1_increment": 2,
+  "ear_r1_multipliers": [0.8464, 0.9025, 1.2996],
+  "ear_modes": 8,
+  "ear_transfer_seconds": 0.124,
+  "ear_clamp": 0.08,
+  "ear_tip_leverage": 2.18,
+  "ear_inner_guard": 0.30,
+  "card_share": {"bangs": 0.72, "side": 0.75, "rear": 0.58, "tuft": 0.0},
+  "frequency_range": [0.81, 1.27],
+  "card_transfer_seconds": 0.071,
+  "fringe_clearance_mm": 6.2,
+  "cheek_clearance_mm": 4.0
+}
