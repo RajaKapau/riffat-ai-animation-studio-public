@@ -1,0 +1,455 @@
+{
+  "schema": "artist_controls/v2",
+  "scope": "production_002_only",
+  "production": "Gratia-NewYear67",
+  "engine": "EEVEE",
+  "shader": "Silver Palace Native",
+  "shader_source": "Gacha Setup 3.9.6",
+  "profile": "A",
+  "body_size": {
+    "scale_version": "relative_v1",
+    "baseline_level": 5,
+    "selected_level": 9,
+    "target_volume_ratio": 1.4
+  },
+  "body_shape": {
+    "scale_version": "relative_v1",
+    "baseline_level": 5,
+    "selected_level": 5,
+    "preserve_original_contour": true
+  },
+  "elastic_flexibility": {
+    "enabled": true,
+    "scale_version": "dev_02_1",
+    "selected_level": 10
+  },
+  "hair_dynamics": {
+    "selected_level": 7,
+    "reference": "pmx_plus_carrier_local_correction"
+  },
+  "cloth_dynamics": {
+    "selected_level": 7,
+    "reference": "pmx_plus_carrier_local_correction"
+  },
+  "accessory_dynamics": {
+    "selected_level": 7,
+    "reference": "pmx_plus_carrier_local_correction"
+  },
+  "facial_expression": {
+    "selected_level": 6,
+    "roles": {
+      "じと目": "squint",
+      "下眼上": "lower_lid",
+      "口角上げ右": "right",
+      "口角上げ左": "left",
+      "上右": "brow_up",
+      "下左": "brow_down",
+      "まばたき": "blink",
+      "びっくり": "surprise",
+      "あ": "ah",
+      "お": "oh",
+      "う": "pout",
+      "口横狭め": "narrow",
+      "笑い": "smile_lid",
+      "にこり": "smile_brow",
+      "口横広げ": "wide",
+      "ワ": "grin"
+    },
+    "gains": {
+      "squint": 0.52,
+      "lower_lid": 0.38,
+      "right": 0.84,
+      "left": 0.84,
+      "brow_up": 1.13,
+      "brow_down": 0.82,
+      "surprise": 1.28,
+      "ah": 1.09,
+      "oh": 0.86,
+      "pout": 1.1,
+      "narrow": 0.62,
+      "smile_brow": 1.07,
+      "wide": 0.48,
+      "grin": 1.35
+    },
+    "smile_share": 0.9,
+    "asymmetry": 0.49,
+    "gaze_gain": 0.64,
+    "gaze_limit_deg": 8.5
+  },
+  "camera": {
+    "source": "Camera_9x16.vmd",
+    "mode": "adapted_source_framing",
+    "projection": "ORTHO",
+    "aim_pmx": [
+      -0.65,
+      17.55,
+      -1.6
+    ],
+    "height_pmx": 21.6,
+    "pitch_mmd": -0.06,
+    "preserve_approved_angles": true,
+    "framing": "knees_up",
+    "aspect_ratio": "9:16"
+  },
+  "lighting": {
+    "style": "neutral",
+    "reference": "P2.1 A",
+    "sun_energy": 2.6,
+    "sun_angle_rad": 0.12,
+    "world_rgb": [
+      0.21,
+      0.24,
+      0.31
+    ]
+  },
+  "background": {
+    "style": "plain",
+    "color": "white"
+  },
+  "motion": {
+    "source": "NewYear67",
+    "first_frame": 0,
+    "last_frame": 239,
+    "fps": 30,
+    "preserve_source_timing": true,
+    "audio": null
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 240,
+    "duration_seconds": 8,
+    "taa_samples": 32,
+    "shadow_rays": 4,
+    "shadow_steps": 6,
+    "still_frame": 210,
+    "preview": [
+      540,
+      960
+    ]
+  },
+  "calibration": {
+    "meters_per_pmx_unit": 0.08,
+    "bullet": {
+      "version": "3.24",
+      "substeps": 4,
+      "settle_substeps": 120,
+      "iterations": 24,
+      "kinematic_volume_ratios": {
+        "14": 1.4
+      }
+    },
+    "local": {
+      "carrier": "上半身3",
+      "bind_centers": [
+        [
+          -0.78,
+          17.46,
+          -1.92
+        ],
+        [
+          0.78,
+          17.46,
+          -1.92
+        ]
+      ],
+      "reference_radius": 0.91,
+      "extent": [
+        2.45,
+        1.82,
+        1.46
+      ],
+      "taper": 0.55,
+      "depth_start": 0.95,
+      "depth_width": 1.65,
+      "max_delay_frames": 0.92,
+      "drivers_per_side": [
+        [
+          0.78,
+          17.46,
+          -1.92
+        ],
+        [
+          1.14,
+          17.38,
+          -1.6
+        ],
+        [
+          0.54,
+          17.95,
+          -1.82
+        ],
+        [
+          0.6,
+          16.91,
+          -2.04
+        ],
+        [
+          0.87,
+          17.4,
+          -2.3
+        ]
+      ],
+      "mirror_x": true
+    },
+    "torso_map": {
+      "上半身": "上半身",
+      "上半身1": "上半身2",
+      "上半身2": "上半身3"
+    },
+    "face_aliases": {
+      "にこり": "にこり2",
+      "口角上げ右": "にやり２1",
+      "口角上げ左": "にやり２",
+      "口横狭め": "口横缩げ",
+      "下眼上": "じと目1"
+    },
+    "lower_lid": {
+      "source": "下眼上",
+      "mask_max_bind_y": 20.94,
+      "vertical": "absolute_up"
+    },
+    "reach": {
+      "wrist": "右手首",
+      "offset_pmx": [
+        -0.42,
+        -0.75,
+        0.82
+      ],
+      "smooth_window": [
+        134,
+        150,
+        158,
+        175
+      ]
+    },
+    "prop": {
+      "scale": 1.28,
+      "offset_pmx": [
+        0,
+        1.18,
+        -1.48
+      ],
+      "support_clearance_pmx": 0.001,
+      "bite": [
+        150,
+        155
+      ],
+      "release": [
+        183,
+        189
+      ],
+      "year_202_scale_xy": [
+        0.835,
+        0.925
+      ],
+      "year_202_pivot_xy": [
+        -2.916,
+        16.27
+      ],
+      "bite_yield_pmx": 0.225
+    },
+    "thigh": {
+      "carrier": "下半身",
+      "volume_ratio": 1.0,
+      "reference_radius": 1.3892082536938528,
+      "exposed_femur_fractions": [
+        0.04,
+        0.437
+      ],
+      "max_delay_frames": 0.85,
+      "drivers_per_side": [
+        [
+          1.2,
+          12,
+          -1.2
+        ],
+        [
+          1.8,
+          12.3,
+          -0.55
+        ],
+        [
+          0.62,
+          12.2,
+          -0.6
+        ],
+        [
+          1.2,
+          11.62,
+          0.67
+        ]
+      ],
+      "mirror_x": true
+    },
+    "drape": {
+      "mantle_hz": 0.97,
+      "transport": {
+        "hip": 0.4,
+        "leg": 0.15,
+        "torso": 0.45
+      },
+      "mantle_delay_frames": 2.15,
+      "tabs_hz": 1.13,
+      "sash_hz": 1.13,
+      "tassel_frequency_rule": "2 + 0.18 * bind centroid depth in PMX units",
+      "bow_hz": [
+        1.38,
+        1.5
+      ],
+      "tie_hz": 1.55,
+      "tail_hz": 1.7
+    },
+    "appendage": {
+      "ear_L": {
+        "root": [
+          0.813,
+          23,
+          0.1
+        ],
+        "tip": [
+          2.23,
+          27.08,
+          -0.65
+        ],
+        "hz": 1.13,
+        "damping_ratio": 0.47,
+        "angle_limit_rad": 0.33
+      },
+      "ear_R": {
+        "root": [
+          -0.813,
+          23,
+          0.1
+        ],
+        "tip": [
+          -2.23,
+          27.08,
+          -0.65
+        ],
+        "hz": 1.13,
+        "damping_ratio": 0.47,
+        "angle_limit_rad": 0.33
+      },
+      "bangs": {
+        "root": [
+          0,
+          22.49,
+          -0.78
+        ],
+        "tip": [
+          0,
+          20.72,
+          -1.4
+        ],
+        "hz": 1.29,
+        "damping_ratio": 0.5,
+        "angle_limit_rad": 0.24
+      },
+      "side_R": {
+        "root": [
+          -0.92,
+          22.32,
+          -0.48
+        ],
+        "tip": [
+          -1.0,
+          19.45,
+          -0.55
+        ],
+        "hz": 1.05,
+        "damping_ratio": 0.43,
+        "angle_limit_rad": 0.3
+      },
+      "side_L": {
+        "root": [
+          0.92,
+          22.32,
+          -0.48
+        ],
+        "tip": [
+          1.0,
+          19.45,
+          -0.55
+        ],
+        "hz": 1.05,
+        "damping_ratio": 0.43,
+        "angle_limit_rad": 0.3
+      },
+      "rear": {
+        "root": [
+          0,
+          22.67,
+          1.5
+        ],
+        "tip": [
+          0,
+          13.52,
+          3.23
+        ],
+        "hz": 1.09,
+        "damping_ratio": 0.5,
+        "angle_limit_rad": 0.13
+      },
+      "tuft": {
+        "root": [
+          0.07,
+          22.7,
+          -0.76
+        ],
+        "tip": [
+          0.12,
+          23.94,
+          -0.84
+        ],
+        "hz": 1.64,
+        "damping_ratio": 0.46,
+        "angle_limit_rad": 0.22
+      }
+    }
+  },
+  "revision": "P2.R1",
+  "active_candidate": "A",
+  "artistic_approval": "PENDING",
+  "candidates": {
+    "A": {
+      "vertical_bounce": {
+        "enabled": true,
+        "selected_level": 4,
+        "scale": "historical_1_to_5"
+      },
+      "shape_key_action": "R1 A | Bounce 4 + Elastic 10"
+    },
+    "B": {
+      "vertical_bounce": {
+        "enabled": false,
+        "selected_level": null,
+        "scale": "historical_1_to_5"
+      },
+      "shape_key_action": "R1 B | Bounce OFF + Elastic 10"
+    }
+  },
+  "thigh_dynamics": {
+    "enabled": true,
+    "mode": "adaptive_elastic",
+    "intensity": "auto_calibrated"
+  },
+  "rabbit_ear_dynamics": {
+    "enabled": true,
+    "mode": "passive_secondary_motion",
+    "intensity": "auto_calibrated"
+  },
+  "motion_graphics": {
+    "style": "dynamic_festive",
+    "timing": "event_driven",
+    "cues": {
+      "opening": 0,
+      "bite": 150,
+      "reaction": 156,
+      "jump": 184,
+      "complete": 202
+    },
+    "seed": 2027
+  }
+}

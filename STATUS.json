@@ -84,8 +84,8 @@
   },
   "production_002": {
     "character": "Gratia",
-    "phase": "P2.2–P2.4",
-    "status": "PREVIEW COMPLETE / QC REVIEW",
+    "phase": "P2.R1",
+    "status": "A AND B PREVIEWS COMPLETE / SURFACE REVIEW",
     "game_identity": "Silver Palace",
     "model_audit": "COMPLETE / STATIC ONLY",
     "shader_reference": "PaoloESAN/gacha-setup v3.9.6 official release",
@@ -97,9 +97,9 @@
     "side_by_side": 3,
     "static_evidence": "validation/p21-gratia.json",
     "static_recommendation": "B",
-    "controls": "revisions/ny67/gratia.json",
-    "preview_evidence": "validation/p24-gratia.json",
-    "preview_notes": "knowledge/NY67-PREVIEW.md",
+    "controls": "revisions/r1/gratia.json",
+    "preview_evidence": "validation/p2r1.json",
+    "preview_notes": "knowledge/R1.md",
     "motion": {
       "package": "NewYear67-MMD-v01",
       "creator": "⑨依くん",
@@ -111,15 +111,19 @@
       "commercial_permission": "UNCONFIRMED"
     },
     "game_accuracy": "UNVERIFIED",
-    "temporal_validation": "240 GEOMETRY SAMPLES / EEVEE F140 AND F149–151 FACE CROPS ONLY",
+    "temporal_validation": "240 SAMPLES EACH A AND B / EEVEE A F210 STILL AND F149–151 FACE CROPS ONLY",
     "engine_selected": "EEVEE",
     "shader_approval": "A / SILVER PALACE NATIVE / OWNER APPROVED",
     "body_size_scale": "relative_v1",
-    "elastic_level": 9,
+    "body_size": 9,
+    "target_volume_ratio": 1.40,
+    "body_shape": 5,
+    "elastic_level": 10,
+    "vertical_bounce": {"A": 4, "B": null},
     "surface_qc": "CROSSINGS PRESENT / REVIEW",
     "gpu_validation": "NOT TESTED",
     "p25": "NOT STARTED",
     "artistic_approval": "PENDING"
   },
-  "priority": "Production 002 Gratia / await Artistic Approval of preview before P2.5"
+  "priority": "Production 002 Gratia / await Artistic Approval of P2.R1 before P2.5"
 }

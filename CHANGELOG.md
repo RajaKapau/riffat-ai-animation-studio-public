@@ -1,5 +1,9 @@
 # Perubahan
 
+## P2.R1 · Gratia NewYear67
+
+Tambahkan tabel resmi Body Size relative_v1 beserta uji 10 level, audit gerak lokal, tekukan pasif, distribusi kain, medan elastis regional, koordinasi Bounce, pengaturan ekspresi per kanal, proyeksi vertikal, grafis berbasis peristiwa dan QC kamera serta temporal. [Kedua kandidat](knowledge/R1.md) menunggu Artistic Approval. Preset Bentham tetap.
+
 ## P2.2–P2.4 · Gratia NewYear67
 
 Owner memilih Eevee Native A. Tambahkan pemetaan rig dan ekspresi, kontak segitiga, keyframe Blender, proksi volume relative_v1, Level 9 lokal, kalibrasi PMX Bullet, diagnosis permukaan dan grafis perayaan. [QC](knowledge/NY67-PREVIEW.md) mencakup 240 sampel geometri dan validasi Eevee terbatas. Preview privat menunggu persetujuan. Preset Bentham tetap.

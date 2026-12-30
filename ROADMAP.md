@@ -12,8 +12,8 @@ Validasi CPU sintetis lulus. Kedua fitur opsional. Berikutnya tunggu brief produ
 
 **NOT ACHIEVED — DEFERRED TO PRODUCTION 002**
 
-Owner menerima engineering DEV-02.1 dan menutup Bentham. Sasaran visual elastisitas pada Bentham belum tercapai. Semua level tetap opt-in. Owner memilih Level 9 khusus Gratia.
+Owner menerima engineering DEV-02.1 dan menutup Bentham. Sasaran visual elastisitas pada Bentham belum tercapai. Semua level tetap opt-in. Elastic 9 pada Gratia P2.4 digantikan Elastic 10 pada P2.R1.
 
-## Production 002 · Gratia · P2.2–P2.4
+## Production 002 · Gratia · P2.R1
 
-Owner menyetujui A setelah [P2.1](knowledge/GRATIA.md). Integrasi [NewYear67](knowledge/NY67-PREVIEW.md) sudah menghasilkan scene, preview senyap, contact sheet, still dan QC privat. Tinjau gigitan, keterbacaan angka, keluwesan tubuh, potensi clipping dan bayangan. Tunggu Artistic Approval sebelum P2.5. Belum ada persetujuan render akhir atau publikasi.
+Owner menyetujui A setelah [P2.1](knowledge/GRATIA.md). [Revisi NewYear67](knowledge/R1.md) menghasilkan scene bersama, preview A dan B, contact sheet, still dan QC privat. Tinjau perbedaan Bounce F029–041, jangkar aksesori dan ekspresi F149–163. Tinjau gigitan, keterbacaan angka, keluwesan tubuh, potensi clipping dan bayangan. Tunggu Artistic Approval sebelum P2.5. Belum ada persetujuan render akhir atau publikasi.

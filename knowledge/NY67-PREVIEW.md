@@ -1,5 +1,7 @@
 # Production 002 · Gratia NewYear67 · P2.2–P2.4
 
+> Arsip P2.4. Lihat [P2.R1](R1.md) untuk kontrol terbaru dan [relative_v1](RELATIVE.md) untuk skala lengkap.
+
 Owner menyetujui **A, Eevee Silver Palace Native** dari Gacha Setup 3.9.6. [Preset](../revisions/ny67/gratia.json) dan [bukti numerik](../validation/p24-gratia.json) hanya untuk produksi ini. Preview privat menunggu Artistic Approval. P2.5 belum dimulai. [Hak dan audit](NEWYEAR67.md) tetap berlaku. Kredit motion, properti dan kamera kepada ⑨依くん. Gratia MMD oleh SheepyLord / Happy Elements K.K. Tidak ada izin komersial terkonfirmasi. Jangan sebarkan kembali aset.
 
 ## Pemulihan scene privat
