@@ -4,7 +4,7 @@ Pipeline animasi vertikal berbasis Blender untuk persiapan karakter, gerakan dan
 
 ## Production 002 · Gratia NewYear67
 
-[Revisi P2.R2](knowledge/R2.md) membandingkan tiga tampilan Eevee pada satu pose. Profil [artist_controls/v3](revisions/r2/gratia.json) khusus Gratia memakai Size 9, Shape 7, Bounce 4 dan Elastic 10 dengan distributed_v2. [Registri](revisions/r2/registry.json) memisahkan kalibrasi baru dari preset historis. Lihat [tabel volume lokal](knowledge/RELATIVE.md). Seluruh aset dan keluaran visual tetap privat. P2.5 menunggu Artistic Approval.
+[P2.R3](knowledge/R3.md) memakai satu tampilan Eevee Native Enhanced dan dua aksi pada kamera yang sama. [Kontrol v4](revisions/r3/gratia.json) mempertahankan Elastic 10. A memakai Bounce 4 dan B mematikan Bounce. Nilai gerak melalui preview CPU dan tampilan melalui still Eevee F210. Produksi menunggu Artistic Approval. Media hanya untuk pemilik input.
 
 ## Mulai tanpa aset
 

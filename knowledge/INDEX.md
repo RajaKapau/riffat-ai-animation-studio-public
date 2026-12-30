@@ -5,7 +5,8 @@ Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
 | Tugas | Dokumen atau entri |
 |---|---|
 | Body Size Level 1–10 | [relative_v1](RELATIVE.md) |
-| Production 002, kontrol aktif, diagnostik dan preset Eevee | [Gratia P2.R2](R2.md) · [Registri](../revisions/r2/registry.json) |
+| Production 002, kontrol aktif dan gerbang artistik | [Gratia P2.R3](R3.md) · [Registri](../revisions/r3/registry.json) |
+| Production 002, fondasi distribusi gerak dan tiga tampilan | [Gratia P2.R2](R2.md) · [Registri](../revisions/r2/registry.json) |
 | Production 002, arsip dua konfigurasi Bounce | [Gratia P2.R1](R1.md) |
 | Production 002, preview sebelumnya | [Gratia P2.2–P2.4](NY67-PREVIEW.md) |
 | Production 002, shader statis dan batas uji | [Gratia P2.1](GRATIA.md) |

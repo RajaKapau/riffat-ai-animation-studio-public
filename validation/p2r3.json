@@ -1,0 +1,445 @@
+{
+  "revision": "P2.R3",
+  "base": "299be8a8c10c7ae24a7cbce3c2c8331c57f386f4",
+  "profile": "revisions/r3/gratia.json",
+  "manifest": "revisions/r3/recovery-manifest.json",
+  "approval": "PENDING",
+  "p25": "NOT STARTED",
+  "gpu": "NOT TESTED",
+  "still": {
+    "frame": 210,
+    "engine": "EEVEE",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "samples": 24,
+    "reference": "R2 C, verified source",
+    "reference_sha256": "d8801cb98bca889d073ebe7fbbb8188515e23c9697c787e2ba647b769abd5f70"
+  },
+  "preview": {
+    "renderer": "Mesa llvmpipe motion approximation, no temporal Eevee validation",
+    "resolution": [
+      540,
+      960
+    ],
+    "fps": 30,
+    "frames": 240,
+    "decoded": {
+      "A": {
+        "decodes": 240,
+        "mean_delta": [
+          0.8159632201646091,
+          2.5112030606995885,
+          7.6477289094650205
+        ],
+        "peak_step_frame": 29
+      },
+      "B": {
+        "decodes": 240,
+        "mean_delta": [
+          0.8100951646090535,
+          2.497740483539095,
+          7.6543576388888885
+        ],
+        "peak_step_frame": 29
+      }
+    }
+  },
+  "window_020_055": {
+    "A": {
+      "peak_xyz_mm": [
+        17.702293156145426,
+        7.612775907791381,
+        6.573006433692798
+      ],
+      "vertical_peak_frame": 30,
+      "outer_mean_y_bounds_mm": [
+        -4.1216606773984195,
+        5.058393071377995
+      ],
+      "outer_mean_y_rms_mm": 3.0514170245380834,
+      "differential_peak_mm": 11.178664584139653,
+      "differential_rms_mm": 7.853320244816861,
+      "lag_x": {
+        "outward_lag_frames": 1.5361542845396292,
+        "correlation": 0.9998251460828452
+      },
+      "dynamic_strain": 0.1784420951195711,
+      "strain": 0.3296581173530061,
+      "drift": 1.3412382315891591e-11,
+      "residual_rms_mm": 3.07106454655511,
+      "total_rms_mm": 4.388766931897382,
+      "core_residual_mm": 3.258420354901483,
+      "residual_peak_frame": 28,
+      "residual_energy": 0.48965799822375944
+    },
+    "B": {
+      "peak_xyz_mm": [
+        17.69921677018804,
+        5.1362973213211705,
+        6.517399330923769
+      ],
+      "vertical_peak_frame": 30,
+      "outer_mean_y_bounds_mm": [
+        -2.687200895011377,
+        3.3395813816741757
+      ],
+      "outer_mean_y_rms_mm": 2.0105012919696934,
+      "differential_peak_mm": 11.160658534890732,
+      "differential_rms_mm": 7.669629915568675,
+      "lag_x": {
+        "outward_lag_frames": 1.5357335910843786,
+        "correlation": 0.999823946816994
+      },
+      "dynamic_strain": 0.17821559084129523,
+      "strain": 0.3186277497352563,
+      "drift": 1.358313461707894e-11,
+      "residual_rms_mm": 2.9526783392330334,
+      "total_rms_mm": 4.259955837895402,
+      "core_residual_mm": 3.1370071918063496,
+      "residual_peak_frame": 42,
+      "residual_energy": 0.480421110109839
+    },
+    "absolute_difference_xyz_mm": [
+      0.019699507737879207,
+      2.5302678231672204,
+      0.5353131313272624
+    ]
+  },
+  "full": {
+    "A": {
+      "closure": {
+        "last_above_0_1mm_frame": 221,
+        "last_frame_peak_mm": 0.014335260242154164,
+        "peak_xyz_mm": [
+          17.702293156145426,
+          8.13422826281341,
+          6.656520552452703
+        ],
+        "drift": 1.868971644114481e-11,
+        "max_strain": 0.3296581173530061,
+        "max_dyn_strain": 0.1784420951195711,
+        "strain99": 0.23450763171221112,
+        "inversions": 0,
+        "anchor_drift_mm": 0.0,
+        "volume": [
+          1.3999999999999702,
+          1.4000000000186896
+        ]
+      },
+      "collision": {
+        "prop_crossings_frames": 0,
+        "peak_prop_pairs": 0,
+        "internal_frames": 240,
+        "cloth_plate_042_mm": 5.964695453643799,
+        "review": {
+          "face_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 5.952381610870361,
+            "open_frames": 185,
+            "peak_open_proxy_mm": 4.266696929931641,
+            "open_peak_frame": 33
+          },
+          "cloth_cloth": {
+            "frames": 240,
+            "peak_proxy_mm": 11.110048294067383,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 5.158957481384277,
+            "open_peak_frame": 68
+          },
+          "cloth_plate": {
+            "frames": 240,
+            "peak_proxy_mm": 10.277182579040527,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 7.245979309082031,
+            "open_peak_frame": 163
+          },
+          "skin_cloth": {
+            "frames": 240,
+            "peak_proxy_mm": 9.141800880432129,
+            "open_frames": 145,
+            "peak_open_proxy_mm": 3.8196895122528076,
+            "open_peak_frame": 17
+          },
+          "skin_plate": {
+            "frames": 240,
+            "peak_proxy_mm": 8.870884895324707,
+            "open_frames": 206,
+            "peak_open_proxy_mm": 5.939289093017578,
+            "open_peak_frame": 159
+          },
+          "cloth_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 15.383070945739746,
+            "open_frames": 230,
+            "peak_open_proxy_mm": 10.22257137298584,
+            "open_peak_frame": 19
+          },
+          "plate_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 12.687485694885254,
+            "open_frames": 206,
+            "peak_open_proxy_mm": 6.74323844909668,
+            "open_peak_frame": 156
+          },
+          "hat_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 4.072722434997559,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 2.7901370525360107,
+            "open_peak_frame": 29
+          },
+          "thigh_thigh": {
+            "frames": 240,
+            "peak_proxy_mm": 11.794842720031738,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 4.9497809410095215,
+            "open_peak_frame": 40
+          },
+          "cloth_thigh": {
+            "frames": 240,
+            "peak_proxy_mm": 7.069077491760254,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 1.8597394227981567,
+            "open_peak_frame": 39
+          },
+          "plate_thigh": {
+            "frames": 240,
+            "peak_proxy_mm": 8.006424903869629,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 5.34628963470459,
+            "open_peak_frame": 159
+          }
+        }
+      },
+      "reopen_max": {
+        "character_axis_mm": 0.044651031494140625,
+        "prop_axis_mm": 0.000762939453125,
+        "sdf_basis_error": 6.267360141976042e-08
+      }
+    },
+    "B": {
+      "closure": {
+        "last_above_0_1mm_frame": 221,
+        "last_frame_peak_mm": 0.014111989953582246,
+        "peak_xyz_mm": [
+          17.69921677018804,
+          5.776807239723146,
+          6.5551937659997614
+        ],
+        "drift": 1.7523094086868696e-11,
+        "max_strain": 0.3186277497352563,
+        "max_dyn_strain": 0.17821559084129523,
+        "strain99": 0.23399399787689992,
+        "inversions": 0,
+        "anchor_drift_mm": 0.0,
+        "volume": [
+          1.399999999999972,
+          1.400000000017523
+        ]
+      },
+      "collision": {
+        "prop_crossings_frames": 0,
+        "peak_prop_pairs": 0,
+        "internal_frames": 240,
+        "cloth_plate_042_mm": 5.964695453643799,
+        "review": {
+          "face_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 5.952381610870361,
+            "open_frames": 185,
+            "peak_open_proxy_mm": 4.266696929931641,
+            "open_peak_frame": 33
+          },
+          "cloth_cloth": {
+            "frames": 240,
+            "peak_proxy_mm": 11.110048294067383,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 5.158957481384277,
+            "open_peak_frame": 68
+          },
+          "cloth_plate": {
+            "frames": 240,
+            "peak_proxy_mm": 10.277182579040527,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 7.245979309082031,
+            "open_peak_frame": 163
+          },
+          "skin_cloth": {
+            "frames": 240,
+            "peak_proxy_mm": 9.13500690460205,
+            "open_frames": 145,
+            "peak_open_proxy_mm": 3.8196895122528076,
+            "open_peak_frame": 17
+          },
+          "skin_plate": {
+            "frames": 240,
+            "peak_proxy_mm": 8.87650203704834,
+            "open_frames": 206,
+            "peak_open_proxy_mm": 5.958170413970947,
+            "open_peak_frame": 159
+          },
+          "cloth_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 15.383070945739746,
+            "open_frames": 230,
+            "peak_open_proxy_mm": 10.22257137298584,
+            "open_peak_frame": 19
+          },
+          "plate_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 12.687485694885254,
+            "open_frames": 206,
+            "peak_open_proxy_mm": 6.74323844909668,
+            "open_peak_frame": 156
+          },
+          "hat_hair": {
+            "frames": 240,
+            "peak_proxy_mm": 4.072722434997559,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 2.7901370525360107,
+            "open_peak_frame": 29
+          },
+          "thigh_thigh": {
+            "frames": 240,
+            "peak_proxy_mm": 11.794842720031738,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 4.9497809410095215,
+            "open_peak_frame": 40
+          },
+          "cloth_thigh": {
+            "frames": 240,
+            "peak_proxy_mm": 7.069077491760254,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 1.8597394227981567,
+            "open_peak_frame": 39
+          },
+          "plate_thigh": {
+            "frames": 240,
+            "peak_proxy_mm": 8.006424903869629,
+            "open_frames": 240,
+            "peak_open_proxy_mm": 5.34628963470459,
+            "open_peak_frame": 159
+          }
+        }
+      },
+      "reopen_max": {
+        "character_axis_mm": 0.044651031494140625,
+        "prop_axis_mm": 0.000762939453125,
+        "sdf_basis_error": 6.267360141976042e-08
+      }
+    }
+  },
+  "accessory_screen_A": {
+    "tassels": {
+      "frames": 240,
+      "peak_proxy_mm": 5.56944465637207,
+      "open_frames": 240,
+      "peak_open_proxy_mm": 5.085834503173828,
+      "open_peak_frame": 90
+    },
+    "bows": {
+      "frames": 240,
+      "peak_proxy_mm": 6.1077117919921875,
+      "open_frames": 240,
+      "peak_open_proxy_mm": 2.51249361038208,
+      "open_peak_frame": 74
+    },
+    "tie": {
+      "frames": 240,
+      "peak_proxy_mm": 4.3453874588012695,
+      "open_frames": 0,
+      "peak_open_proxy_mm": 0.0,
+      "open_peak_frame": null
+    },
+    "tail": {
+      "frames": 240,
+      "peak_proxy_mm": 5.79918909072876,
+      "open_frames": 0,
+      "peak_open_proxy_mm": 0.0,
+      "open_peak_frame": null
+    },
+    "ear_R": {
+      "frames": 240,
+      "peak_proxy_mm": 3.5305440425872803,
+      "open_frames": 240,
+      "peak_open_proxy_mm": 2.0928092002868652,
+      "open_peak_frame": 2
+    },
+    "ear_L": {
+      "frames": 240,
+      "peak_proxy_mm": 3.6853439807891846,
+      "open_frames": 240,
+      "peak_open_proxy_mm": 2.0812995433807373,
+      "open_peak_frame": 157
+    },
+    "fringe": {
+      "frames": 240,
+      "peak_proxy_mm": 8.777022361755371,
+      "open_frames": 240,
+      "peak_open_proxy_mm": 5.551281452178955,
+      "open_peak_frame": 14
+    },
+    "wristband": {
+      "frames": 240,
+      "peak_proxy_mm": 7.594235420227051,
+      "open_frames": 200,
+      "peak_open_proxy_mm": 1.3095697164535522,
+      "open_peak_frame": 208
+    }
+  },
+  "sample_distances_and_frame_margins": {
+    "digit_gap_px": [
+      16.122055053710938,
+      16.122055053710938
+    ],
+    "ears_head_margin_px": [
+      139.13797166612414,
+      232.07602126991446
+    ],
+    "face_bite_sample_mm": [
+      0.20575993738069326,
+      224.93503090705005
+    ],
+    "face_drop_sample_mm": [
+      0.11899901651523144,
+      0.710258692299627
+    ],
+    "face_margin_px": [
+      333.576651679145,
+      401.01682768927685
+    ],
+    "hand_bite_sample_mm": [
+      0.30112838090318567,
+      107.41237966919762
+    ],
+    "hands_margin_px": [
+      206.19945949978296,
+      230.08802625868066
+    ],
+    "knee_y_max_px": [
+      1905.0000000000005,
+      1909.1403432099564
+    ],
+    "knee_y_min_px": [
+      1904.9999984114966,
+      1909.140341621453
+    ],
+    "prop_margin_px": [
+      35.091281467013914,
+      35.091281467013914
+    ]
+  },
+  "proxy_notes": "PMX samples at 80 mm/unit. Paired closed proxies, per-side rigid subtraction. Geometric opaque midpoint ray for crossings at least 1 mm. Open signals are not pixel confirmation. Excludes coplanar and welded seams. Accessory vs remainder excludes other tagged parts. Contact distances use nearest vertices.",
+  "assets_published": false,
+  "private_sha256": {
+    "Contact-Sheet.jpg": "d75a1ca8c691d87d5a54fc2a68de56161efb909c1057dec43f3c89d840ea1279",
+    "Eevee-R2C-R3.jpg": "fc507572cc6d9881415c6181ab72ac729dd7732c62d55d9e78cec05961fa6353",
+    "Eevee-R3-F210.png": "f7ea95856ab450e9dacac36237e04afda0e46e6899c93f0444113ff2a08a2dde",
+    "Gratia-R3-A.mp4": "fd5d5749e0b8d29f59fa635a79f12a81dc2a53f6292ec6a6333cc7933cf21a63",
+    "Gratia-R3-B.mp4": "7d2dbdc4154017340a852ba4ba8fc3e713b8c406409557f6ce5a58efa294af2f",
+    "Gratia-R3-Scene.zip": "cd2b9d7e96036f19227ced308751d7ba3bb37a2447c18f6a03a2c369f49e882e",
+    "QC-Gratia-R3.html": "c2b91881540bb7eeefec0bd08fe35e0421fa9430689d6c613ac29f1a29fbc155"
+  }
+}

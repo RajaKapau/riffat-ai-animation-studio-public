@@ -1,5 +1,9 @@
 # Perubahan
 
+## P2.R3 · Gratia NewYear67
+
+[Kontrol v4](knowledge/R3.md) menambahkan Shape 6 dengan proyeksi volume, dua aksi Bounce, respons per kelompok rambut, telinga pasif R1 +2, penahan kain lokal, ekspresi penutup dan satu penyesuaian Eevee berbasis R2 C. Pertahankan semua preset lama. Menunggu keputusan artistik.
+
 ## P2.R2 · Gratia NewYear67
 
 [Kontrol v3 dan bukti](knowledge/R2.md) mencakup kalibrasi kontur dengan volume tetap, distribusi respons per lapisan, pemisahan gerak rigid, kenaikan respons kain, aksesori, telinga dan paha, penyesuaian kamera vertikal tanpa zoom serta preset Eevee A/B/C. Tambahkan registri dan manifes pemulihan. Kontrol historis tetap tersedia. Belum ada Artistic Approval.
