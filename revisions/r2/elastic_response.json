@@ -1,0 +1,18 @@
+{
+  "version": "distributed_v2",
+  "compatible_driver": "dev_02_1",
+  "scope": "opt-in calibration, reference axes X lateral / Y up / -Z forward",
+  "shape7": {
+    "reference": 5,
+    "direction": "increased_upper_fullness",
+    "amplitude_in_radii": 0.09340659340659341,
+    "height_transition_in_radii": 0.6593406593406593,
+    "rear_in_radii": -1.2527472527472527,
+    "span_in_radii": 1.2637362637362637,
+    "status": "engineering calibration, no prior numeric approval"
+  },
+  "propagation": {"edge_weight": 1.5, "power": 6},
+  "torso": {"lag_frames": 3.2, "inner": 0.50, "outer": 1.46, "shear": 0.40},
+  "thigh": {"lag_frames": 1.12, "inner": 1.04, "outer": 1.17, "shear": 0.12},
+  "thigh_r1": {"lag_frames": 0.85, "inner": 1.0, "outer": 1.0, "shear": 0.0}
+}

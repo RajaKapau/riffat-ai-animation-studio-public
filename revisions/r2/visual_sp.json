@@ -1,0 +1,42 @@
+{
+  "version": "sp_native_studio/v1",
+  "scope": "opt_in",
+  "profiles": {
+    "A": {"lighting": "native", "surface": "native", "grade": "native"},
+    "B": {"lighting": "studio", "surface": "native", "grade": "native"},
+    "C": {"lighting": "studio", "surface": "enhanced", "grade": "foreground"}
+  },
+  "studio": {
+    "toward_sun": [-0.64, -0.73, 0.48],
+    "energy": 2.72,
+    "angle": 0.22,
+    "color": [1.0, 0.931, 0.84],
+    "disks": {
+      "Fill": {"offset": [0.73,-1.24,0.22], "diameter": 1.06, "power": 10.0, "color": [0.66,0.79,1.0]},
+      "Rim": {"offset": [0.84,0.54,0.44], "diameter": 0.56, "power": 19.0, "color": [0.60,0.79,1.0]}
+    },
+    "world": {
+      "lower": [0.043,0.031,0.026], "upper": [0.108,0.139,0.205],
+      "lobes": [
+        {"axis": [-0.82,-0.43,0.42], "width": 0.16, "color": [1.18,0.97,0.73]},
+        {"axis": [0.94,0.28,0.31], "width": 0.088, "color": [0.44,0.68,1.16]}
+      ]
+    }
+  },
+  "enhanced": {
+    "face": {"SSS Strength": 0.58, "SDF Smooth": 0.17, "Fill": 0.51, "Skin Gain": 1.40, "Skin Desat": 0.35, "Highlight Light": 0.64, "Rim Light Intensity": 0.14},
+    "skin": {"Roughness": 0.66, "Specular": 0.235, "Volume": 0.39, "Fill": 0.68, "Skin Gain": 1.40, "Skin Desat": 0.35, "Shadow Strength": 0.65, "Fresnel Light Strength": 0.61},
+    "pupil": {"Caustic Light Strength": 2.27, "Caustic Shade Strength": 1.12, "Fill": 0.84},
+    "cornea": {"Matcap Light": 3.55, "Matcap Shade": 3.16, "Emissive Add": 0.34},
+    "hair": {"K1 Width": 0.405, "K1 Shift": 0.042, "K2 Width": 0.155, "Spec Gain": 6.92, "Strand Contrast": 0.63, "Fill": 0.44, "Rim Light Intensity": 0.36, "Rim Shade Intensity": 0.155},
+    "fabric": {"Fill": 0.38, "Satin": 0.33, "Spec Strength": 0.22, "Volume": 0.53, "Rim Light Intensity": 0.23, "Rim Shade Intensity": 0.084, "Metal Reflection": 1.08},
+    "silk": {"Fill": 0.4, "Satin": 0.64, "Spec Strength": 0.30, "Silk Light": 0.63, "Silk Shade": 0.74, "Silk Width": 0.82, "Rim Light Intensity": 0.29, "Rim Shade Intensity": 0.105, "Metal Reflection": 1.08},
+    "metal": {"Fill": 0.35, "Spec Strength": 0.30, "Metal Reflection": 1.24, "Rim Light Intensity": 0.32, "Rim Shade Intensity": 0.105, "Satin": 0.36, "Volume": 0.53}
+  },
+  "foreground": {
+    "curve": [[0.0,0.001],[0.055,0.035],[0.18,0.16],[0.40,0.445],[0.68,0.735],[0.92,0.885],[1.4,0.965],[3.0,1.0]],
+    "saturation": 1.072,
+    "shadow_blue": 0.005,
+    "shadow_red": 0.001
+  }
+}
