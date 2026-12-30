@@ -1,6 +1,6 @@
 # Production 002 · Tahun Baru 2027
 
-**Tindak lanjut.** Retarget dan preview selesai. Lihat [P2.R3](R3.md) untuk hasil, batas dan keputusan berikutnya. Catatan di bawah berasal dari P2.1.
+**Tindak lanjut.** Retarget dan preview selesai. Lihat [P2.R4](R4.md) untuk hasil, batas dan keputusan berikutnya. Catatan di bawah berasal dari P2.1.
 
 Audit statis sumber NewYear67-MMD-v01 karya **⑨依くん**. Pemeriksaan CRC delapan entri ZIP lulus. README melarang redistribusi. Tidak ada izin komersial eksplisit. Simpan seluruh paket, salinan hasil ekstraksi dan Readback.mp4 secara privat. Gunakan kredit kreator dan periksa hak penggunaan hasil sebelum publikasi. Tidak ada musik di paket. Tidak ada retarget, perubahan timing atau render animasi pada tahap ini.
 

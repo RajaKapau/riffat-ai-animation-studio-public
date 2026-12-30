@@ -4,6 +4,10 @@
 
 Owner menerima engineering DEV-02.1 setelah menilai A7–D10. Fleksibilitas numerik meningkat, tetapi efek visual yang diharapkan belum tercapai. Produksi Bentham selesai. DEV-01 tetap ditutup dan baseline V3 tetap utuh. Level 9 dan 10 hanya kandidat untuk karakter baru. Belum ada level terpilih. Seluruh level 1–10 tetap opt-in.
 
+## Ekstensi opsional P2.R4
+
+Untuk respons torso 1–20 gunakan [distributed_v2_extended](R4.md) dan [tabel multiplikator](../revisions/r4/levels.json) pada salinan. Pertahankan pembaca dan pengaturan lama untuk skala DEV-02.1 di bawah ini. Level 20 melewati batas regangan lokal gabungan pada Gratia. Jangan menganggapnya aman secara universal.
+
 ## Memilih level pada salinan karakter
 
 Ikuti [alur persiapan DEV-02](ADAPTIVE.md). Gunakan salinan [preset](../revisions/universal/capabilities.json) per mesh. Fitur mati secara default. Jika diaktifkan tanpa mengubah preset, Level 3 mereproduksi kandidat B lama. Huruf B pada preview baru berarti Level 8.

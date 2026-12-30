@@ -1,5 +1,9 @@
 # Perubahan
 
+## P2.R4 · Gratia NewYear67
+
+[Kontrol v5](knowledge/R4.md) memindahkan Gratia ke Cycles setelah penolakan visual Eevee. Tambahkan respons torso 11–20 beserta kompatibilitas 1–10, kontur Size 10, distribusi kelenturan telinga dan rambut, pembatas mantel dan rumbai, registri dan manifes pemulihan. Pertahankan semua preset lama. Menunggu Artistic Approval.
+
 ## P2.R3 · Gratia NewYear67
 
 [Kontrol v4](knowledge/R3.md) menambahkan Shape 6 dengan proyeksi volume, dua aksi Bounce, respons per kelompok rambut, telinga pasif R1 +2, penahan kain lokal, ekspresi penutup dan satu penyesuaian Eevee berbasis R2 C. Pertahankan semua preset lama. Menunggu keputusan artistik.
