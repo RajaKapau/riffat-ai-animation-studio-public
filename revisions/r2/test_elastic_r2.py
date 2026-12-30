@@ -33,8 +33,13 @@ class FieldTests(unittest.TestCase):
         np.testing.assert_array_equal(dyn, 0.)
         self.assertTrue(np.all((b-a)[:, [1, 7], 2] < 0))
         self.assertTrue(np.all((b-a)[:, [4, 10], 2] > 0))
+        middle, _, _ = self.solve(shape=6)
+        for idx in [1, 4, 7, 10]:
+            self.assertTrue(np.all((middle-a)[:, idx, 2]*(middle-b)[:, idx, 2] < 0))
+        np.testing.assert_allclose(ref._volumes(self.x+middle, self.c, self.shells),
+                                   1.40*ref._volumes(self.x, self.c, self.shells))
         with self.assertRaises(ValueError):
-            self.solve(shape=6)
+            self.solve(shape=8)
 
     def test_impulse_isolation(self):
         self.p[7:14] = [.04, .027, -.023]

@@ -20,7 +20,7 @@ PROFILE = json.loads((_here / 'elastic_response.json').read_text())
 
 def contour(x, bind, centers, shells, gate, radius, ratio, shape):
     """Conserve each closed proxy volume after anchored shape redistribution."""
-    if (shape not in (5, 7) or min(radius, ratio) <= 0 or not np.isfinite([radius, ratio]).all()
+    if (shape not in (5, 6, 7) or min(radius, ratio) <= 0 or not np.isfinite([radius, ratio]).all()
             or centers.shape != (2, 3) or centers[0, 0] >= centers[1, 0]
             or len(shells) != 2 or x.shape[1:] != bind.shape
             or gate.shape != (len(bind),) or np.any((gate < 0) | (gate > 1))):
@@ -34,13 +34,13 @@ def contour(x, bind, centers, shells, gate, radius, ratio, shape):
     expansion = (x-mid)*gate[:, None]
     modes = [expansion*(1-side[:, None]), expansion*side[:, None]]
     delta = (np.cbrt(ratio)-1)*expansion
-    if shape == 7:
+    if shape > 5:
         c = PROFILE['shape7']
         height = (bind[:, 1]-mid[1])/radius
         forward = (mid[2]-bind[:, 2])/radius
         support = ref.smooth((forward-c['rear_in_radii'])/c['span_in_radii'])
         shift = np.tanh(height/c['height_transition_in_radii'])
-        delta[..., 2] -= radius*c['amplitude_in_radii']*shift*support*gate
+        delta[..., 2] -= radius*c['amplitude_in_radii']*((shape-5)/2)*shift*support*gate
     return ref._correct(x, target, centers, shells, modes, delta), side, target
 
 

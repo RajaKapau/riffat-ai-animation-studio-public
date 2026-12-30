@@ -1,0 +1,29 @@
+{
+  "version": "studio_controls/2",
+  "extends": "../r2/registry.json",
+  "default_override": null,
+  "profiles": {
+    "artist_controls/v4": "gratia.json"
+  },
+  "body_shape": {
+    "upper_fullness_v1": {
+      "6": "gratia.json#/regional_calibration/shape6"
+    }
+  },
+  "secondary": {
+    "strand_groups_r3": "strands.json",
+    "mantle": "gratia.json#/calibration/plate_guard",
+    "finish": "smile.json"
+  },
+  "visual": {
+    "sp_native_final/v1": "visual_final.json"
+  },
+  "background": {
+    "limestone_studio": "limestone.py"
+  },
+  "isolation": {
+    "vary": "vertical_bounce",
+    "off": null,
+    "elastic": "../r2/elastic_response.json"
+  }
+}

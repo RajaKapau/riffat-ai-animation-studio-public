@@ -1,0 +1,50 @@
+{
+  "version": "sp_native_final/v1",
+  "base": "sp_native_studio/v1:C",
+  "saturation": 1.012,
+  "lights": {
+    "Key": {"color": [1.0,0.978,0.958], "energy_factor": 0.97, "angle": 0.285},
+    "Fill": {"color": [0.75,0.855,1.0], "energy_factor": 1.06, "diameter_factor": 1.15},
+    "Rim": {"color": [0.655,0.815,1.0], "energy_factor": 1.12, "diameter_factor": 1.18}
+  },
+  "surface": {
+    "face": {
+      "Shade Tint": [0.852,0.781,0.791,1], "Shade Desat": 0.095,
+      "Terminator Color": [1,0.639,0.575,1], "SSS Strength": 0.51,
+      "SDF Smooth": 0.208, "Fill": 0.545, "Highlight Light": 0.525,
+      "Rim Light Intensity": 0.12
+    },
+    "skin": {
+      "Shade Tint": [0.849,0.718,0.739,1], "Shade Desat": 0.095,
+      "Fresnel Light Strength": 0.50, "Fresnel Shade Strength": 0.52,
+      "Volume": 0.42, "Specular": 0.19, "Roughness": 0.705
+    },
+    "pupil": {
+      "Caustic Light Strength": 2.38, "Caustic Shade Strength": 1.2,
+      "Fill": 0.755, "Light Roughness": 0.325, "Shade Roughness": 0.425
+    },
+    "cornea": {
+      "Matcap Light": 3.89, "Matcap Shade": 3.39, "Emissive Add": 0.305,
+      "Light Roughness": 0.30, "Shade Roughness": 0.395
+    },
+    "hair": {
+      "K1 Width": 0.356, "K2 Width": 0.138, "Spec Gain": 6.38,
+      "Strand Contrast": 0.76, "Fill": 0.405,
+      "Rim Exponent": 3.6, "Rim Light Intensity": 0.398, "Rim Shade Intensity": 0.17
+    },
+    "fabric": {
+      "Roughness Bias": 0.058, "Ramp Softness": 0.079, "Satin": 0.245,
+      "Spec Strength": 0.175, "Metal Reflection": 1.015, "Volume": 0.56
+    },
+    "silk": {
+      "Silk Tint": [0.318,0.333,0.397,1], "Rim Color": [0.86,0.916,1,1],
+      "Silk Light": 0.665, "Silk Shade": 0.765, "Silk Width": 0.94,
+      "Satin": 0.575, "Spec Strength": 0.252, "Roughness Bias": 0.036,
+      "Ramp Softness": 0.085
+    },
+    "metal": {
+      "Rim Color": [0.868,0.927,1,1], "Rim Exponent": 3.85, "Satin": 0.227,
+      "Metal Reflection": 1.275, "Spec Strength": 0.278, "Roughness Bias": 0.024
+    }
+  }
+}

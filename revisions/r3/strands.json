@@ -1,0 +1,10 @@
+{
+  "version": "strand_groups_r3",
+  "hair_level": 7,
+  "ear_r1_increment": 2,
+  "ear_r1_multipliers": [0.8464, 0.9025, 1.2996],
+  "ear_modes": 4,
+  "card_share": {"bangs": 0.6, "side": 0.55, "rear": 0.36, "tuft": 0},
+  "frequency_range": [0.86, 1.18],
+  "fringe_clearance_mm": 4.8
+}

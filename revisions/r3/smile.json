@@ -1,0 +1,23 @@
+{
+  "start": 210,
+  "stop": 228,
+  "lift_fraction": 0.163,
+  "target": {
+    "squint": 0,
+    "lower_lid": 0,
+    "right": 0.82,
+    "left": 0.82,
+    "brow_up": 0,
+    "brow_down": 0,
+    "blink": 0.1,
+    "surprise": 0,
+    "ah": 0,
+    "oh": 0,
+    "pout": 0,
+    "narrow": 0,
+    "smile_lid": 0.9,
+    "smile_brow": 0.45,
+    "wide": 0.13,
+    "grin": 0
+  }
+}

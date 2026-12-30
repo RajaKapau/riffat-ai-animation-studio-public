@@ -1,0 +1,857 @@
+{
+  "schema": "artist_controls/v4",
+  "scope": "production_002_only",
+  "production": "Gratia-NewYear67",
+  "engine": "EEVEE",
+  "shader": "Silver Palace Native",
+  "shader_source": "Gacha Setup 3.9.6",
+  "body_size": {
+    "scale_version": "relative_v1",
+    "baseline_level": 5,
+    "selected_level": 9,
+    "target_volume_ratio": 1.4
+  },
+  "body_shape": {
+    "scale_version": "upper_fullness_v1",
+    "baseline_level": 5,
+    "selected_level": 6,
+    "preserve_target_volume": true,
+    "reference": 5,
+    "direction": "increased_upper_fullness",
+    "amplitude_in_radii": 0.046703296703296704,
+    "height_transition_in_radii": 0.6593406593406593,
+    "rear_in_radii": -1.2527472527472527,
+    "span_in_radii": 1.2637362637362637,
+    "status": "linear midpoint of levels 5 and 7 before volume projection, numeric approval pending"
+  },
+  "elastic_flexibility": {
+    "enabled": true,
+    "scale_version": "distributed_v2",
+    "selected_level": 10,
+    "driver_version": "dev_02_1"
+  },
+  "hair_dynamics": {
+    "selected_level": 7,
+    "reference": "strand_groups_r3"
+  },
+  "cloth_dynamics": {
+    "selected_level": 8,
+    "reference": "secondary_relative_r2"
+  },
+  "accessory_dynamics": {
+    "selected_level": 8,
+    "reference": "secondary_relative_r2"
+  },
+  "facial_expression": {
+    "selected_level": 6,
+    "roles": {
+      "じと目": "squint",
+      "下眼上": "lower_lid",
+      "口角上げ右": "right",
+      "口角上げ左": "left",
+      "上右": "brow_up",
+      "下左": "brow_down",
+      "まばたき": "blink",
+      "びっくり": "surprise",
+      "あ": "ah",
+      "お": "oh",
+      "う": "pout",
+      "口横狭め": "narrow",
+      "笑い": "smile_lid",
+      "にこり": "smile_brow",
+      "口横広げ": "wide",
+      "ワ": "grin"
+    },
+    "gains": {
+      "squint": 0.52,
+      "lower_lid": 0.38,
+      "right": 0.84,
+      "left": 0.84,
+      "brow_up": 1.13,
+      "brow_down": 0.82,
+      "surprise": 1.28,
+      "ah": 1.09,
+      "oh": 0.86,
+      "pout": 1.1,
+      "narrow": 0.62,
+      "smile_brow": 1.07,
+      "wide": 0.48,
+      "grin": 1.35
+    },
+    "smile_share": 0.9,
+    "asymmetry": 0.49,
+    "gaze_gain": 0.64,
+    "gaze_limit_deg": 8.5,
+    "preserve": "R1_calibrated"
+  },
+  "camera": {
+    "source": "Camera_9x16.vmd",
+    "mode": "adapted_source_framing",
+    "projection": "ORTHO",
+    "aim_pmx": [
+      -0.65,
+      18.3648548437042,
+      -1.551049955221566
+    ],
+    "height_pmx": 21.6,
+    "pitch_mmd": -0.06,
+    "preserve_approved_angles": true,
+    "framing": "knees_up",
+    "aspect_ratio": "9:16",
+    "shift_up_pmx": 0.8163237857566111,
+    "shift_px": 72.56211428947654,
+    "knee_range_px": [
+      1904.9999984114966,
+      1909.1403432099564
+    ],
+    "preserve_scale": true,
+    "ortho_height_m": 1.728
+  },
+  "lighting": {
+    "studio_center_m": [
+      0,
+      0,
+      1.4
+    ],
+    "view_transform": "Standard",
+    "profile": "../r2/visual_sp.json#/profiles/C",
+    "finish": "visual_final.json"
+  },
+  "background": {
+    "style": "A Limestone Studio",
+    "seed": 67,
+    "source": "limestone.py",
+    "status": "interpretation, no prior numeric preset"
+  },
+  "motion": {
+    "source": "NewYear67",
+    "first_frame": 0,
+    "last_frame": 239,
+    "fps": 30,
+    "preserve_source_timing": true,
+    "audio": null
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 240,
+    "duration_seconds": 8,
+    "taa_samples": 24,
+    "shadow_rays": 4,
+    "shadow_steps": 6,
+    "still_frame": 210,
+    "preview": [
+      540,
+      960
+    ],
+    "preview_renderer": "llvmpipe simplified lighting and material approximation",
+    "final_production": false
+  },
+  "calibration": {
+    "meters_per_pmx_unit": 0.08,
+    "bullet": {
+      "version": "3.24",
+      "substeps": 4,
+      "settle_substeps": 120,
+      "iterations": 24,
+      "kinematic_volume_ratios": {
+        "14": 1.4
+      },
+      "capsule_refit": {
+        "shape": {
+          "reference": 5,
+          "direction": "increased_upper_fullness",
+          "amplitude_in_radii": 0.046703296703296704,
+          "height_transition_in_radii": 0.6593406593406593,
+          "rear_in_radii": -1.2527472527472527,
+          "span_in_radii": 1.2637362637362637,
+          "status": "linear midpoint of levels 5 and 7 before volume projection, numeric approval pending"
+        },
+        "offset_mm": [
+          [
+            0.0,
+            0.0,
+            -0.11927434853951979
+          ],
+          [
+            0.0,
+            0.0,
+            -0.290558986288012
+          ],
+          [
+            0.0,
+            0.0,
+            -0.11926210842601037
+          ],
+          [
+            0.0,
+            0.0,
+            -0.2905143569840263
+          ]
+        ],
+        "radius_before_mm": [
+          45.19680382909657,
+          40.4440513365951,
+          45.196430426377326,
+          40.44367526671358
+        ],
+        "radius_after_mm": [
+          46.642056334443254,
+          41.29494785049563,
+          46.64167670370019,
+          41.29458061313407
+        ]
+      },
+      "ring_samples": 32
+    },
+    "local": {
+      "carrier": "上半身3",
+      "bind_centers": [
+        [
+          -0.78,
+          17.46,
+          -1.92
+        ],
+        [
+          0.78,
+          17.46,
+          -1.92
+        ]
+      ],
+      "reference_radius": 0.91,
+      "extent": [
+        2.45,
+        1.82,
+        1.46
+      ],
+      "taper": 0.55,
+      "depth_start": 0.95,
+      "depth_width": 1.65,
+      "max_delay_frames": 3.2,
+      "drivers_per_side": [
+        [
+          0.78,
+          17.46,
+          -1.92
+        ],
+        [
+          1.14,
+          17.38,
+          -1.6
+        ],
+        [
+          0.54,
+          17.95,
+          -1.82
+        ],
+        [
+          0.6,
+          16.91,
+          -2.04
+        ],
+        [
+          0.87,
+          17.4,
+          -2.3
+        ]
+      ],
+      "mirror_x": true,
+      "r1_normalization_frames": 0.92
+    },
+    "torso_map": {
+      "上半身": "上半身",
+      "上半身1": "上半身2",
+      "上半身2": "上半身3"
+    },
+    "face_aliases": {
+      "にこり": "にこり2",
+      "口角上げ右": "にやり２1",
+      "口角上げ左": "にやり２",
+      "口横狭め": "口横缩げ",
+      "下眼上": "じと目1"
+    },
+    "lower_lid": {
+      "source": "下眼上",
+      "mask_max_bind_y": 20.94,
+      "vertical": "absolute_up"
+    },
+    "reach": {
+      "wrist": "右手首",
+      "offset_pmx": [
+        -0.42,
+        -0.75,
+        0.82
+      ],
+      "smooth_window": [
+        134,
+        150,
+        158,
+        175
+      ]
+    },
+    "prop": {
+      "scale": 1.28,
+      "offset_pmx": [
+        0,
+        1.18,
+        -1.48
+      ],
+      "support_clearance_pmx": 0.001,
+      "bite": [
+        150,
+        155
+      ],
+      "release": [
+        183,
+        189
+      ],
+      "year_202_scale_xy": [
+        0.835,
+        0.925
+      ],
+      "year_202_pivot_xy": [
+        -2.916,
+        16.27
+      ],
+      "bite_yield_pmx": 0.225
+    },
+    "thigh": {
+      "carrier": "下半身",
+      "volume_ratio": 1.0,
+      "reference_radius": 1.3892082536938528,
+      "exposed_femur_fractions": [
+        0.04,
+        0.437
+      ],
+      "max_delay_frames": 1.12,
+      "drivers_per_side": [
+        [
+          1.2,
+          12,
+          -1.2
+        ],
+        [
+          1.8,
+          12.3,
+          -0.55
+        ],
+        [
+          0.62,
+          12.2,
+          -0.6
+        ],
+        [
+          1.2,
+          11.62,
+          0.67
+        ]
+      ],
+      "mirror_x": true,
+      "r1_normalization_frames": 0.85
+    },
+    "appendage": {
+      "ear_L": {
+        "root": [
+          0.813,
+          23,
+          0.1
+        ],
+        "tip": [
+          2.23,
+          27.08,
+          -0.65
+        ],
+        "hz": 0.956432,
+        "damping_ratio": 0.42417499999999997,
+        "angle_limit_rad": 0.428868
+      },
+      "ear_R": {
+        "root": [
+          -0.813,
+          23,
+          0.1
+        ],
+        "tip": [
+          -2.23,
+          27.08,
+          -0.65
+        ],
+        "hz": 0.956432,
+        "damping_ratio": 0.42417499999999997,
+        "angle_limit_rad": 0.428868
+      },
+      "bangs": {
+        "root": [
+          0,
+          22.49,
+          -0.78
+        ],
+        "tip": [
+          0,
+          20.72,
+          -1.4
+        ],
+        "hz": 1.29,
+        "damping_ratio": 0.5,
+        "angle_limit_rad": 0.24
+      },
+      "side_R": {
+        "root": [
+          -0.92,
+          22.32,
+          -0.48
+        ],
+        "tip": [
+          -1.0,
+          19.45,
+          -0.55
+        ],
+        "hz": 1.05,
+        "damping_ratio": 0.43,
+        "angle_limit_rad": 0.3
+      },
+      "side_L": {
+        "root": [
+          0.92,
+          22.32,
+          -0.48
+        ],
+        "tip": [
+          1.0,
+          19.45,
+          -0.55
+        ],
+        "hz": 1.05,
+        "damping_ratio": 0.43,
+        "angle_limit_rad": 0.3
+      },
+      "rear": {
+        "root": [
+          0,
+          22.67,
+          1.5
+        ],
+        "tip": [
+          0,
+          13.52,
+          3.23
+        ],
+        "hz": 1.09,
+        "damping_ratio": 0.5,
+        "angle_limit_rad": 0.13
+      },
+      "tuft": {
+        "root": [
+          0.07,
+          22.7,
+          -0.76
+        ],
+        "tip": [
+          0.12,
+          23.94,
+          -0.84
+        ],
+        "hz": 1.64,
+        "damping_ratio": 0.46,
+        "angle_limit_rad": 0.22
+      }
+    },
+    "visual_slot_roles": [
+      "face",
+      "pupil",
+      "irisring",
+      "cornea",
+      "lashshadow",
+      "special",
+      "skin",
+      "fabric",
+      "silk",
+      "fabric",
+      "silk",
+      "fabric",
+      "metal",
+      "fabric",
+      "silk",
+      "hidden",
+      "metal",
+      "metal",
+      "hair",
+      "hair"
+    ],
+    "drape_reference_r1": {
+      "mantle_hz": 0.97,
+      "transport": {
+        "hip": 0.4,
+        "leg": 0.15,
+        "torso": 0.45
+      },
+      "mantle_delay_frames": 2.15,
+      "tabs_hz": 1.13,
+      "sash_hz": 1.13,
+      "tassel_frequency_rule": "2 + 0.18 * bind centroid depth in PMX units",
+      "bow_hz": [
+        1.38,
+        1.5
+      ],
+      "tie_hz": 1.55,
+      "tail_hz": 1.7
+    },
+    "drape_controls_order": [
+      "frequency_hz",
+      "damping_ratio",
+      "limit_pmx",
+      "inertia_gain"
+    ],
+    "drape_effective": {
+      "mantle": [
+        0.91665,
+        0.2976,
+        0.529,
+        2.365
+      ],
+      "waist_panels": [
+        1.06785,
+        0.3456,
+        0.2185,
+        1.518
+      ],
+      "tassels": [
+        1.9,
+        0.4011,
+        0.16644,
+        1.2765
+      ],
+      "bow_negative_x": [
+        1.311,
+        0.3438,
+        0.171,
+        1.998
+      ],
+      "bow_positive_x": [
+        1.425,
+        0.3438,
+        0.171,
+        1.998
+      ],
+      "tie": [
+        1.4725,
+        0.39155,
+        0.19608,
+        1.221
+      ],
+      "tail": [
+        1.615,
+        0.37245,
+        0.1083,
+        1.6095
+      ],
+      "tassel_frequency_correction_hz_per_depth_pmx": 0.171
+    },
+    "plate_guard": {
+      "bounds": [
+        1.75,
+        3.35,
+        8.2,
+        10.3,
+        11.59,
+        13.14
+      ],
+      "retention": 0.07,
+      "slot": 11
+    }
+  },
+  "revision": "P2.R3",
+  "artistic_approval": "PENDING",
+  "thigh_dynamics": {
+    "enabled": true,
+    "mode": "adaptive_elastic",
+    "intensity": "calibrated_increment",
+    "increment_from_r1": 1,
+    "reference": "measured_r1"
+  },
+  "rabbit_ear_dynamics": {
+    "enabled": true,
+    "mode": "passive_secondary_motion",
+    "intensity": "calibrated_increment",
+    "increment_from_r1": 2,
+    "reference": "measured_r1"
+  },
+  "motion_graphics": {
+    "style": "dynamic_festive",
+    "timing": "event_driven",
+    "cues": {
+      "opening": 0,
+      "bite": 150,
+      "reaction": 156,
+      "jump": 184,
+      "complete": 202
+    },
+    "seed": 2027
+  },
+  "base": "299be8a8c10c7ae24a7cbce3c2c8331c57f386f4",
+  "vertical_bounce": {
+    "scale": "historical_1_to_5",
+    "options": {
+      "A": 4,
+      "B": null
+    },
+    "initial_action": "A",
+    "artist_selection": null
+  },
+  "shader_target": "Silver_Palace_Native_Enhanced",
+  "selected_profile": "sp_native_final/v1",
+  "secondary_calibration": {
+    "version": "secondary_relative_r2",
+    "scope": "calibrated transitions only, opt-in",
+    "cloth": {
+      "from": 7,
+      "to": 8,
+      "frequency": 0.945,
+      "damping": 0.96,
+      "inertia": 1.1,
+      "limit": 1.15
+    },
+    "accessory": {
+      "from": 7,
+      "to": 8,
+      "frequency": 0.95,
+      "damping": 0.955,
+      "inertia": 1.11,
+      "limit": 1.14
+    },
+    "ear": {
+      "increment": 2,
+      "frequency": 0.8464,
+      "damping": 0.9025,
+      "limit": 1.2996,
+      "reference": "passive_r1"
+    }
+  },
+  "regional_calibration": {
+    "version": "distributed_v2",
+    "compatible_driver": "dev_02_1",
+    "scope": "opt-in calibration, reference axes X lateral / Y up / -Z forward",
+    "propagation": {
+      "edge_weight": 1.5,
+      "power": 6
+    },
+    "torso": {
+      "lag_frames": 3.2,
+      "inner": 0.5,
+      "outer": 1.46,
+      "shear": 0.4
+    },
+    "thigh": {
+      "lag_frames": 1.12,
+      "inner": 1.04,
+      "outer": 1.17,
+      "shear": 0.12
+    },
+    "thigh_r1": {
+      "lag_frames": 0.85,
+      "inner": 1.0,
+      "outer": 1.0,
+      "shear": 0.0
+    },
+    "shape6": {
+      "reference": 5,
+      "direction": "increased_upper_fullness",
+      "amplitude_in_radii": 0.046703296703296704,
+      "height_transition_in_radii": 0.6593406593406593,
+      "rear_in_radii": -1.2527472527472527,
+      "span_in_radii": 1.2637362637362637,
+      "status": "linear midpoint of levels 5 and 7 before volume projection, numeric approval pending"
+    }
+  },
+  "strand_groups": {
+    "version": "strand_groups_r3",
+    "hair_level": 7,
+    "ear_r1_increment": 2,
+    "ear_r1_multipliers": [
+      0.8464,
+      0.9025,
+      1.2996
+    ],
+    "ear_modes": 4,
+    "card_share": {
+      "bangs": 0.6,
+      "side": 0.55,
+      "rear": 0.36,
+      "tuft": 0
+    },
+    "frequency_range": [
+      0.86,
+      1.18
+    ],
+    "fringe_clearance_mm": 4.8
+  },
+  "end_pose": {
+    "facial": {
+      "start": 210,
+      "stop": 228,
+      "lift_fraction": 0.163,
+      "target": {
+        "squint": 0,
+        "lower_lid": 0,
+        "right": 0.82,
+        "left": 0.82,
+        "brow_up": 0,
+        "brow_down": 0,
+        "blink": 0.1,
+        "surprise": 0,
+        "ah": 0,
+        "oh": 0,
+        "pout": 0,
+        "narrow": 0,
+        "smile_lid": 0.9,
+        "smile_brow": 0.45,
+        "wide": 0.13,
+        "grin": 0
+      }
+    },
+    "roll": {
+      "start": 210,
+      "stop": 227,
+      "degrees": -10,
+      "frame": "PMX XY projected head right"
+    },
+    "carry": "caramel follows head"
+  },
+  "visual_config": {
+    "version": "sp_native_final/v1",
+    "base": "sp_native_studio/v1:C",
+    "saturation": 1.012,
+    "lights": {
+      "Key": {
+        "color": [
+          1.0,
+          0.978,
+          0.958
+        ],
+        "energy_factor": 0.97,
+        "angle": 0.285
+      },
+      "Fill": {
+        "color": [
+          0.75,
+          0.855,
+          1.0
+        ],
+        "energy_factor": 1.06,
+        "diameter_factor": 1.15
+      },
+      "Rim": {
+        "color": [
+          0.655,
+          0.815,
+          1.0
+        ],
+        "energy_factor": 1.12,
+        "diameter_factor": 1.18
+      }
+    },
+    "surface": {
+      "face": {
+        "Shade Tint": [
+          0.852,
+          0.781,
+          0.791,
+          1
+        ],
+        "Shade Desat": 0.095,
+        "Terminator Color": [
+          1,
+          0.639,
+          0.575,
+          1
+        ],
+        "SSS Strength": 0.51,
+        "SDF Smooth": 0.208,
+        "Fill": 0.545,
+        "Highlight Light": 0.525,
+        "Rim Light Intensity": 0.12
+      },
+      "skin": {
+        "Shade Tint": [
+          0.849,
+          0.718,
+          0.739,
+          1
+        ],
+        "Shade Desat": 0.095,
+        "Fresnel Light Strength": 0.5,
+        "Fresnel Shade Strength": 0.52,
+        "Volume": 0.42,
+        "Specular": 0.19,
+        "Roughness": 0.705
+      },
+      "pupil": {
+        "Caustic Light Strength": 2.38,
+        "Caustic Shade Strength": 1.2,
+        "Fill": 0.755,
+        "Light Roughness": 0.325,
+        "Shade Roughness": 0.425
+      },
+      "cornea": {
+        "Matcap Light": 3.89,
+        "Matcap Shade": 3.39,
+        "Emissive Add": 0.305,
+        "Light Roughness": 0.3,
+        "Shade Roughness": 0.395
+      },
+      "hair": {
+        "K1 Width": 0.356,
+        "K2 Width": 0.138,
+        "Spec Gain": 6.38,
+        "Strand Contrast": 0.76,
+        "Fill": 0.405,
+        "Rim Exponent": 3.6,
+        "Rim Light Intensity": 0.398,
+        "Rim Shade Intensity": 0.17
+      },
+      "fabric": {
+        "Roughness Bias": 0.058,
+        "Ramp Softness": 0.079,
+        "Satin": 0.245,
+        "Spec Strength": 0.175,
+        "Metal Reflection": 1.015,
+        "Volume": 0.56
+      },
+      "silk": {
+        "Silk Tint": [
+          0.318,
+          0.333,
+          0.397,
+          1
+        ],
+        "Rim Color": [
+          0.86,
+          0.916,
+          1,
+          1
+        ],
+        "Silk Light": 0.665,
+        "Silk Shade": 0.765,
+        "Silk Width": 0.94,
+        "Satin": 0.575,
+        "Spec Strength": 0.252,
+        "Roughness Bias": 0.036,
+        "Ramp Softness": 0.085
+      },
+      "metal": {
+        "Rim Color": [
+          0.868,
+          0.927,
+          1,
+          1
+        ],
+        "Rim Exponent": 3.85,
+        "Satin": 0.227,
+        "Metal Reflection": 1.275,
+        "Spec Strength": 0.278,
+        "Roughness Bias": 0.024
+      }
+    }
+  }
+}
