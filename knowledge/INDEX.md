@@ -2,6 +2,8 @@
 
 SYS-06 · [Ulasan](PRODUCTION.md) · [Kontrak](ARCHITECTURE.md) · [Parameter](registries/artist.json) · [Kebijakan](../THIRD_PARTY_NOTICES.md) · [Dependensi](registries/dependencies.json) · [Backlog](../ROADMAP.md) · [Pemulihan](RECOVERY.md)
 
+[PHY-02 · Benchmark sintetis A/B/C](PHY02.md) · [Data](../validation/phy02.json)
+
 Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
 
 | Tugas | Dokumen atau entri |

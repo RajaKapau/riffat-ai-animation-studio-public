@@ -26,16 +26,7 @@ PHY didahulukan. HAIR dan SHD berprioritas tinggi. AST menunggu audit hak.
 
 Prioritas tertinggi.
 
-Kandidat riset awal dari ChatGPT:
-
-- https://github.com/mino-minomushi/NatuPy
-- https://github.com/tuzuminami/symplect3d
-- https://github.com/InteractiveComputerGraphics/PositionBasedDynamics
-- https://github.com/sofa-framework/sofa
-
-Status: PENDING CHATGPT DEEP AUDIT.
-
-Instalasi dan integrasi ditunda.
+[PHY-02](knowledge/PHY02.md) selesai di branch eksperimen. NatuPy menjadi sumber respons B dan C. PositionBasedDynamics hanya untuk proyeksi C. Symplect3D hanya referensi. SOFA ditunda. Tidak ada adopsi produksi. PHY-03 menunggu review dan perintah baru untuk menilai propagasi fase, kontak serta sensitivitas terhadap frekuensi simulasi.
 
 Target: motion-driven volumetric deformation, layered elasticity, inertia, damping, volume preservation dan clothing interaction.
 

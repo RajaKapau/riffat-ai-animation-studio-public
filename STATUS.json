@@ -192,11 +192,21 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / PHY first after ChatGPT deep audit and execution order",
+  "priority": "HOLD / PHY-02 review before PHY-03",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
   },
   "review": "knowledge/PRODUCTION.md",
-  "backlog": "ROADMAP.md"
+  "backlog": "ROADMAP.md",
+  "phy_02": {
+    "branch": "phy-02",
+    "baseline": "907121397773bbaa15c270925431a260b99fa1a9",
+    "scope": "CPU synthetic only",
+    "engineering": "Harness PASS / A ceiling exceeded / B residual penetration / C proxy gates PASS",
+    "artistic_approval": "PENDING / inter-region timing unresolved",
+    "production_enabled": false,
+    "evidence": "validation/phy02.json",
+    "notes": "knowledge/PHY02.md"
+  }
 }

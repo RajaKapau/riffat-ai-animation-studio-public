@@ -415,5 +415,46 @@
       "attribution": "oidn project contributors (retain upstream notices)",
       "classification": "ADOPT"
     }
-  ]
+  ],
+  "experimental_phy02": {
+    "scope": "Synthetic CPU benchmark only. No production runtime imports.",
+    "fallback": "Legacy elastic20 isolated, no silent substitution. Block C on missing XPBD.",
+    "regression_coverage": "revisions/phy02/test_phy02.py",
+    "notices": "THIRD_PARTY_NOTICES.md",
+    "items": [
+      {
+        "name": "NatuPy",
+        "provenance": "https://github.com/mino-minomushi/NatuPy",
+        "pin": "1a670c3200bfa291daf37f8d082a164c81fd90ea",
+        "version": "0.1.0",
+        "license": "MIT",
+        "attribution": "2026 るー (@ru__ru__ru__ru)",
+        "classification": "ADAPT",
+        "reason": "19-point reduced response",
+        "compatibility": "Python >=3.9 standard library, 400 mL none verified on synthetic fixture"
+      },
+      {
+        "name": "PositionBasedDynamics",
+        "provenance": "https://github.com/InteractiveComputerGraphics/PositionBasedDynamics",
+        "pin": "f8bf0670f95d94cd3231fedc3777c193dc369e02",
+        "version": "2.2.2",
+        "license": "MIT",
+        "attribution": "2015-present PositionBasedDynamics contributors",
+        "classification": "BENCHMARK",
+        "reason": "XPBD distance projection",
+        "compatibility": "C++17 double, Eigen 3.4.0 bundled at same pin, EIGEN_MPL2_ONLY"
+      },
+      {
+        "name": "symplect3d",
+        "provenance": "https://github.com/tuzuminami/symplect3d",
+        "pin": "641ed8841d221d4abefdf503aad156048123c990",
+        "version": "0.5.0",
+        "license": "MIT",
+        "attribution": "2026 tuzumi minami",
+        "classification": "REFERENCE",
+        "reason": "Algorithm comparison only",
+        "compatibility": "Rust 1.85+, not built or linked"
+      }
+    ]
+  }
 }

@@ -53,3 +53,11 @@ Pada lingkungan uji, attrs, fonttools, jsonschema beserta specifications, pypars
 ## P2.1 · referensi shader
 
 [Gacha Setup v3.9.6](https://github.com/PaoloESAN/gacha-setup/tree/v3.9.6) oleh Mken, OctavoPE, Enthralpy dan Zutomi beserta kontributor, turunan Setup Wizard oleh michael-gh1. Lihat [lisensi](https://github.com/PaoloESAN/gacha-setup/blob/v3.9.6/LICENSE) dan [kredit proyek](https://github.com/PaoloESAN/gacha-setup/blob/v3.9.6/README.md). LICENSE memuat GPLv3 dan bl_info menyebut GPL-3.0-or-later. Penggunaan pada cabang GPLv3 kompatibel dengan kode Riffat GPL-3.0-only. Adapter A memanggil modul eksternal tanpa mengubah sumber. B mengimplementasikan kembali konsep SDF ruang kepala, parallax, highlight rambut dan respons per material pada graf Riffat. Tidak ada kode vendor, matcap, library Blender atau dependensi add-on yang dibundel di Git. Hak atas isi library, scene hasil integrasi, aset game, paket dependensi dan PMX harus diperiksa terpisah sebelum redistribusi. Belum ada izin publikasi model Gratia yang terverifikasi.
+
+## PHY-02 · experimental external checkouts
+
+Exact upstream commits and roles are in [experimental_phy02](knowledge/registries/dependencies.json). No vendor source, coefficient data or shared library is distributed here. Keep upstream copyright, permission and warranty notices with any copies.
+
+- NatuPy 0.1.0, MIT, © 2026 るー (@ru__ru__ru__ru). LICENSE and THIRD_PARTY_NOTICES.md cover the model and Gait Motion contributors' MIT validation data respectively. Only synthetic input is used here. Respect the adult-only model restriction.
+- PositionBasedDynamics 2.2.2, MIT, © 2015-present PositionBasedDynamics contributors. Retain LICENSE. The local bridge uses bundled Eigen 3.4.0 headers under EIGEN_MPL2_ONLY. Keep Eigen contributors' header notices and extern/eigen/COPYING.README, COPYING.MPL2 and applicable permissive notices. No distribution of compiled code. GLFW (zlib), happly and ImGui (MIT), pybind (BSD-3-Clause) are outside this build.
+- Symplect3D 0.5.0, MIT, © 2026 tuzumi minami. Reference only. THIRD_PARTY_NOTICES.md, LICENSES/Arm-MIT.txt, LICENSES/NatuPy-MIT.txt, LICENSES/dependencies.txt and the coefficient sidecar cover its separate Rust graph and optional model. No code or coefficients imported.
