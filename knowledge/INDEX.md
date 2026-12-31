@@ -2,6 +2,8 @@
 
 SYS-06 · [Ulasan](PRODUCTION.md) · [Kontrak](ARCHITECTURE.md) · [Parameter](registries/artist.json) · [Kebijakan](../THIRD_PARTY_NOTICES.md) · [Dependensi](registries/dependencies.json) · [Backlog](../ROADMAP.md) · [Pemulihan](RECOVERY.md)
 
+[PHY-04 · General dan Internal Motion](PHY04.md) · [Data](../validation/phy04.json)
+
 [PHY-03 · Deformasi terdistribusi dan Blender](PHY03.md) · [Data](../validation/phy03.json)
 
 [PHY-02 · Benchmark sintetis A/B/C](PHY02.md) · [Data](../validation/phy02.json)

@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / PHY-03 owner review",
+  "priority": "HOLD / PHY-04 owner visual review",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -216,8 +216,19 @@
     "engineering": "PASS / sampled geometry and Blender 4.3.2 round trip",
     "artistic_approval": "PENDING",
     "production_enabled": false,
-    "recommendation": "C for review only",
+    "recommendation": "C accepted for experimental General Motion only",
     "evidence": "validation/phy03.json",
     "notes": "knowledge/PHY03.md"
+  },
+  "phy_04": {
+    "branch": "phy-04",
+    "baseline": "48e32d95b07cd985941974dbfcc202d0ce1fadbd",
+    "scope": "400 mL synthetic blocks / offline only",
+    "engineering": "PASS / paired native-rate geometry gates",
+    "artistic_approval": "PENDING",
+    "production_enabled": false,
+    "controls": "revisions/phy04/controls.json",
+    "evidence": "validation/phy04.json",
+    "notes": "knowledge/PHY04.md"
   }
 }

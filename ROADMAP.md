@@ -26,7 +26,7 @@ PHY didahulukan. HAIR dan SHD berprioritas tinggi. AST menunggu audit hak.
 
 Prioritas tertinggi.
 
-[PHY-02](knowledge/PHY02.md) selesai di branch eksperimen. NatuPy menjadi sumber respons B dan C. PositionBasedDynamics hanya untuk proyeksi C. Symplect3D hanya referensi. SOFA ditunda. Tidak ada adopsi produksi. Owner menerima engineering PHY-02. Target artistik belum tercapai. [PHY-03](knowledge/PHY03.md) menguji propagasi, kontak dan bake Blender pada proxy netral. C tetap eksperimental dan menunggu review.
+[PHY-02](knowledge/PHY02.md) selesai di branch eksperimen. NatuPy menjadi sumber respons B dan C. PositionBasedDynamics hanya untuk proyeksi C. Symplect3D hanya referensi. SOFA ditunda. Tidak ada adopsi produksi. Owner menerima engineering PHY-02. Target artistik belum tercapai. [PHY-03](knowledge/PHY03.md) menguji propagasi, kontak dan bake Blender pada proxy netral. Owner menerima C sebagai dasar General Motion eksperimental. [PHY-04](knowledge/PHY04.md) mempertahankan dasar itu dan menguji Internal Motion pada blok sintetis. Menunggu keputusan artistik owner.
 
 Target: motion-driven volumetric deformation, layered elasticity, inertia, damping, volume preservation dan clothing interaction.
 

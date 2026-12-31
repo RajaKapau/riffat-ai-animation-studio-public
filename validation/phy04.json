@@ -1,0 +1,964 @@
+{
+  "base": "48e32d95b07cd985941974dbfcc202d0ce1fadbd",
+  "controls": {
+    "internal_intensity": 2.0,
+    "internal_persistence": 3.0,
+    "internal_spread": "Medium"
+  },
+  "schema": "PHY04/1",
+  "artist_approval": "PENDING",
+  "scope": "synthetic only",
+  "regional_trial": {
+    "trial": {
+      "scope": "phy03_synthetic_only",
+      "softness": 1.5,
+      "damping": 1.0,
+      "volume_ml": 400,
+      "condition": "none",
+      "base_mass_kg": 0.003,
+      "front_mass_ratio": 6.0,
+      "depth_power": 4,
+      "target_compliance_m_N": 0.06,
+      "front_compliance_ratio": 9.0,
+      "damping_ratio": 0.35,
+      "shear_N_m": 0.45,
+      "edge_compliance_m_N": 0.4,
+      "sweeps": 4
+    },
+    "reference": {
+      "peak_mm": 4.828299675931411,
+      "settle_s": 1.5166666666666668
+    },
+    "replacement": {
+      "peak_mm": 3.6181399304110764,
+      "settle_s": 1.2833333333333334
+    },
+    "mid_change_mm": 1.0449140753653132,
+    "centroid_change_mm": 0.7084598386235561
+  },
+  "measures": {
+    "intensity": "peak norm of projected B-A / peak norm A at front center",
+    "settle": "seconds since 0.7 s until below 5% of own peak through end; >=0.25 s hold",
+    "persistence": "internal settle / general settle",
+    "onset": "first native sample above 10% of own regional peak"
+  },
+  "trials": [
+    {
+      "case": "lateral",
+      "hz": 60,
+      "shared_general_sha256": "387c7805e908387a9c3f4cda2706f720074bd75ee8ece0b36fa4f5ed9a088884",
+      "A": {
+        "peak_mm": 5.696515952915837,
+        "max_strain_pct": 13.462220244516775,
+        "p99_strain_pct": 2.6960536673752498,
+        "volume_error_pct": 9.50260470311548e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "B": {
+        "peak_mm": 7.042254100037352,
+        "max_strain_pct": 20.193764024065075,
+        "p99_strain_pct": 7.083301639238644,
+        "volume_error_pct": 2.356068895537078e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "internal_peak_mm": 7.20446344788318,
+      "blocks": [
+        {
+          "side": 0,
+          "center": 48,
+          "gain": 1.0279089157384873,
+          "general": {
+            "peak_mm": 3.6151456162624687,
+            "settle_s": 1.6500000000000001
+          },
+          "internal": {
+            "peak_mm": 7.20446344788318,
+            "settle_s": 4.466666666666667
+          },
+          "intensity": 1.992855672389634,
+          "persistence": 2.7070707070707067,
+          "extra_s": 2.8166666666666664,
+          "residual_after_general_mm": 3.843418437147245,
+          "residual_centroid_mm": 1.0054078730722245e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 7.20446344788318,
+              "onset_sample": 32,
+              "peak_time_s": 1.1666666666666667
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 4.136444511048595,
+              "onset_sample": 33,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.0270177462526113,
+              "onset_sample": 35,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 0.9245831935519732,
+              "onset_sample": 34,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.3810126420332381,
+              "onset_sample": 33,
+              "peak_time_s": 1.6
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.26909042774501407,
+              "onset_sample": 33,
+              "peak_time_s": 1.6
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "center": 146,
+          "gain": 1.0100419069385969,
+          "general": {
+            "peak_mm": 3.5403142770612472,
+            "settle_s": 1.6500000000000001
+          },
+          "internal": {
+            "peak_mm": 7.0583798952364925,
+            "settle_s": 4.35
+          },
+          "intensity": 1.9937156260306725,
+          "persistence": 2.636363636363636,
+          "extra_s": 2.6999999999999993,
+          "residual_after_general_mm": 3.745516739193445,
+          "residual_centroid_mm": 2.3011813510826097e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 7.0583798952364925,
+              "onset_sample": 32,
+              "peak_time_s": 1.1666666666666667
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 4.017521655659555,
+              "onset_sample": 33,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.0007520934341272,
+              "onset_sample": 35,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 0.9007358302981617,
+              "onset_sample": 34,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.37078034108419355,
+              "onset_sample": 33,
+              "peak_time_s": 1.6
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.26188442141759694,
+              "onset_sample": 33,
+              "peak_time_s": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "lateral",
+      "hz": 120,
+      "shared_general_sha256": "9ccd885bc625a51d126ede76b169d08f8a1a3885fe8759d56ad00a99e3b2d275",
+      "A": {
+        "peak_mm": 6.474755733290406,
+        "max_strain_pct": 16.189012722370077,
+        "p99_strain_pct": 3.125417523321462,
+        "volume_error_pct": 9.951877544267518e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "B": {
+        "peak_mm": 7.736410323483575,
+        "max_strain_pct": 22.04163505995218,
+        "p99_strain_pct": 7.853345170000512,
+        "volume_error_pct": 2.4284934063700803e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "internal_peak_mm": 7.922631907380281,
+      "blocks": [
+        {
+          "side": 0,
+          "center": 48,
+          "gain": 0.9091131983033712,
+          "general": {
+            "peak_mm": 3.9722679418813516,
+            "settle_s": 1.6666666666666667
+          },
+          "internal": {
+            "peak_mm": 7.922631907380281,
+            "settle_s": 4.466666666666667
+          },
+          "intensity": 1.9944857757072532,
+          "persistence": 2.68,
+          "extra_s": 2.8,
+          "residual_after_general_mm": 4.213658033933038,
+          "residual_centroid_mm": 1.6898792500559997e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 7.922631907380281,
+              "onset_sample": 66,
+              "peak_time_s": 1.1666666666666667
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 4.55198040325488,
+              "onset_sample": 67,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.126452257602412,
+              "onset_sample": 71,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 1.004114089705687,
+              "onset_sample": 70,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.4179976939183619,
+              "onset_sample": 68,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.2935009090057425,
+              "onset_sample": 67,
+              "peak_time_s": 1.4666666666666666
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "center": 146,
+          "gain": 0.9016513057342062,
+          "general": {
+            "peak_mm": 3.9198361308612673,
+            "settle_s": 1.6666666666666667
+          },
+          "internal": {
+            "peak_mm": 7.821040785407638,
+            "settle_s": 4.466666666666667
+          },
+          "intensity": 1.995246873672037,
+          "persistence": 2.68,
+          "extra_s": 2.8,
+          "residual_after_general_mm": 4.143413858972983,
+          "residual_centroid_mm": 2.705155571232334e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 7.821040785407638,
+              "onset_sample": 66,
+              "peak_time_s": 1.1666666666666667
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 4.464498729445898,
+              "onset_sample": 67,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.102195366746943,
+              "onset_sample": 71,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 0.9869320544441309,
+              "onset_sample": 70,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.41199011370968475,
+              "onset_sample": 68,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.2892642188792316,
+              "onset_sample": 66,
+              "peak_time_s": 1.4666666666666666
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "vertical",
+      "hz": 60,
+      "shared_general_sha256": "da1a81c3e4504875a245c9d75d449a9be3b3665504c5b61694dcce79e0d68c45",
+      "A": {
+        "peak_mm": 4.275613348356079,
+        "max_strain_pct": 5.795272420465281,
+        "p99_strain_pct": 1.47928474306147,
+        "volume_error_pct": 8.06463629210441e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "B": {
+        "peak_mm": 5.503675398815256,
+        "max_strain_pct": 15.505367710377161,
+        "p99_strain_pct": 4.122776385192713,
+        "volume_error_pct": 1.1589418313917577e-08,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "internal_peak_mm": 5.909101645569361,
+      "blocks": [
+        {
+          "side": 0,
+          "center": 48,
+          "gain": 1.3770993971844077,
+          "general": {
+            "peak_mm": 2.9668408907267856,
+            "settle_s": 1.05
+          },
+          "internal": {
+            "peak_mm": 5.90899740369054,
+            "settle_s": 3.466666666666667
+          },
+          "intensity": 1.9916799118415196,
+          "persistence": 3.3015873015873014,
+          "extra_s": 2.416666666666667,
+          "residual_after_general_mm": 2.1373798886100905,
+          "residual_centroid_mm": 5.856559691439248e-17,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 5.90899740369054,
+              "onset_sample": 31,
+              "peak_time_s": 0.9833333333333333
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 3.163630044080512,
+              "onset_sample": 32,
+              "peak_time_s": 1.0
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 0.735039379318872,
+              "onset_sample": 33,
+              "peak_time_s": 1.15
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 0.6894229820298036,
+              "onset_sample": 33,
+              "peak_time_s": 1.0
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.2507458482397846,
+              "onset_sample": 31,
+              "peak_time_s": 1.2833333333333334
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.17132540658079518,
+              "onset_sample": 31,
+              "peak_time_s": 1.2833333333333334
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "center": 146,
+          "gain": 1.3771158844230682,
+          "general": {
+            "peak_mm": 2.9668928691142966,
+            "settle_s": 1.05
+          },
+          "internal": {
+            "peak_mm": 5.909101645569361,
+            "settle_s": 3.466666666666667
+          },
+          "intensity": 1.991680153700123,
+          "persistence": 3.3015873015873014,
+          "extra_s": 2.416666666666667,
+          "residual_after_general_mm": 2.137456213801366,
+          "residual_centroid_mm": 8.789852359026812e-17,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 5.909101645569361,
+              "onset_sample": 31,
+              "peak_time_s": 0.9833333333333333
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 3.1636906682595303,
+              "onset_sample": 32,
+              "peak_time_s": 1.0
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 0.7350599364637561,
+              "onset_sample": 33,
+              "peak_time_s": 1.15
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 0.6894365238988746,
+              "onset_sample": 33,
+              "peak_time_s": 1.0
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.25075204041802646,
+              "onset_sample": 31,
+              "peak_time_s": 1.2833333333333334
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.1713296711344445,
+              "onset_sample": 31,
+              "peak_time_s": 1.2833333333333334
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "vertical",
+      "hz": 120,
+      "shared_general_sha256": "933c1818fa3b025ec28a83fba4e46caf2efc9fe7adfb3aa2cfb473abe4bc65c4",
+      "A": {
+        "peak_mm": 4.648046557139325,
+        "max_strain_pct": 6.667886765051789,
+        "p99_strain_pct": 1.743976539041878,
+        "volume_error_pct": 9.950240742462313e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "B": {
+        "peak_mm": 6.02060754052686,
+        "max_strain_pct": 16.945011538654732,
+        "p99_strain_pct": 4.5573359572438585,
+        "volume_error_pct": 1.2576828467558698e-08,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "internal_peak_mm": 6.495160233485212,
+      "blocks": [
+        {
+          "side": 0,
+          "center": 48,
+          "gain": 1.2169885818600612,
+          "general": {
+            "peak_mm": 3.2558786193357676,
+            "settle_s": 1.0666666666666667
+          },
+          "internal": {
+            "peak_mm": 6.495127395433186,
+            "settle_s": 3.4749999999999996
+          },
+          "intensity": 1.9948923638800324,
+          "persistence": 3.2578124999999996,
+          "extra_s": 2.408333333333333,
+          "residual_after_general_mm": 2.3489663330967816,
+          "residual_centroid_mm": 5.784934580779242e-17,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 6.495127395433186,
+              "onset_sample": 64,
+              "peak_time_s": 0.9916666666666667
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 3.426673083984491,
+              "onset_sample": 64,
+              "peak_time_s": 1.0
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 0.8048296186664333,
+              "onset_sample": 67,
+              "peak_time_s": 1.15
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 0.7544519566232174,
+              "onset_sample": 66,
+              "peak_time_s": 1.0083333333333333
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.2752793721465261,
+              "onset_sample": 64,
+              "peak_time_s": 1.2916666666666667
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.18840628561246436,
+              "onset_sample": 63,
+              "peak_time_s": 1.4333333333333333
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "center": 146,
+          "gain": 1.2169920976063704,
+          "general": {
+            "peak_mm": 3.2558952174279687,
+            "settle_s": 1.0666666666666667
+          },
+          "internal": {
+            "peak_mm": 6.495160233485212,
+            "settle_s": 3.4749999999999996
+          },
+          "intensity": 1.9948922799229813,
+          "persistence": 3.2578124999999996,
+          "extra_s": 2.408333333333333,
+          "residual_after_general_mm": 2.34899604302109,
+          "residual_centroid_mm": 6.294578989430605e-17,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 6.495160233485212,
+              "onset_sample": 64,
+              "peak_time_s": 0.9916666666666667
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 3.426691370781521,
+              "onset_sample": 64,
+              "peak_time_s": 1.0
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 0.8048373502662597,
+              "onset_sample": 67,
+              "peak_time_s": 1.15
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 0.7544566423510868,
+              "onset_sample": 66,
+              "peak_time_s": 1.0083333333333333
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.27528164789803544,
+              "onset_sample": 64,
+              "peak_time_s": 1.2916666666666667
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.18840814635720807,
+              "onset_sample": 63,
+              "peak_time_s": 1.4333333333333333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "combined",
+      "hz": 60,
+      "shared_general_sha256": "5c28c378bf16cdf289d8ed88635abaf25c22df16007271625a1d07f5e0d50c98",
+      "A": {
+        "peak_mm": 8.730301342389502,
+        "max_strain_pct": 19.048453058466986,
+        "p99_strain_pct": 3.2996313082994653,
+        "volume_error_pct": 9.210204154896928e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "B": {
+        "peak_mm": 8.896346411493974,
+        "max_strain_pct": 27.18545369055252,
+        "p99_strain_pct": 8.817099264374182,
+        "volume_error_pct": 4.730234204330941e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "internal_peak_mm": 9.630429094644228,
+      "blocks": [
+        {
+          "side": 0,
+          "center": 48,
+          "gain": 1.0407706556298362,
+          "general": {
+            "peak_mm": 4.828299675931411,
+            "settle_s": 1.5166666666666668
+          },
+          "internal": {
+            "peak_mm": 9.630429094644228,
+            "settle_s": 4.333333333333333
+          },
+          "intensity": 1.9945798191961759,
+          "persistence": 2.8571428571428568,
+          "extra_s": 2.8166666666666664,
+          "residual_after_general_mm": 5.361600610023193,
+          "residual_centroid_mm": 1.2384768490678983e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 9.630429094644228,
+              "onset_sample": 32,
+              "peak_time_s": 1.15
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 5.460151178684774,
+              "onset_sample": 33,
+              "peak_time_s": 1.3
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.3613473536796799,
+              "onset_sample": 35,
+              "peak_time_s": 1.45
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 1.2088718788031576,
+              "onset_sample": 34,
+              "peak_time_s": 1.3
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.5028843137927917,
+              "onset_sample": 33,
+              "peak_time_s": 1.45
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.3528719775338013,
+              "onset_sample": 33,
+              "peak_time_s": 1.45
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "center": 146,
+          "gain": 1.0881731733705189,
+          "general": {
+            "peak_mm": 4.10831401070049,
+            "settle_s": 1.5333333333333334
+          },
+          "internal": {
+            "peak_mm": 8.192361758341919,
+            "settle_s": 4.35
+          },
+          "intensity": 1.9940933767487448,
+          "persistence": 2.83695652173913,
+          "extra_s": 2.8166666666666664,
+          "residual_after_general_mm": 4.568970923014276,
+          "residual_centroid_mm": 2.506626875816899e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 8.192361758341919,
+              "onset_sample": 32,
+              "peak_time_s": 1.1666666666666667
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 4.610936319610881,
+              "onset_sample": 33,
+              "peak_time_s": 1.3166666666666667
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.1692350580547128,
+              "onset_sample": 35,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 1.030581295533934,
+              "onset_sample": 34,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.4266696919697854,
+              "onset_sample": 33,
+              "peak_time_s": 1.4666666666666666
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.2985990930166528,
+              "onset_sample": 32,
+              "peak_time_s": 1.4666666666666666
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "combined",
+      "hz": 120,
+      "shared_general_sha256": "b8c0317d9d0f295bd6866e16400435dd55f8e18ffd6826a0888e3fcda8e66827",
+      "A": {
+        "peak_mm": 9.898359266776456,
+        "max_strain_pct": 23.536959117883004,
+        "p99_strain_pct": 3.858810188245511,
+        "volume_error_pct": 8.876954282754923e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "B": {
+        "peak_mm": 10.248674980248794,
+        "max_strain_pct": 31.17081239620081,
+        "p99_strain_pct": 10.019818995865432,
+        "volume_error_pct": 5.797133661999965e-07,
+        "inversions": 0,
+        "pin_mm": 0.0,
+        "penetration_mm": 0
+      },
+      "internal_peak_mm": 10.871180051729517,
+      "blocks": [
+        {
+          "side": 0,
+          "center": 48,
+          "gain": 0.9519716364393531,
+          "general": {
+            "peak_mm": 5.449028630446991,
+            "settle_s": 1.6500000000000001
+          },
+          "internal": {
+            "peak_mm": 10.871180051729517,
+            "settle_s": 4.325
+          },
+          "intensity": 1.9950675228582422,
+          "persistence": 2.621212121212121,
+          "extra_s": 2.675,
+          "residual_after_general_mm": 5.648617926117514,
+          "residual_centroid_mm": 1.6807865872669713e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 10.871180051729517,
+              "onset_sample": 66,
+              "peak_time_s": 1.1583333333333334
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 6.163212347908857,
+              "onset_sample": 67,
+              "peak_time_s": 1.3083333333333333
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.534323571081088,
+              "onset_sample": 71,
+              "peak_time_s": 1.4583333333333333
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 1.3717613478545596,
+              "onset_sample": 70,
+              "peak_time_s": 1.3083333333333333
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.5703691759107755,
+              "onset_sample": 68,
+              "peak_time_s": 1.5916666666666666
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.4023273149959395,
+              "onset_sample": 66,
+              "peak_time_s": 1.5916666666666666
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "center": 146,
+          "gain": 0.9866825471281113,
+          "general": {
+            "peak_mm": 4.613203906463002,
+            "settle_s": 1.5416666666666667
+          },
+          "internal": {
+            "peak_mm": 9.20236216662336,
+            "settle_s": 4.35
+          },
+          "intensity": 1.9947876471991717,
+          "persistence": 2.8216216216216212,
+          "extra_s": 2.8083333333333327,
+          "residual_after_general_mm": 5.20610284897662,
+          "residual_centroid_mm": 3.1879657607259253e-16,
+          "regions": [
+            {
+              "through_mm": 1,
+              "count": 1,
+              "peak_mm": 9.20236216662336,
+              "onset_sample": 65,
+              "peak_time_s": 1.175
+            },
+            {
+              "through_mm": 30,
+              "count": 4,
+              "peak_mm": 5.1939578084522005,
+              "onset_sample": 67,
+              "peak_time_s": 1.325
+            },
+            {
+              "through_mm": 50,
+              "count": 20,
+              "peak_mm": 1.3097939093014923,
+              "onset_sample": 70,
+              "peak_time_s": 1.475
+            },
+            {
+              "through_mm": 60,
+              "count": 29,
+              "peak_mm": 1.1642551086120254,
+              "onset_sample": 70,
+              "peak_time_s": 1.3333333333333333
+            },
+            {
+              "through_mm": 70,
+              "count": 28,
+              "peak_mm": 0.47966727444641344,
+              "onset_sample": 67,
+              "peak_time_s": 1.475
+            },
+            {
+              "through_mm": 100,
+              "count": 16,
+              "peak_mm": 0.3371292796862937,
+              "onset_sample": 66,
+              "peak_time_s": 1.6166666666666667
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rate_delta_peak_mm": {
+    "lateral": {
+      "A": 0.9734376396720709,
+      "residual": 1.1042572923801965,
+      "B": 1.0032718392613604
+    },
+    "vertical": {
+      "A": 0.6633212134626535,
+      "residual": 0.8860246119739399,
+      "B": 0.686938120853594
+    },
+    "combined": {
+      "A": 1.4442590135655606,
+      "residual": 1.6527327261178846,
+      "B": 1.6036832193253634
+    }
+  }
+}
