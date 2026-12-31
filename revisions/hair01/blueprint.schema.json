@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Riffat normalized hair blueprint v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "hair_blueprint/v1"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "head": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_m": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "unit_m": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "axes": {
+          "const": "X right / -Y front / Z up"
+        }
+      },
+      "required": [
+        "origin_m",
+        "unit_m",
+        "axes"
+      ]
+    },
+    "scalp": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "attachment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hairline": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "minItems": 3
+        },
+        "parting": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "minItems": 2
+        },
+        "mask": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "primary_direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "attachment",
+        "hairline",
+        "parting",
+        "mask",
+        "primary_direction"
+      ]
+    },
+    "regions": {
+      "const": [
+        "front",
+        "side",
+        "crown",
+        "rear"
+      ]
+    },
+    "replacement_mask": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "front",
+          "side",
+          "crown",
+          "rear"
+        ]
+      },
+      "minItems": 0,
+      "maxItems": 4,
+      "uniqueItems": true
+    },
+    "symmetry": {
+      "enum": [
+        "symmetric",
+        "asymmetric"
+      ]
+    },
+    "asymmetry": {
+      "type": "string"
+    },
+    "volume_envelope": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "overlap_angle_rad": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 3.141592653589793
+    },
+    "layering": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "view": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rights_record": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "sha256",
+          "view",
+          "rights_record"
+        ]
+      },
+      "minItems": 0
+    },
+    "locks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "region": {
+            "enum": [
+              "front",
+              "side",
+              "crown",
+              "rear"
+            ]
+          },
+          "layer": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "role": {
+            "enum": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "bangs": {
+            "type": "boolean"
+          },
+          "root": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "guide": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 4
+          },
+          "length": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "width": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "thickness": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "taper": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "exclusiveMaximum": 1
+          },
+          "curvature": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "twist": {
+            "type": "number"
+          },
+          "profile": {
+            "enum": [
+              "oval",
+              "lens"
+            ]
+          },
+          "azimuth": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "id",
+          "region",
+          "layer",
+          "role",
+          "bangs",
+          "root",
+          "guide",
+          "length",
+          "width",
+          "thickness",
+          "taper",
+          "curvature",
+          "twist",
+          "profile",
+          "azimuth"
+        ]
+      },
+      "minItems": 1
+    },
+    "controls": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "segments": {
+          "type": "integer",
+          "minimum": 6
+        },
+        "section": {
+          "type": "integer",
+          "minimum": 5
+        },
+        "fibers_per_lock": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "segments",
+        "section",
+        "fibers_per_lock",
+        "seed"
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "name",
+    "head",
+    "scalp",
+    "regions",
+    "replacement_mask",
+    "symmetry",
+    "asymmetry",
+    "volume_envelope",
+    "overlap_angle_rad",
+    "layering",
+    "locks",
+    "controls"
+  ]
+}

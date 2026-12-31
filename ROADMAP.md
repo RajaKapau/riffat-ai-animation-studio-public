@@ -32,7 +32,7 @@ Target: motion-driven volumetric deformation, layered elasticity, inertia, dampi
 
 ### HAIR — Reference-Based Hair Reconstruction
 
-Prioritas tinggi.
+[HAIR-01](knowledge/HAIR01.md) selesai di branch hair-01 untuk fixture orisinal. Tiga mode native dan jembatan AnyHair CLI sudah diuji. Tahan merge dan HAIR-02 untuk keputusan owner. Belum ada evaluasi karakter atau rekonstruksi otomatis.
 
 Target:
 
@@ -51,7 +51,7 @@ Kandidat riset awal:
 - https://github.com/ysk424/xpbd-hair
 - https://github.com/eth-ait/NeuralHaircut
 
-Status: PENDING CHATGPT DEEP AUDIT.
+Pilihan HAIR-01 tercatat di [registri](knowledge/registries/dependencies.json). NeuralHaircut di luar cakupan.
 
 ### SHD — Hybrid NPR–PBR Shader System
 

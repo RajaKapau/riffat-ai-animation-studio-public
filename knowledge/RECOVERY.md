@@ -124,3 +124,51 @@ cmp "$work/ab/B/evaluated.npy" "$work/check/evaluated.npy"
 ```
 
 Tes test_approved_reference menghitung ulang impuls gabungan PHY-04 pada 120 Hz dan membandingkan puncak serta strain terhadap bukti tersimpan. Pastikan suite PHY-06 tidak skip. Periksa comparison.json, A dan B masing-masing memiliki verified.json, dan video 444 frame. Hash file Blender dan waktu CPU dapat berubah antar-run. Bandingkan koordinat, input A dan B dalam run yang sama dan metrik geometri. Simpan artefak terpisah dari Git. Ikuti [Production Runner](PRODUCTION_RUNNER.md) untuk fallback dan review.
+
+## HAIR-01
+
+Gunakan checkout hair-01, venv requirements-test.txt, Python 3.12.14, NumPy 2.2.6, OpenCV headless 4.12.0.88, Pillow 13.0, jsonschema 4, font DejaVu Sans dan Blender 4.3.2 Linux x86-64. [Kontrak](HAIR01.md) menjelaskan cara menyiapkan sumber. Gunakan direktori baru dan proses terisolasi. Tidak perlu aset produksi.
+
+```bash
+set -eu
+export OPENBLAS_NUM_THREADS=1
+work=$(mktemp -d)
+p="$PWD/revisions/hair01"
+mkdir "$work/q"
+python "$p/fixtures.py" "$work/blueprints"
+run_hair_blender() {
+    blender -b -t 3 --factory-startup --disable-autoexec --python-exit-code 1 --python "$p/$1.py" -- "${@:2}"
+}
+run_hair_blender validate01 "$work/q" build
+run_hair_blender validate01 "$work/q" reload
+run_hair_blender inspect01 "$work/q"
+python "$p/report01.py" "$work/q"
+run_hair_blender compare "$work/final"
+python "$p/sheet.py" "$work/final" "$work/HAIR-01.png"
+python tests/check.py
+```
+
+Mode C ditampilkan pada file fixture.blend. Isolasi satu collection jika membandingkan Source, A, B atau C. Periksa q/native.json dan digest khusus rambut. Kunci native tiap gaya pada validation/hair01.json memuat angka referensi. Waktu dan RSS bergantung pada mesin. Tes PHY opsional membutuhkan lingkungan PHY-06/07 agar ikut berjalan.
+
+### Jembatan AnyHair opsional
+
+Tetapkan ANYHAIR ke jalur absolut checkout tepercaya [repo AnyHair](https://github.com/baitouwuya/any-hair) pada v1.4.3 sesuai [registry](registries/dependencies.json). Periksa hash LICENSE dan kebersihan sumber sebelum build dengan g++ 14.2. Jangan memasang extension di Blender produksi. Tokoya dan XPBD-Hair tidak diperlukan saat runtime. Mulai dari variabel dan hasil tahap native di atas. Jalankan audit tanpa scalp sebelum membuat berkas scalp dan head. Data audit mentah tidak boleh masuk produksi.
+
+```bash
+export ANYHAIR
+test "$(git -C "$ANYHAIR" rev-parse HEAD)" = 5b5aa91734ba721471f22a47e1fc0a5d9053ea27
+test -z "$(git -C "$ANYHAIR" status --porcelain)"
+test "$(sha256sum "$ANYHAIR/LICENSE" | cut -d' ' -f1)" = 7eb261278f5efb6a246fbfaf30883185674cb5325e5ce7a2565e73ebcde47169
+(cd "$ANYHAIR" && python build.py --native-only && python -m anyhair doctor --json)
+src="$work/q/medium"
+python "$p/interchange.py" "$work/ex" "$src/locks.obj"
+run_hair_blender smoke --raw-audit "$work/ex/1.npz" "$work/ex"
+python "$p/binding.py" "$src"
+python "$p/interchange.py" "$work/bound" "$src/locks.obj"
+run_hair_blender smoke --raw-audit "$work/bound/1.npz" "$work/bound"
+mkdir "$work/fitted"
+run_hair_blender smoke "$work/bound/1.npz" "$work/fitted"
+python "$p/audit01.py" "$work" "$work/HAIR-01-QC.json"
+```
+
+Jangan jalankan loader XGen sebagai bagian dari pemeriksaan. Hentikan pemakaian kandidat bila root, kontak, identitas mesh, versi atau reload gagal. Kembali ke builder native atau sumber PMX lama yang tidak diubah. Pertahankan sumber privat dan semua metadata hak.

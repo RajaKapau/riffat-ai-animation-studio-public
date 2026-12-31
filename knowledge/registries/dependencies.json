@@ -482,5 +482,62 @@
     "regression_coverage": "revisions/phy06/test_phy06.py",
     "evidence": "validation/phy06.json",
     "fallback": "Block on incompatibility. Return to approved Legacy source explicitly."
+  },
+  "experimental_hair01": {
+    "scope": "Blender 4.3.2 CPU only. Isolated optional CLI outside Blender. No production install.",
+    "regression_coverage": "revisions/hair01/test_hair01.py",
+    "fallback": "Native geometry or unchanged historical PMX hair",
+    "evidence": "validation/hair01.json",
+    "notices": "THIRD_PARTY_NOTICES.md",
+    "items": [
+      {
+        "name": "AnyHair",
+        "version": "1.4.3",
+        "pin": "5b5aa91734ba721471f22a47e1fc0a5d9053ea27",
+        "classification": "ADAPT",
+        "provenance": "https://github.com/baitouwuya/any-hair",
+        "license": "Apache-2.0",
+        "attribution": "2026 baitouwuya",
+        "license_sha256": "7eb261278f5efb6a246fbfaf30883185674cb5325e5ce7a2565e73ebcde47169",
+        "reason": "Polygon locks to native CPU groom, ABI 101",
+        "compatibility": "Linux x86_64 GCC 14.2 C++20, Python 3.12.14, NumPy 2.2.6. No add-on."
+      },
+      {
+        "name": "Tokoya",
+        "version": "0.7.0",
+        "pin": "359bc6f035783481a8255e114f48386ff32a5a8f",
+        "classification": "EXTRACT",
+        "provenance": "https://github.com/ysk424/tokoya",
+        "license": "MIT",
+        "attribution": "2026 Yoshihiko Tsukamoto",
+        "license_sha256": "4f6d0f6b54158819106d30431513deaf2921f52be61091d7cf76a1d031d1de9d",
+        "reason": "Mask weights, spacing, variable follower length, direction and contact concepts",
+        "compatibility": "Independent implementation. Extension requires Blender 5.1, Windows x64 or macOS arm64."
+      },
+      {
+        "name": "XPBD-Hair",
+        "version": "0.2.2",
+        "pin": "456a573dfb67063e1983c3a3a592f552f3a93a38",
+        "classification": "REFERENCE",
+        "provenance": "https://github.com/ysk424/xpbd-hair",
+        "license": "MIT",
+        "attribution": "2026 Yoshihiko Tsukamoto",
+        "license_sha256": "4f6d0f6b54158819106d30431513deaf2921f52be61091d7cf76a1d031d1de9d",
+        "reason": "Future dynamics reference only",
+        "compatibility": "Windows Blender 5.2 NVIDIA CUDA and OptiX, no CPU backend used."
+      },
+      {
+        "name": "PositionBasedDynamics",
+        "version": "2.2.2",
+        "pin": "f8bf0670f95d94cd3231fedc3777c193dc369e02",
+        "classification": "ADAPT",
+        "provenance": "https://github.com/InteractiveComputerGraphics/PositionBasedDynamics",
+        "license": "MIT",
+        "attribution": "2015-present PositionBasedDynamics contributors",
+        "license_sha256": "825d46292692c501a88ddd745cddf69e2198b8354f44ae1f192627d79bad2ae7",
+        "reason": "Deferred hair dynamics",
+        "compatibility": "Existing PHY pin retained. Not loaded by HAIR-01."
+      }
+    ]
   }
 }

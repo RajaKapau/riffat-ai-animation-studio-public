@@ -61,3 +61,11 @@ Exact upstream commits and roles are in [experimental_phy02](knowledge/registrie
 - NatuPy 0.1.0, MIT, © 2026 るー (@ru__ru__ru__ru). LICENSE and THIRD_PARTY_NOTICES.md cover the model and Gait Motion contributors' MIT validation data respectively. Only synthetic input is used here. Respect the adult-only model restriction.
 - PositionBasedDynamics 2.2.2, MIT, © 2015-present PositionBasedDynamics contributors. Retain LICENSE. The local bridge uses bundled Eigen 3.4.0 headers under EIGEN_MPL2_ONLY. Keep Eigen contributors' header notices and extern/eigen/COPYING.README, COPYING.MPL2 and applicable permissive notices. No distribution of compiled code. GLFW (zlib), happly and ImGui (MIT), pybind (BSD-3-Clause) are outside this build.
 - Symplect3D 0.5.0, MIT, © 2026 tuzumi minami. Reference only. THIRD_PARTY_NOTICES.md, LICENSES/Arm-MIT.txt, LICENSES/NatuPy-MIT.txt, LICENSES/dependencies.txt and the coefficient sidecar cover its separate Rust graph and optional model. No code or coefficients imported.
+
+## HAIR-01
+
+Lihat [pin dan hash lisensi](knowledge/registries/dependencies.json) pada experimental_hair01. Tidak ada library biner, sumber eksternal, model atau extension yang dibundel.
+
+- [AnyHair](https://github.com/baitouwuya/any-hair/blob/5b5aa91734ba721471f22a47e1fc0a5d9053ea27/LICENSE), Copyright 2026 baitouwuya, Apache-2.0. Adapter independen memakai CLI serta API dari checkout asli. Tidak ditemukan berkas NOTICE terpisah pada pin tersebut. Pertahankan lisensi dan pemberitahuan sumber jika mendistribusikan komponen. oneTBB opsional Windows tidak dipakai.
+- [Tokoya](https://github.com/ysk424/tokoya/blob/359bc6f035783481a8255e114f48386ff32a5a8f/LICENSE) dan [XPBD-Hair](https://github.com/ysk424/xpbd-hair/blob/456a573dfb67063e1983c3a3a592f552f3a93a38/LICENSE), Copyright (c) 2026 Yoshihiko Tsukamoto, MIT. Konsep Tokoya ditulis ulang secara independen. XPBD-Hair hanya referensi. [Pemberitahuan upstream](https://github.com/ysk424/xpbd-hair/blob/456a573dfb67063e1983c3a3a592f552f3a93a38/THIRD_PARTY_NOTICES.md) membedakan pybind11 (BSD), CUDA dan OptiX (ketentuan NVIDIA). Modul native tersebut tidak digunakan.
+- PositionBasedDynamics tetap pada pin PHY. Tidak ditautkan ke builder rambut. Font DejaVu Sans sistem hanya dipakai untuk teks lembar perbandingan.

@@ -1,0 +1,643 @@
+{
+  "schema": "hair01/1",
+  "scope": "synthetic only",
+  "blender": "4.3.2",
+  "engine": "Cycles CPU",
+  "approval": "PENDING",
+  "actual_character": "NOT TESTED",
+  "native": {
+    "short": {
+      "A": {
+        "meshes": 67,
+        "vertices": 24597,
+        "triangles": 48768,
+        "guides": 66,
+        "fibers": 0,
+        "region_lock_ml": {
+          "front": 373.39782085657777,
+          "side": 406.6580800740167,
+          "crown": 207.53852324344066,
+          "rear": 891.1178739879753
+        },
+        "total_lock_ml": 1878.7122981620105,
+        "max_root_error_mm": 2.126563302340401e-05,
+        "max_turn_deg": 42.54371727472022,
+        "min_guide_step_mm": 9.687429893805245,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 106,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 1.024829242000001,
+        "iou": [
+          0.9776014772766132,
+          0.9791188139486323,
+          0.9796977777777778,
+          0.9773636519063088
+        ],
+        "mean_iou": 0.9784454302273331
+      },
+      "B": {
+        "meshes": 67,
+        "vertices": 15809,
+        "triangles": 31272,
+        "guides": 66,
+        "fibers": 0,
+        "region_lock_ml": {
+          "front": 445.6562895383494,
+          "side": 483.9781297267642,
+          "crown": 210.4138391186079,
+          "rear": 903.3241614270289
+        },
+        "total_lock_ml": 2043.3724198107504,
+        "max_root_error_mm": 2.126563302340401e-05,
+        "max_turn_deg": 42.54371727472022,
+        "min_guide_step_mm": 3.6303845794542746,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 113,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 1.2942064620000018,
+        "iou": [
+          0.9802753236079721,
+          0.9822882594474215,
+          0.9832177777777777,
+          0.9802773497688752
+        ],
+        "mean_iou": 0.9815146776505117
+      },
+      "C": {
+        "meshes": 67,
+        "vertices": 27257,
+        "triangles": 54168,
+        "guides": 66,
+        "fibers": 384,
+        "region_lock_ml": {
+          "front": 445.6562895383494,
+          "side": 483.9781297267642,
+          "crown": 247.4028270383456,
+          "rear": 1060.0090073351357
+        },
+        "total_lock_ml": 2237.046253638595,
+        "max_root_error_mm": 2.126563302340401e-05,
+        "max_turn_deg": 23.39001011266179,
+        "min_guide_step_mm": 3.6303845794542746,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 115,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 1.5967991830000017,
+        "iou": [
+          0.988566342598932,
+          0.9890929365438896,
+          0.9893817252033098,
+          0.9886009653236573
+        ],
+        "mean_iou": 0.9889104924174472
+      },
+      "geometry_sha256": "c22d2d20a001276a23766ce80bd8c5153a0acaec2f213e0e1816f3884e9d6959",
+      "original_scene_sha256": "727b3070de6dc7290e3309c3007dff40b55a882aa3da1b8c88e59c17fd3c5c8a",
+      "peak_rss_mib": 288.66015625,
+      "reload_equal": true,
+      "audit": {
+        "hair_sha256": "e40901c1edc94014a70af4b82b5cb8821922f58fdce954270e05587dc9591a0c",
+        "head_unchanged": true,
+        "fiber_cvs": 10948,
+        "inside_fiber_cvs": 0,
+        "fiber_root_max_mm": 2.2991056027876766e-05,
+        "min_fiber_spacing_mm": 0.14250074081044664,
+        "lock_coverage": {
+          "A": {
+            "front": {
+              "hits": 349,
+              "samples": 353,
+              "fraction": 0.9886685552407932
+            },
+            "side": {
+              "hits": 419,
+              "samples": 426,
+              "fraction": 0.9835680751173709
+            },
+            "crown": {
+              "hits": 570,
+              "samples": 717,
+              "fraction": 0.7949790794979079
+            },
+            "rear": {
+              "hits": 798,
+              "samples": 808,
+              "fraction": 0.9876237623762376
+            }
+          },
+          "B": {
+            "front": {
+              "hits": 350,
+              "samples": 353,
+              "fraction": 0.9915014164305949
+            },
+            "side": {
+              "hits": 421,
+              "samples": 426,
+              "fraction": 0.9882629107981221
+            },
+            "crown": {
+              "hits": 574,
+              "samples": 717,
+              "fraction": 0.800557880055788
+            },
+            "rear": {
+              "hits": 799,
+              "samples": 808,
+              "fraction": 0.9888613861386139
+            }
+          },
+          "C": {
+            "front": {
+              "hits": 350,
+              "samples": 353,
+              "fraction": 0.9915014164305949
+            },
+            "side": {
+              "hits": 421,
+              "samples": 426,
+              "fraction": 0.9882629107981221
+            },
+            "crown": {
+              "hits": 576,
+              "samples": 717,
+              "fraction": 0.803347280334728
+            },
+            "rear": {
+              "hits": 799,
+              "samples": 808,
+              "fraction": 0.9888613861386139
+            }
+          }
+        }
+      }
+    },
+    "medium": {
+      "A": {
+        "meshes": 67,
+        "vertices": 24597,
+        "triangles": 48768,
+        "guides": 66,
+        "fibers": 0,
+        "region_lock_ml": {
+          "front": 327.71392516987544,
+          "side": 509.83228793845194,
+          "crown": 236.80651667450388,
+          "rear": 1115.343441498218
+        },
+        "total_lock_ml": 2189.6961712810494,
+        "max_root_error_mm": 1.789085963821435e-05,
+        "max_turn_deg": 36.28339246396162,
+        "min_guide_step_mm": 9.398762071382661,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 96,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 1.2662393819999993,
+        "iou": [
+          0.9816155556704763,
+          0.9837873232058669,
+          0.9824531992176586,
+          0.9817678700734458
+        ],
+        "mean_iou": 0.982405987041862
+      },
+      "B": {
+        "meshes": 67,
+        "vertices": 15809,
+        "triangles": 31272,
+        "guides": 66,
+        "fibers": 0,
+        "region_lock_ml": {
+          "front": 390.828743256263,
+          "side": 606.4721404956755,
+          "crown": 240.09218790018497,
+          "rear": 1130.5458024412098
+        },
+        "total_lock_ml": 2367.938874093333,
+        "max_root_error_mm": 1.789085963821435e-05,
+        "max_turn_deg": 36.28339246396162,
+        "min_guide_step_mm": 3.523336747972832,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 101,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 0.3830550179999985,
+        "iou": [
+          0.984232429498281,
+          0.9839552628828264,
+          0.9862244327707611,
+          0.9844117571026032
+        ],
+        "mean_iou": 0.9847059705636179
+      },
+      "C": {
+        "meshes": 67,
+        "vertices": 27257,
+        "triangles": 54168,
+        "guides": 66,
+        "fibers": 384,
+        "region_lock_ml": {
+          "front": 390.828743256263,
+          "side": 606.4721404956755,
+          "crown": 282.2978748413458,
+          "rear": 1325.648800435002
+        },
+        "total_lock_ml": 2605.247559028286,
+        "max_root_error_mm": 1.789085963821435e-05,
+        "max_turn_deg": 15.618858822053122,
+        "min_guide_step_mm": 3.523336747972832,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 105,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 1.101487143,
+        "iou": [
+          0.9886146537925337,
+          0.9888763839087078,
+          0.9906497711287261,
+          0.9886137719139707
+        ],
+        "mean_iou": 0.9891886451859846
+      },
+      "geometry_sha256": "89d43e0f340a30147e3224ad1f1759315d9da13a8f85ac3227f4ea593053097c",
+      "original_scene_sha256": "45dbf2e1e56ba93835081f589a4b4c82e068264b9aa41dd874fbb48d0e7818d9",
+      "peak_rss_mib": 288.19921875,
+      "reload_equal": true,
+      "audit": {
+        "hair_sha256": "c82cfd1eb73168a11183fb377b30cd1557e18aeb7a203a4c1d44049f46c1a51e",
+        "head_unchanged": true,
+        "fiber_cvs": 10948,
+        "inside_fiber_cvs": 0,
+        "fiber_root_max_mm": 2.7758253082765808e-05,
+        "min_fiber_spacing_mm": 0.15817127077371398,
+        "lock_coverage": {
+          "A": {
+            "front": {
+              "hits": 352,
+              "samples": 353,
+              "fraction": 0.9971671388101983
+            },
+            "side": {
+              "hits": 419,
+              "samples": 426,
+              "fraction": 0.9835680751173709
+            },
+            "crown": {
+              "hits": 543,
+              "samples": 717,
+              "fraction": 0.7573221757322176
+            },
+            "rear": {
+              "hits": 805,
+              "samples": 808,
+              "fraction": 0.9962871287128713
+            }
+          },
+          "B": {
+            "front": {
+              "hits": 352,
+              "samples": 353,
+              "fraction": 0.9971671388101983
+            },
+            "side": {
+              "hits": 419,
+              "samples": 426,
+              "fraction": 0.9835680751173709
+            },
+            "crown": {
+              "hits": 547,
+              "samples": 717,
+              "fraction": 0.7629009762900977
+            },
+            "rear": {
+              "hits": 805,
+              "samples": 808,
+              "fraction": 0.9962871287128713
+            }
+          },
+          "C": {
+            "front": {
+              "hits": 352,
+              "samples": 353,
+              "fraction": 0.9971671388101983
+            },
+            "side": {
+              "hits": 419,
+              "samples": 426,
+              "fraction": 0.9835680751173709
+            },
+            "crown": {
+              "hits": 555,
+              "samples": 717,
+              "fraction": 0.7740585774058577
+            },
+            "rear": {
+              "hits": 806,
+              "samples": 808,
+              "fraction": 0.9975247524752475
+            }
+          }
+        }
+      }
+    },
+    "long": {
+      "A": {
+        "meshes": 67,
+        "vertices": 24597,
+        "triangles": 48768,
+        "guides": 66,
+        "fibers": 0,
+        "region_lock_ml": {
+          "front": 327.71392516987544,
+          "side": 585.4177709964847,
+          "crown": 273.09104795092526,
+          "rear": 1480.320967613133
+        },
+        "total_lock_ml": 2666.543711730418,
+        "max_root_error_mm": 1.789085963821435e-05,
+        "max_turn_deg": 41.4149484408366,
+        "min_guide_step_mm": 9.398762071382661,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 87,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 0.7852917099999992,
+        "iou": [
+          0.9836622542376028,
+          0.9806381544453598,
+          0.9812221315078817,
+          0.9836242109171928
+        ],
+        "mean_iou": 0.9822866877770093
+      },
+      "B": {
+        "meshes": 67,
+        "vertices": 15809,
+        "triangles": 31272,
+        "guides": 66,
+        "fibers": 0,
+        "region_lock_ml": {
+          "front": 390.828743256263,
+          "side": 695.7109227770412,
+          "crown": 276.86700569949596,
+          "rear": 1500.3510535861467
+        },
+        "total_lock_ml": 2863.757725318947,
+        "max_root_error_mm": 1.789085963821435e-05,
+        "max_turn_deg": 41.4149484408366,
+        "min_guide_step_mm": 3.523336747972832,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 92,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 0.5013920029999994,
+        "iou": [
+          0.9859954369238189,
+          0.9831929627550066,
+          0.9847360167276529,
+          0.9859949173607375
+        ],
+        "mean_iou": 0.984979833441804
+      },
+      "C": {
+        "meshes": 67,
+        "vertices": 27257,
+        "triangles": 54168,
+        "guides": 66,
+        "fibers": 384,
+        "region_lock_ml": {
+          "front": 390.828743256263,
+          "side": 695.7109227770412,
+          "crown": 325.34916575139886,
+          "rear": 1757.0660847826261
+        },
+        "total_lock_ml": 3168.9549165673293,
+        "max_root_error_mm": 1.789085963821435e-05,
+        "max_turn_deg": 20.597333623082903,
+        "min_guide_step_mm": 3.523336747972832,
+        "invalid_uv": 0,
+        "degenerate_faces": 0,
+        "winding_errors": 0,
+        "scalp_triangle_pairs": 0,
+        "cap_gap_rays": 0,
+        "cap_samples": 2304,
+        "allowed_overlap_pairs": 95,
+        "unexpected_overlap_pairs": 0,
+        "cpu_s": 0.9528511789999996,
+        "iou": [
+          0.9897100266983091,
+          0.9880885492751995,
+          0.9898924371154731,
+          0.9899130370287961
+        ],
+        "mean_iou": 0.9894010125294445
+      },
+      "geometry_sha256": "994059ff74602f3a023064a203a588b99777a414155f83b0408dcea4cc67e309",
+      "original_scene_sha256": "b28046b4be22506bbc35baed4d9fcb49cfde35916066cde48302686d30f57921",
+      "peak_rss_mib": 291.1953125,
+      "reload_equal": true,
+      "audit": {
+        "hair_sha256": "b186dfb9f99fd61d5325c2dcc0f6b5178ff8d60654ff4e2843185ad6d75a8925",
+        "head_unchanged": true,
+        "fiber_cvs": 10948,
+        "inside_fiber_cvs": 0,
+        "fiber_root_max_mm": 2.9043435745279567e-05,
+        "min_fiber_spacing_mm": 0.14317781048121025,
+        "lock_coverage": {
+          "A": {
+            "front": {
+              "hits": 352,
+              "samples": 353,
+              "fraction": 0.9971671388101983
+            },
+            "side": {
+              "hits": 417,
+              "samples": 426,
+              "fraction": 0.9788732394366197
+            },
+            "crown": {
+              "hits": 510,
+              "samples": 717,
+              "fraction": 0.7112970711297071
+            },
+            "rear": {
+              "hits": 795,
+              "samples": 808,
+              "fraction": 0.9839108910891089
+            }
+          },
+          "B": {
+            "front": {
+              "hits": 352,
+              "samples": 353,
+              "fraction": 0.9971671388101983
+            },
+            "side": {
+              "hits": 417,
+              "samples": 426,
+              "fraction": 0.9788732394366197
+            },
+            "crown": {
+              "hits": 515,
+              "samples": 717,
+              "fraction": 0.7182705718270572
+            },
+            "rear": {
+              "hits": 797,
+              "samples": 808,
+              "fraction": 0.9863861386138614
+            }
+          },
+          "C": {
+            "front": {
+              "hits": 352,
+              "samples": 353,
+              "fraction": 0.9971671388101983
+            },
+            "side": {
+              "hits": 417,
+              "samples": 426,
+              "fraction": 0.9788732394366197
+            },
+            "crown": {
+              "hits": 519,
+              "samples": 717,
+              "fraction": 0.7238493723849372
+            },
+            "rear": {
+              "hits": 797,
+              "samples": 808,
+              "fraction": 0.9863861386138614
+            }
+          }
+        }
+      }
+    }
+  },
+  "ex": {
+    "pin": "5b5aa91734ba721471f22a47e1fc0a5d9053ea27",
+    "params": {
+      "seed": 71,
+      "thread_count": 1,
+      "front_axis": "NEG_Y",
+      "strand_count": 1200,
+      "points_per_strand": 20
+    },
+    "cli_wall_s": 10.73406202300248,
+    "curves": 1280,
+    "points": 21504,
+    "guides": 80,
+    "repeat_equal": true,
+    "input_sha256": "02b4e8c958ee231dd8be25ca460d0b8e4f56826fd90fa1025b0f157b3ebce25a",
+    "coordinates_sha256": "6ffc7ed40c5335a160b0b0798d9fa71737a9715245e520cbc122ab96d5aedd47",
+    "exports": {
+      "exports/locks_xgen_scalp.obj": 330957,
+      "exports/locks_groom.abc": 637344,
+      "exports/locks_scalp.obj": 344101,
+      "exports/locks_xgen_maya_xgen.py": 42761,
+      "exports/locks_xgen.abc": 200825
+    },
+    "abi": 101,
+    "cpu_s": 7.802669211,
+    "peak_rss_mib": 78.38671875,
+    "smoke": {
+      "blender": "4.3.2",
+      "alembic": false,
+      "reload_equal": true,
+      "cycles_cpu": "200x200",
+      "strands": 1200,
+      "inside_cvs": 912,
+      "tested_cvs": 20221,
+      "max_root_mm": 9.381512142717838,
+      "median_root_mm": 2.9722897661849856
+    }
+  },
+  "bound": {
+    "pin": "5b5aa91734ba721471f22a47e1fc0a5d9053ea27",
+    "explicit_scalp": true,
+    "params": {
+      "seed": 71,
+      "thread_count": 1,
+      "front_axis": "NEG_Y",
+      "strand_count": 1200,
+      "points_per_strand": 20
+    },
+    "cli_wall_s": 12.79477611600305,
+    "curves": 1279,
+    "points": 27981,
+    "guides": 80,
+    "repeat_equal": true,
+    "input_sha256": "02b4e8c958ee231dd8be25ca460d0b8e4f56826fd90fa1025b0f157b3ebce25a",
+    "coordinates_sha256": "8650811955f55761a8e5ca7fc57ec0a9572130f5ff4b8a6cfeb72039d1719f56",
+    "exports": {
+      "exports/locks_xgen_scalp.obj": 915707,
+      "exports/locks_groom.abc": 818676,
+      "exports/locks_scalp.obj": 949520,
+      "exports/locks_xgen_maya_xgen.py": 47124,
+      "exports/locks_xgen.abc": 200889
+    },
+    "abi": 101,
+    "cpu_s": 9.199625094,
+    "peak_rss_mib": 83.546875,
+    "smoke": {
+      "blender": "4.3.2",
+      "alembic": false,
+      "reload_equal": true,
+      "cycles_cpu": "200x200",
+      "strands": 1199,
+      "inside_cvs": 2,
+      "tested_cvs": 26696,
+      "max_root_mm": 1.5333190788169308e-05,
+      "median_root_mm": 3.427267074584961e-06
+    }
+  },
+  "fitted": {
+    "corrected_cvs": 2,
+    "max_correction_mm": 0.95799294418891,
+    "blender": "4.3.2",
+    "alembic": false,
+    "reload_equal": true,
+    "cycles_cpu": "200x200",
+    "strands": 1199,
+    "inside_cvs": 0,
+    "tested_cvs": 26696,
+    "max_root_mm": 1.5333190788169308e-05,
+    "median_root_mm": 3.427267074584961e-06
+  }
+}

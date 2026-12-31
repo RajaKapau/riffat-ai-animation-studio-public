@@ -28,7 +28,7 @@ Ini batas tanggung jawab untuk integrasi berikutnya. Lokasi relatif terhadap rev
 |---|---|---|
 | Asset Intelligence | on_demand, dual/atlas.py | Sumber privat, hak dan hash → inventaris rig, UV, material dan kekurangan. Tahan aset tanpa izin. |
 | Character Builder | scene_runner, universal/prepare.py, ny67/native.py | Inventaris dan profil → rig Blender, mesh netral, peta bobot dan permukaan. Ukur volume lokal ulang per rig. |
-| Hair Reconstruction | r4/locks.py | Saat ini hanya dinamika kelompok pada geometri tersedia. Foto multi-angle → rambut baru masih backlog. |
+| Hair Reconstruction | r4/locks.py | Dinamika kelompok lama dipertahankan. HAIR-01 membangun geometri dari blueprint. Rekonstruksi foto multi-angle masih backlog. |
 | Motion Engine | ny67/animation.py, contact.py, r1/expression.py, bentham/r54d3 | Motion, morph dan kamera → track karakter dan objek pada satu jam, retarget, transisi, kontak tangan dan mulut. |
 | Physics Engine | universal, ny67/pmx_physics.py, r1, r2, r4 | Pose dan collider → deformasi torso, paha, rambut, telinga, kain dan aksesori. Bake sesudah pemeriksaan kontak. |
 | Hybrid Shader System | dual/sp_native.py, sp_cycles.py, r4/cycles_sp.py | Slot dan kanal → Eevee Native atau Cycles Enhanced. Hybrid NPR–PBR lintas game masih target. |
@@ -60,3 +60,7 @@ Setiap permintaan membawa versi kontrak dan adapter, ID job, ID objek stabil, ha
 [Production Runner](PRODUCTION_RUNNER.md) memilih backend di revisions/universal/prepare.py sebelum pengemasan. Pemanggilan historis tetap terpisah. [Adapter](../revisions/phy06/runner06.py) membuka salinan terverifikasi melalui Blender terisolasi. Pose Carrier 120 Hz menggerakkan solver yang dipilih. Legacy memakai proyeksi kontak eksternal saat perlu. Dual-Scale memakai mekanisme PHY-04 dan pemetaan PHY-05 tanpa perubahan. Keduanya melewati gate geometri yang sama.
 
 Pada 30 FPS, [skin06](../revisions/phy06/skin06.py) membangun transformasi linear per simpul dari bobot ternormalisasi dan matriks tiap bone relatif terhadap Carrier rest dan pose. Posisi rest dikonversi ke meter. Masker region dan pin dipilih artis. Konektivitas, skala per sumbu dan ray barycentric menentukan transfer serta pusat depan di mesh target. Volume dipulihkan relatif terhadap pose hasil skinning. Invers bagian linear menerjemahkan delta ke ruang shape key sebelum Armature. Tolak matriks runtuh atau terbalik. Panel mengikuti posisi terdaftar dengan koreksi normal dan pengecekan orientasi. Cocokkan posisi hasil evaluasi, pin, clearance dan persilangan BVH sebelum serta sesudah reload dalam proses baru. Hanya hasil dengan verified.json yang boleh masuk tahap review. [Bukti dan keterbatasan](PHY06.md) berlaku pada rig sintetis.
+
+## HAIR-01 · Geometri statis
+
+Masukan head-local dan metadata hak → [blueprint v1](../revisions/hair01/blueprint.schema.json) → pemilihan region semantik → sweep mesh dan guide → opsi serat native atau proses CLI AnyHair eksternal → validasi koordinat, kontak dan UV → objek Blender 4.3.2 pada collection terpisah. Sumber tidak diganti. Batas handoff untuk rig mendatang meliputi target, segitiga hit saat bind, titik lokal, arah awal guide, ID lock, region, layer dan urutan akar ke ujung. Hit dihitung ulang setiap kali topologi berubah. Lihat [hasil dan batas](HAIR01.md). Tanpa perubahan pada worker render atau solver PHY.

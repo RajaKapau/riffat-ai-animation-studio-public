@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / PHY-06-07 awaiting eligible rig and character review",
+  "priority": "HOLD / HAIR-01 review. No merge or HAIR-02.",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -261,5 +261,25 @@
     "evidence": "validation/phy06.json",
     "notes": "knowledge/PHY06.md",
     "closure": "Reusable integration complete. Character validation and approval open. HAIR and SHD on hold."
+  },
+  "hair_01": {
+    "branch": "hair-01",
+    "baseline": "0954e8e30d868314afa6afcb83bca07117d921b4",
+    "engineering": "PASS / original synthetic fixtures and pinned Linux CPU bridge only",
+    "modes": [
+      "enhance prepared mesh",
+      "replace semantic regions",
+      "build from blueprint"
+    ],
+    "schema": "revisions/hair01/blueprint.schema.json",
+    "backend": "Blender 4.3.2 native or AnyHair 1.4.3 CLI via NPZ",
+    "fallback": "Existing PMX hair and legacy dynamics",
+    "enabled_by_default": false,
+    "artistic": "PENDING",
+    "character": "NOT TESTED",
+    "automatic_reconstruction": false,
+    "evidence": "validation/hair01.json",
+    "notes": "knowledge/HAIR01.md",
+    "merge": "HOLD"
   }
 }
