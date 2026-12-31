@@ -5,7 +5,8 @@ Mulai dari [status](../STATUS.json). Baca satu jalur sesuai tugas.
 | Tugas | Dokumen atau entri |
 |---|---|
 | Body Size Level 1–10 | [relative_v1](RELATIVE.md) |
-| Production 002, Cycles, Elastic 1–20 dan keputusan aktif | [Gratia P2.R4](R4.md) · [Registri](../revisions/r4/registry.json) |
+| Production 002, penilaian akhir, paket Vast.ai dan pemulihan | [Gratia P2.R5](R5.md) · [Registri](../revisions/r5/registry.json) |
+| Production 002, karakter Cycles yang disetujui dan Elastic 1–20 | [Gratia P2.R4](R4.md) · [Registri](../revisions/r4/registry.json) |
 | Production 002, arsip Eevee dan Bounce | [Gratia P2.R3](R3.md) · [Registri](../revisions/r3/registry.json) |
 | Production 002, fondasi distribusi gerak dan tiga tampilan | [Gratia P2.R2](R2.md) · [Registri](../revisions/r2/registry.json) |
 | Production 002, arsip dua konfigurasi Bounce | [Gratia P2.R1](R1.md) |

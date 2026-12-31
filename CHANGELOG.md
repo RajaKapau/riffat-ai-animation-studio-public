@@ -1,5 +1,9 @@
 # Perubahan
 
+## P2.R5 · Midnight Royal Celebration
+
+Owner menyetujui karakter Cycles R4. [Kontrol v6](knowledge/R5.md) mengunci gerak dan menambahkan pencahayaan, koreksi lokal SDF, ornamen istana, jam, grafis perayaan 3D serta angka Cinzel Bold. Adaptasi R6.1 memvalidasi paket, memilih perangkat, melanjutkan PNG, menghasilkan MP4 tanpa audio dan memeriksa checksum. Tidak ada perubahan pada Bentham.
+
 ## P2.R4 · Gratia NewYear67
 
 [Kontrol v5](knowledge/R4.md) memindahkan Gratia ke Cycles setelah penolakan visual Eevee. Tambahkan respons torso 11–20 beserta kompatibilitas 1–10, kontur Size 10, distribusi kelenturan telinga dan rambut, pembatas mantel dan rumbai, registri dan manifes pemulihan. Pertahankan semua preset lama. Menunggu Artistic Approval.

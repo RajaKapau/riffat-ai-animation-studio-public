@@ -4,7 +4,7 @@ Pipeline animasi vertikal berbasis Blender untuk persiapan karakter, gerakan dan
 
 ## Production 002 · Gratia NewYear67
 
-[P2.R4](knowledge/R4.md) memakai Cycles Enhanced dari P2.1 B dengan adaptasi pencahayaan dan material Bentham. Owner menolak tampilan Eevee R3 untuk Gratia. [Kontrol v5](revisions/r4/gratia.json) menetapkan Size 10, Shape 6, Elastic 15 dan Bounce OFF. Gunakan preview raster CPU untuk gerak dan dua still Cycles untuk visual. Menunggu Artistic Approval. Media tetap privat.
+[Midnight Royal Celebration](knowledge/R5.md) mempertahankan karakter Cycles R4 yang disetujui. [Kontrol v6](revisions/r5/gratia.json) menyatukan panggung istana, jam astronomi, Cinzel Bold dan efek 3D. Paket privat sudah disiapkan untuk [satu perintah](revisions/r5/VAST.md) setelah peninjauan artistik akhir. Pengujian GPU masih tertunda. Tidak ada P2.5 terpisah.
 
 ## Mulai tanpa aset
 

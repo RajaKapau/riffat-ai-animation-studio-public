@@ -14,6 +14,6 @@ Validasi CPU sintetis lulus. Kedua fitur opsional. Berikutnya tunggu brief produ
 
 Owner menerima engineering DEV-02.1 dan menutup Bentham. Sasaran visual elastisitas pada Bentham belum tercapai. Semua level tetap opt-in. Elastic 9 pada Gratia P2.4 digantikan Elastic 10 pada P2.R1.
 
-## Production 002 · Gratia · P2.R4
+## Production 002 · Gratia · P2.R5
 
-Owner menolak Eevee untuk Production 002. [Migrasi Cycles](knowledge/R4.md) menggunakan kembali produksi Gratia dan NewYear67. Tinjau wajah, rambut, material, respons telinga, keseimbangan gerak, persilangan kain dan gigitan. Tunggu Artistic Approval. P2.5, render produksi penuh dan publikasi belum disetujui. Eevee tetap tersedia untuk proyek lain.
+Owner menyetujui karakter Cycles R4 dan arah artistik [Midnight Royal Celebration](knowledge/R5.md). Peninjauan akhir memakai satu preview dan still F239. Setelah persetujuan owner, gunakan langsung paket privat yang telah diekstrak dan diuji pada CPU. GPU, biaya aktual, render penuh dan publikasi masih di luar tugas ini. Tidak ada tahap P2.5 terpisah.
