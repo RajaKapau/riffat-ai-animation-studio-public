@@ -61,3 +61,42 @@ Sebanyak 19 berkas r4original dari arsip pemulihan dikecualikan karena izin redi
 ## P2.R2 · Gratia
 
 Gunakan [manifes](../revisions/r2/recovery-manifest.json) untuk memeriksa SHA-256 arsip privat sebelum ekstraksi di lokasi baru. Periksa nama, ukuran dan hash entri terhadap recovery-private.json. Pertahankan Gratia-R2.blend dan seluruh white/ bersama. Buka tanpa autoexec di Blender 5.2.6 LTS dan pilih satu dari tiga scene. Untuk merekonstruksi dari PMX, sumber berizin dan pemetaan privat tetap diperlukan. Lihat [prosedur](R2.md) sebelum mengubah pose atau parameter.
+
+## PHY-05 · Pemulihan eksperimen
+
+Ikuti prasyarat dan commit eksternal [PHY-02](PHY02.md#reproduksi-terisolasi) serta [kontrak PHY-05](PHY05.md). Gunakan Blender 4.3.2 dan lingkungan CPU yang sama. Semua jalur work dan cache harus privat, di luar Git. Jika cache PHY-04 tidak tersedia buat ulang hanya dua input gabungan. Hash berbeda harus ditelusuri terhadap versi dan platform, jangan melewati pemeriksaan.
+
+```bash
+set -eu
+test "$(git -C "$NAT" rev-parse HEAD)" = 1a670c3200bfa291daf37f8d082a164c81fd90ea
+test -z "$(git -C "$NAT" status --porcelain)"
+work=$(mktemp -d)
+export PBD_SRC PHY_LIB="$work/phy.so" PYTHONPATH="$NAT/src" OPENBLAS_NUM_THREADS=1
+bash revisions/phy02/build.sh
+prior=${PRIOR:-"$work/p4"}
+mkdir -p "$prior"
+for hz in 60 120; do
+  if ! test -f "$prior/combined-$hz.npz" || ! test -f "$prior/residual-combined-$hz.npy"; then
+    PYTHONPATH="revisions/phy04:$PYTHONPATH" python - "$prior" "$hz" <<'PY'
+from pathlib import Path
+import sys, numpy as np, fixture, internal
+root,h=Path(sys.argv[1]),int(sys.argv[2])
+if not (root/f'combined-{h}.npz').exists():
+    fixture.reference((root,'combined',h))
+g=np.load(root/f'combined-{h}.npz')['general']
+u,_=internal.dual(fixture.p3.prev.Fixture(),g,h)
+np.save(root/f'residual-combined-{h}.npy',u)
+PY
+  fi
+done
+p=revisions/phy05
+python "$p/anchor.py" "$prior" "$work"
+python "$p/sweep05.py" "$prior" "$work"
+python "$p/pipeline.py" "$work/final" --levels 8 8 5
+python "$p/evidence.py" "$work" "$work/PHY-05.json"
+python "$p/movie05.py" "$work" "$work/PHY-05.mp4"
+ffmpeg -v error -xerror -i "$work/PHY-05.mp4" -f null -
+python tests/check.py
+```
+
+Untuk salinan yang memenuhi kontrak, gunakan pipeline.py dengan direktori baru dan --input /path/to/copy.blend. Urutan --levels adalah GMI IMI IMA. OFF dipilih per kontrol. --allow-extreme memberi akses uji 11–20 tanpa menonaktifkan gate. Pertahankan input, profil dan hasil validasi proyek di penyimpanan privat. Jangan mengganti solver saat verifikasi gagal.

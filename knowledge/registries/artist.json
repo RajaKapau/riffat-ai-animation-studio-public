@@ -341,5 +341,165 @@
       "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
       "experimental": "Uncalibrated changes blocked"
     }
+  },
+  "dual_scale": {
+    "schema": "dual_scale/v1",
+    "enabled_by_default": false,
+    "fallback": "legacy Elastic Flexibility 1–20 unchanged",
+    "primary": [
+      1,
+      10
+    ],
+    "extreme": [
+      11,
+      20
+    ],
+    "extreme_requires_opt_in": true,
+    "labels": {
+      "1": "very weak / very small",
+      "3": "weak / small",
+      "5": "moderate",
+      "7": "strong / large",
+      "10": "very strong / very large"
+    },
+    "controls": {
+      "GMI": {
+        "name": "General Motion Intensity",
+        "unit": "PHY-03 C displacement multiplier",
+        "mapping": "L/8 before contact and volume projection",
+        "off": "zero General and Internal"
+      },
+      "IMI": {
+        "name": "Internal Motion Intensity",
+        "unit": "center residual / General peak ratio",
+        "mapping": "L/4 before contact and volume projection",
+        "off": "zero Internal"
+      },
+      "IMA": {
+        "name": "Internal Motion Area",
+        "unit": "Gaussian sigma in mm on normalized 400 mL proxy",
+        "mapping": "19*(19/12)^((L-5)/4), limited to available front radius",
+        "off": "zero Internal"
+      }
+    },
+    "levels": {
+      "1": {
+        "GMI": 0.125,
+        "IMI": 0.25,
+        "IMA": 12.0
+      },
+      "2": {
+        "GMI": 0.25,
+        "IMI": 0.5,
+        "IMA": 13.460907341
+      },
+      "3": {
+        "GMI": 0.375,
+        "IMI": 0.75,
+        "IMA": 15.099668871
+      },
+      "4": {
+        "GMI": 0.5,
+        "IMI": 1.0,
+        "IMA": 16.937936962
+      },
+      "5": {
+        "GMI": 0.625,
+        "IMI": 1.25,
+        "IMA": 19.0
+      },
+      "6": {
+        "GMI": 0.75,
+        "IMI": 1.5,
+        "IMA": 21.31310329
+      },
+      "7": {
+        "GMI": 0.875,
+        "IMI": 1.75,
+        "IMA": 23.907809045
+      },
+      "8": {
+        "GMI": 1.0,
+        "IMI": 2.0,
+        "IMA": 26.81840019
+      },
+      "9": {
+        "GMI": 1.125,
+        "IMI": 2.25,
+        "IMA": 30.083333333
+      },
+      "10": {
+        "GMI": 1.25,
+        "IMI": 2.5,
+        "IMA": 33.745746876
+      },
+      "11": {
+        "GMI": 1.375,
+        "IMI": 2.75,
+        "IMA": 37.854030988
+      },
+      "12": {
+        "GMI": 1.5,
+        "IMI": 3.0,
+        "IMA": 42.462466968
+      },
+      "13": {
+        "GMI": 1.625,
+        "IMI": 3.25,
+        "IMA": 47.631944444
+      },
+      "14": {
+        "GMI": 1.75,
+        "IMI": 3.5,
+        "IMA": 53.430765887
+      },
+      "15": {
+        "GMI": 1.875,
+        "IMI": 3.75,
+        "IMA": 59.935549064
+      },
+      "16": {
+        "GMI": 2.0,
+        "IMI": 4.0,
+        "IMA": 67.232239366
+      },
+      "17": {
+        "GMI": 2.125,
+        "IMI": 4.25,
+        "IMA": 75.41724537
+      },
+      "18": {
+        "GMI": 2.25,
+        "IMI": 4.5,
+        "IMA": 84.598712654
+      },
+      "19": {
+        "GMI": 2.375,
+        "IMI": 4.75,
+        "IMA": 94.897952685
+      },
+      "20": {
+        "GMI": 2.5,
+        "IMI": 5.0,
+        "IMA": 106.451045663
+      }
+    },
+    "off": "OFF",
+    "preset": {
+      "name": "PHY04_B_APPROVED",
+      "levels": {
+        "GMI": 8,
+        "IMI": 8,
+        "IMA": 5
+      },
+      "scope": "synthetic only",
+      "source": "revisions/phy04/controls.json"
+    },
+    "internal_fixed": {
+      "persistence_target": 3,
+      "normalization": "per block, full clip, same center as PHY-04"
+    },
+    "limits": "400 mL proxy only. Check contact, pins, inversions, strain <=41% and volume for each combination and target. No automatic Body Size mapping.",
+    "validation": "validation/phy05.json"
   }
 }

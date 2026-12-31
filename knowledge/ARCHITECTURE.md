@@ -50,3 +50,7 @@ Setiap permintaan membawa versi kontrak dan adapter, ID job, ID objek stabil, ha
 | Material adapter | Slot semantik, UV, normal, tangen, peta kanal dan ruang warna, profil game, engine dan versi Blender | Graf node per slot, daftar tekstur dan atribut yang hilang. Uji seam, alpha, normal, identitas wajah, mata dan rambut pada cahaya terkunci. |
 
 [Registri parameter](registries/artist.json) menentukan versi dan sumber nilai. Resolusi dimulai dari preset eksplisit, lalu registry.json beserta extends relatif terhadap file induk. Gunakan pembaca lama untuk data lama. Tolak siklus, versi hilang dan konflik. Nilai snapshot di STATUS.json hanya untuk pelaporan. Metadata persetujuan terbaru mengikuti keputusan owner di STATUS.json. Ikuti [Open-Source First](../THIRD_PARTY_NOTICES.md) sebelum membuat adapter.
+
+## PHY-05 · Adapter Dual-Scale opsional
+
+[Registri](registries/artist.json) → profil eksplisit dan gate ekstrem → matriks dunia bone dalam SI → General PHY-03 C → GMI dan proyeksi kontak/volume → medan relatif PHY-04 dengan lebar IMA dan normalisasi IMI → pemeriksaan proxy → transfer barycentric ke region bertopologi terverifikasi → koreksi volume dan panel → bake shape key sebelum Armature → evaluasi BVH serta reopen. Blender mengelola rig dan rendering Cycles. Host CPU menjalankan solver eksternal tanpa menyalin dependensi ke scene. Kontrak file, batas dan jalur pemulihan ada di [PHY-05](PHY05.md) dan [Recovery](RECOVERY.md). Hasil gagal tidak boleh dikirim. Legacy Elastic tetap terpisah.

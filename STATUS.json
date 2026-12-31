@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / PHY-04 owner visual review",
+  "priority": "HOLD / PHY-05 ChatGPT review before merge",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -225,10 +225,23 @@
     "baseline": "48e32d95b07cd985941974dbfcc202d0ce1fadbd",
     "scope": "400 mL synthetic blocks / offline only",
     "engineering": "PASS / paired native-rate geometry gates",
-    "artistic_approval": "PENDING",
+    "artistic_approval": "APPROVED / Candidate B synthetic geometry only",
     "production_enabled": false,
     "controls": "revisions/phy04/controls.json",
     "evidence": "validation/phy04.json",
     "notes": "knowledge/PHY04.md"
+  },
+  "phy_05": {
+    "branch": "phy-05",
+    "baseline": "34f636245b761445df8efe9599a88ded7993c031",
+    "production_enabled": false,
+    "scope": "opt-in / neutral 400 mL proxy / prepared rig copy",
+    "engineering": "PASS for synthetic reference, individual primary test points and rejection gates",
+    "unsafe": "11 of 46 trials blocked, including 10/10/10 at 120 Hz",
+    "artistic_approval": "PHY-04 B SYNTHETIC REFERENCE ONLY",
+    "character_validation": "PENDING",
+    "registry": "knowledge/registries/artist.json#/dual_scale",
+    "evidence": "validation/phy05.json",
+    "notes": "knowledge/PHY05.md"
   }
 }

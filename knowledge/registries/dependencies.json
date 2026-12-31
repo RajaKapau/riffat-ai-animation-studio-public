@@ -464,5 +464,13 @@
     "regression_coverage": "revisions/phy03/test_phy03.py",
     "evidence": "validation/phy03.json",
     "fallback": "Stop experiment on missing pin. Legacy production unchanged."
+  },
+  "experimental_phy05": {
+    "inherits": "experimental_phy03",
+    "scope": "PHY04 B unchanged reference. No new external dependency. NatuPy adult-only. Symplect3D not loaded.",
+    "compatibility": "CPU synthetic 400 mL only. Blender 4.3.2 shape keys and Cycles smoke. Prepared real character validation pending.",
+    "regression_coverage": "revisions/phy05/test_phy05.py",
+    "evidence": "validation/phy05.json",
+    "fallback": "Reject incompatible rigs or parameters before release. Legacy Elastic remains available."
   }
 }
