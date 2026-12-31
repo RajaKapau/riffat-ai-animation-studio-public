@@ -4,7 +4,11 @@ Pipeline animasi vertikal berbasis Blender untuk persiapan karakter, gerakan dan
 
 ## Production 002 · Gratia NewYear67
 
-[Midnight Royal Celebration](knowledge/R5.md) mempertahankan karakter Cycles R4 yang disetujui. [Kontrol v6](revisions/r5/gratia.json) menyatukan panggung istana, jam astronomi, Cinzel Bold dan efek 3D. Paket privat sudah disiapkan untuk [satu perintah](revisions/r5/VAST.md) setelah peninjauan artistik akhir. Pengujian GPU masih tertunda. Tidak ada P2.5 terpisah.
+Owner menyetujui [Midnight Royal Celebration](knowledge/R5.md) dan berhasil menjalankan [runner](revisions/r5/VAST.md) di Vast.ai dengan RTX 5060 Ti 16 GB dan OptiX. Final.mp4 telah diverifikasi dan diunduh. P2.R5 selesai.
+
+## SYS-06
+
+Mulai dari [ulasan produksi](knowledge/PRODUCTION.md), [arsitektur Blender/Cycles](knowledge/ARCHITECTURE.md), [parameter](knowledge/registries/artist.json) dan [Open-Source First](THIRD_PARTY_NOTICES.md). [Backlog](ROADMAP.md) menunggu audit ChatGPT.
 
 ## Mulai tanpa aset
 

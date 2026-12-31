@@ -3,12 +3,22 @@ name: riffat-animation-studio
 description: Menjalankan dan memeriksa pipeline Blender Riffat dengan aset eksternal berizin.
 ---
 
+## Open-Source First · SYS-06
+
+Search → Audit → Select → Adapt → Integrate → Validate → Reuse.
+
+ChatGPT mencari repositori, SKILL.md, pustaka, plugin, paper dan algoritma, mengaudit awal kode, lisensi serta hak penggunaan, memilih teknologi dan algoritma, merancang integrasi dan menetapkan urutan eksekusi. Codex menerima seleksi, memeriksa dokumentasi teknis dan kompatibilitas aktual, mengimplementasikan integrasi, menjalankan pengujian engineering, benchmark dan regresi, memproses Blender, mengemas dan melakukan QC teknis. Codex tidak mencari secara luas atau memilih pengganti sendiri. Jika gagal, simpan versi, lingkungan, reproduksi, bukti dan dampak, lalu laporkan ke ChatGPT. Tunggu seleksi dan persetujuan baru sebelum mengganti dependency.
+
+Klasifikasikan ADOPT, ADAPT, EXTRACT, REFERENCE, BENCHMARK atau REJECT. Catat provenance, pin versi/commit, lisensi, atribusi, alasan, kompatibilitas, cakupan regresi dan fallback sebelum integrasi. Audit hak aset secara terpisah.
+
+Gunakan [kebijakan](THIRD_PARTY_NOTICES.md), [dependensi](knowledge/registries/dependencies.json) dan [registri parameter](knowledge/registries/artist.json) sebelum mengubah profil. Resolusi melalui schema dan path preset terkunci. Jangan mewariskan angka Gratia atau mengonversi G30 secara otomatis. Blender menangani perakitan, rig dan bake. Cycles menjadi fondasi render. Pertahankan adapter Eevee untuk kompatibilitas. Ikuti [kontrak](knowledge/ARCHITECTURE.md) dan [standar pengiriman](knowledge/RECOVERY.md) sebelum approval akhir. Pisahkan PASS engineering, keputusan artistik, bukti produksi dan keterbatasan. Modul backlog menunggu audit dan execution order ChatGPT.
+
 # Prosedur
 
 1. Kenali target dari STATUS.json, ASSETS.json dan knowledge/INDEX.md. Gunakan Python biasa untuk orkestrasi dan Python Blender untuk modul bpy.
 2. Untuk karakter baru, petakan rig, tangen, UV, material dan skala. Pisahkan parameter karakter, motion, kamera dan profil. Periksa rights dan hash sebelum impor. Jangan memindahkan bobot atau indeks vertex Bentham ke karakter lain.
 3. Validasi bentuk netral, kontak, perubahan arah, kontur dan retarget. Ukur grid musik terpisah dari onset. Pertahankan titik awal rotasi. Jalankan uji geometri dari hasil ekstraksi, periksa pose, kamera, strain dan kontak. Pisahkan persetujuan visual dari hasil numerik.
-4. Untuk produksi yang sama ikuti knowledge/RECOVERY.md. Basis driver 4 dengan koreksi G30 menghasilkan Bounce 3 efektif. Gunakan graf Pearlescent, plate RGBA dan komposit MG-B. Verifikasi PNG, audio dan frame sebelum encoding. Blender manual menghasilkan karakter transparan saja.
+4. Khusus Bentham V3 ikuti knowledge/RECOVERY.md. Basis driver 4 dengan koreksi G30 menghasilkan Bounce 3 efektif. Gunakan graf Pearlescent, plate RGBA dan komposit MG-B. Verifikasi PNG, audio dan frame sebelum encoding. Blender manual menghasilkan karakter transparan saja.
 5. Jalankan python tests/check.py dan catat jumlah skip. Pakai tools/storage.py --dry-run untuk inventaris. Jangan melemahkan pengaman remote atau menganggap hasil lama sebagai pengukuran baru.
 
 ## Pengembangan publik
@@ -35,10 +45,10 @@ Gunakan [tabel resmi](revisions/universal/relative_v1.json) hanya saat versi rel
 
 ## Production 002 · Gratia NewYear67
 
-Owner menyetujui karakter Cycles R4 dan arah artistik Midnight Royal Celebration. Ikuti [R5](knowledge/R5.md), [profil terkunci](revisions/r5/gratia.json), [registri](revisions/r5/registry.json) dan [manifes](revisions/r5/recovery-manifest.json). Pertahankan Body Size 10 (150% volume lokal), Shape 6, Elastic 15/20, Bounce OFF, Hair 7, Cloth dan Accessory 8, telinga dan paha R4. Kunci rig, geometri, ekspresi, gerak, kamera dan timing F000–239. Pertahankan Cycles, Cinzel Bold sebagai mesh, puding asli, jam astronomi dan grafis 3D. Evaluasi kontak F141–156, jejak F184–201, perayaan F202–239, senyum penutup serta sorotan pada F239. Gunakan MP4 raster CPU untuk gerak dan still Cycles untuk material.
+Owner menyetujui hasil akhir Midnight Royal Celebration dan melaporkan render Vast.ai berhasil. Ikuti [R5](knowledge/R5.md), [profil terkunci](revisions/r5/gratia.json), [registri](revisions/r5/registry.json) dan [manifes](revisions/r5/recovery-manifest.json). Pertahankan Body Size 10 (150% volume lokal), Shape 6, Elastic 15/20, Bounce OFF, Hair 7, Cloth dan Accessory 8, telinga R1 +2 dan paha R1 +1. Kunci rig, geometri, ekspresi, gerak, kamera dan timing F000–239. Pertahankan Cycles, Cinzel Bold sebagai mesh, puding asli, jam astronomi dan grafis 3D. Evaluasi kontak F141–156, jejak F184–201, perayaan F202–239, senyum penutup serta sorotan pada F239. Gunakan MP4 raster CPU untuk gerak dan still Cycles untuk material.
 
 Gunakan ZIP R5 privat secara langsung sesudah persetujuan visual akhir. Periksa SHA-256 dan ekstrak. Lihat [prosedur Vast.ai](revisions/r5/VAST.md). Scene.blend sudah menyimpan material, aksi, tekstur dan panggung. Tidak ada tahap P2.5 terpisah. Produksi memakai Blender 5.2.6, High, satu GPU, OptiX lalu CUDA sebelum ada frame produksi, PNG 0000–0239, MP4 H.264 tanpa audio. Pertahankan frames/ beserta kunci backend dan berkas verifikasi untuk resume. Jangan memulai sewa, billing, render produksi atau publikasi secara otomatis.
 
-Untuk karakter lain pilih versi kontrol secara eksplisit. Pisahkan skala historis dari relative_v1. Tentukan carrier, batas area, lapisan, pin dan proksi volume dalam ruang rig baru. Validasi satuan dan masker PMX. Uji jangkauan tangan, dukungan properti, titik gigitan, visibilitas dan batas kamera sepanjang gerak. Periksa geometri sesudah membuka ulang scene. Bedakan uji proxy, pemeriksaan permukaan, observasi preview ringan dan render engine terpilih. Simpan media serta aset di penyimpanan privat. Dilarang mendistribusikan ulang NewYear67. Izin komersial tidak terkonfirmasi. Tunggu persetujuan owner atas hasil R5.
+Untuk karakter lain pilih versi kontrol secara eksplisit. Pisahkan skala historis dari relative_v1. Tentukan carrier, batas area, lapisan, pin dan proksi volume dalam ruang rig baru. Validasi satuan dan masker PMX. Uji jangkauan tangan, dukungan properti, titik gigitan, visibilitas dan batas kamera sepanjang gerak. Periksa geometri sesudah membuka ulang scene. Bedakan uji proxy, pemeriksaan permukaan, observasi preview ringan dan render engine terpilih. Simpan media serta aset di penyimpanan privat. Dilarang mendistribusikan ulang NewYear67. Izin komersial tidak terkonfirmasi.
 
 Sebelum mengatur intensitas, ukur simpangan mesh dalam ruang induk sepanjang klip. Pisahkan area bebas, penambat, struktur dan bagian tertutup. Audit kontribusi rig, pakaian, collider, jeda dan pemulihan. Perubahan ukuran memerlukan evaluasi ulang proksi volume, lapisan, tumbukan dan hasil bake. Validasi gerak bersama dan kesetaraan geometri setiap scene setelah berkas dibuka ulang. Laporkan persilangan segitiga, kandidat terlihat dari kamera dan artefak yang terkonfirmasi secara terpisah. Sampel still terbatas tidak membuktikan kestabilan seluruh klip.

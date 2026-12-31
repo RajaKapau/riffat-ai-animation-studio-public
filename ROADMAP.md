@@ -14,6 +14,109 @@ Validasi CPU sintetis lulus. Kedua fitur opsional. Berikutnya tunggu brief produ
 
 Owner menerima engineering DEV-02.1 dan menutup Bentham. Sasaran visual elastisitas pada Bentham belum tercapai. Semua level tetap opt-in. Elastic 9 pada Gratia P2.4 digantikan Elastic 10 pada P2.R1.
 
-## Production 002 · Gratia · P2.R5
+## SYS-06 · Konsolidasi selesai
 
-Owner menyetujui karakter Cycles R4 dan arah artistik [Midnight Royal Celebration](knowledge/R5.md). Peninjauan akhir memakai satu preview dan still F239. Setelah persetujuan owner, gunakan langsung paket privat yang telah diekstrak dan diuji pada CPU. GPU, biaya aktual, render penuh dan publikasi masih di luar tugas ini. Tidak ada tahap P2.5 terpisah.
+Bentham Final V3 dan Gratia P2.R5 telah disetujui dan dirender. Lihat [ulasan](knowledge/PRODUCTION.md). Tidak ada P2.5. Pengembangan berhenti sampai ChatGPT menyerahkan audit dan urutan eksekusi. Status shortlist berlaku juga untuk penggunaan baru atas teknologi yang pernah dipakai di lingkup lain.
+
+## Development backlog
+
+PHY didahulukan. HAIR dan SHD berprioritas tinggi. AST menunggu audit hak.
+
+### PHY — Next-generation Elastic Dynamics
+
+Prioritas tertinggi.
+
+Kandidat riset awal dari ChatGPT:
+
+- https://github.com/mino-minomushi/NatuPy
+- https://github.com/tuzuminami/symplect3d
+- https://github.com/InteractiveComputerGraphics/PositionBasedDynamics
+- https://github.com/sofa-framework/sofa
+
+Status: PENDING CHATGPT DEEP AUDIT.
+
+Instalasi dan integrasi ditunda.
+
+Target: motion-driven volumetric deformation, layered elasticity, inertia, damping, volume preservation dan clothing interaction.
+
+### HAIR — Reference-Based Hair Reconstruction
+
+Prioritas tinggi.
+
+Target:
+
+- Rekonstruksi rambut dari foto multi-angle.
+- Scalp dan hairline reconstruction.
+- Guide curves dan hair clumps.
+- Stylized hair geometry.
+- Automatic rigging.
+- Strand-group dynamics.
+- Reference matching dan visual QC.
+
+Kandidat riset awal:
+
+- https://github.com/baitouwuya/any-hair
+- https://github.com/ysk424/tokoya
+- https://github.com/ysk424/xpbd-hair
+- https://github.com/eth-ait/NeuralHaircut
+
+Status: PENDING CHATGPT DEEP AUDIT.
+
+### SHD — Hybrid NPR–PBR Shader System
+
+Prioritas tinggi.
+
+Target:
+
+- Anime face dan hair identity.
+- Game-specific facial shading.
+- Stylized eye rendering.
+- Realistic body skin.
+- Physically based fabric, velvet, satin, fur dan metal.
+- Controlled anime lighting dan shadows.
+- Cycles compatibility.
+
+Kandidat riset awal:
+
+- https://github.com/PaoloESAN/gacha-setup
+- https://github.com/tukic77/ZZZ-ice-Shader
+- https://github.com/congyuxiaoyoudao/Endfield_Character_Rendering
+- https://github.com/chris0214/Arknights-Endfield-MME-Shader
+
+Status: PENDING CHATGPT DEEP AUDIT.
+
+### AST — Asset Intelligence
+
+Target: mengurangi ketergantungan terhadap model PMX hasil konversi komunitas.
+
+Kandidat referensi:
+
+- https://github.com/m4urlclo0/ZZZ-Assets
+- https://github.com/bmjoy/ZZZStudio
+- https://github.com/microruri/Endfield-Studio
+
+Hak penggunaan aset harus diperiksa secara terpisah dari lisensi kode.
+
+### MOT — Motion Reconstruction
+
+Target: kemampuan menghasilkan atau memperbaiki motion berdasarkan video referensi.
+
+Status: BACKLOG.
+
+### ASE — Attention & Surprise Engine
+
+Target:
+
+- Chibi Pop-up.
+- Megaphone Reaction.
+- Headpat & Hearts.
+- Screen Peek.
+- Unexpected visual events.
+- Beat-aware event placement.
+- CPU-based compositing tanpa render ulang Blender.
+
+Status: DEFERRED — WAITING FOR COMFYUI CHARACTER ASSETS.
+
+Kandidat teknologi awal: layered PNG/SVG, Remotion, Inochi2D, Synfig dan FFmpeg.
+
+Seluruh kandidat dalam backlog adalah shortlist awal, bukan dependency yang sudah disetujui.

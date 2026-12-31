@@ -1,0 +1,419 @@
+{
+  "version": "SYS-06/1",
+  "resolution": "Join each item to scopes[scope]. Coverage applies to pipeline paths, not standalone audits. No installation implied.",
+  "host_boundary": "R5 requests CPython 3.13, system FFmpeg and NVIDIA driver/OptiX or CUDA. Exact host builds including preinstalled uv unknown. Capture and verify before reuse. See THIRD_PARTY_NOTICES.md for OS, codec and wheel notices. No host redistribution.",
+  "scopes": {
+    "r5": {
+      "compatibility": "Owner run confirmed as package, individual host versions not attested",
+      "regression_coverage": "revisions/r5/test_royal.py",
+      "fallback": "Preserve original private package and resume only with matching host lock"
+    },
+    "bentham/r61": {
+      "compatibility": "V3 owner run, isolated from R5",
+      "regression_coverage": "revisions/bentham/r61/test_final.py",
+      "fallback": "Restore original V3 environment and package"
+    },
+    "cpu": {
+      "compatibility": "Local regression snapshot only",
+      "regression_coverage": "tests/check.py",
+      "fallback": "Restore isolated CPU environment"
+    },
+    "dual": {
+      "compatibility": "Historical stills only",
+      "regression_coverage": "validation/p21-gratia.json",
+      "fallback": "Keep approved baked material, block new import"
+    },
+    "prep": {
+      "compatibility": "Offline authoring only, no runtime install",
+      "regression_coverage": "validation/p2r5.json",
+      "fallback": "Retain approved bake and mesh, block rebuild"
+    },
+    "legacy": {
+      "compatibility": "Archived, current compatibility unknown",
+      "regression_coverage": "No current integration coverage",
+      "fallback": "Disable optional path and preserve prior scene"
+    }
+  },
+  "items": [
+    {
+      "name": "attrs",
+      "pin": "26.1.0",
+      "license": "MIT",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/attrs/26.1.0/",
+      "attribution": "attrs project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "bpy",
+      "pin": "5.2.6",
+      "license": "GPL-2.0-or-later",
+      "reason": "Blender scene and Cycles backend",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/bpy/5.2.6/",
+      "attribution": "bpy project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "cattrs",
+      "pin": "26.2.1",
+      "license": "MIT",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/cattrs/26.2.1/",
+      "attribution": "cattrs project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "certifi",
+      "pin": "2026.11.20",
+      "license": "MPL-2.0",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/certifi/2026.11.20/",
+      "attribution": "certifi project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "charset-normalizer",
+      "pin": "3.5.3",
+      "license": "MIT",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/charset-normalizer/3.5.3/",
+      "attribution": "charset-normalizer project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "cython",
+      "pin": "3.3.2",
+      "license": "Apache-2.0",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/cython/3.3.2/",
+      "attribution": "cython project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "idna",
+      "pin": "3.22",
+      "license": "BSD-3-Clause",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/idna/3.22/",
+      "attribution": "idna project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "numpy",
+      "pin": "2.6.0",
+      "license": "BSD-3-Clause",
+      "reason": "Array operations",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/numpy/2.6.0/",
+      "attribution": "numpy project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "pillow",
+      "pin": "13.0.0",
+      "license": "MIT-CMU",
+      "reason": "Image IO",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/pillow/13.0.0/",
+      "attribution": "pillow project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "requests",
+      "pin": "2.34.2",
+      "license": "Apache-2.0",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/requests/2.34.2/",
+      "attribution": "requests project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "typing-extensions",
+      "pin": "4.16.0",
+      "license": "PSF-2.0",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/typing-extensions/4.16.0/",
+      "attribution": "typing-extensions project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "urllib3",
+      "pin": "2.8.1",
+      "license": "MIT",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/urllib3/2.8.1/",
+      "attribution": "urllib3 project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "zstandard",
+      "pin": "0.26.0",
+      "license": "BSD-3-Clause",
+      "reason": "Preserve transitive R5 wheel closure",
+      "scope": "r5",
+      "provenance": "https://pypi.org/project/zstandard/0.26.0/",
+      "attribution": "zstandard project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "numpy",
+      "pin": "2.2.6",
+      "license": "BSD-3-Clause",
+      "reason": "Array operations",
+      "scope": "bentham/r61",
+      "provenance": "https://pypi.org/project/numpy/2.2.6/",
+      "attribution": "numpy project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "opencv-python-headless",
+      "pin": "4.12.0.88",
+      "license": "MIT wrapper / Apache-2.0 OpenCV",
+      "reason": "Frame processing",
+      "scope": "bentham/r61",
+      "provenance": "https://pypi.org/project/opencv-python-headless/4.12.0.88/",
+      "attribution": "opencv-python-headless project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "numpy",
+      "pin": "2.2.6",
+      "license": "BSD-3-Clause",
+      "reason": "Array operations",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/numpy/2.2.6/",
+      "attribution": "numpy project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "opencv-python-headless",
+      "pin": "4.12.0.88",
+      "license": "MIT wrapper / Apache-2.0 OpenCV",
+      "reason": "Frame processing",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/opencv-python-headless/4.12.0.88/",
+      "attribution": "opencv-python-headless project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "scipy",
+      "pin": "1.18.1",
+      "license": "BSD-3-Clause",
+      "reason": "Spatial and numerical processing",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/scipy/1.18.1/",
+      "attribution": "scipy project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "pillow",
+      "pin": "13.0.0",
+      "license": "MIT-CMU",
+      "reason": "Image IO",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/pillow/13.0.0/",
+      "attribution": "pillow project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "matplotlib",
+      "pin": "3.11.2",
+      "license": "Matplotlib PSF-based",
+      "reason": "QC plots",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/matplotlib/3.11.2/",
+      "attribution": "matplotlib project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "fonttools",
+      "pin": "4.69.1",
+      "license": "MIT",
+      "reason": "Static font instancing",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/fonttools/4.69.1/",
+      "attribution": "fonttools project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "moderngl",
+      "pin": "5.13.0",
+      "license": "MIT",
+      "reason": "Graphics",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/moderngl/5.13.0/",
+      "attribution": "moderngl project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "glcontext",
+      "pin": "3.3.0",
+      "license": "MIT",
+      "reason": "GL context",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/glcontext/3.3.0/",
+      "attribution": "glcontext project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "jsonschema",
+      "pin": "4.26.0",
+      "license": "MIT",
+      "reason": "Schema validation",
+      "scope": "cpu",
+      "provenance": "https://pypi.org/project/jsonschema/4.26.0/",
+      "attribution": "jsonschema project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "CPython",
+      "pin": "3.12.14",
+      "license": "PSF-2.0",
+      "reason": "Regression interpreter",
+      "scope": "cpu",
+      "provenance": "https://python.org",
+      "attribution": "Python Software Foundation",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "uv",
+      "pin": "0.13.9",
+      "license": "MIT OR Apache-2.0",
+      "reason": "Bootstrap when absent",
+      "scope": "r5",
+      "provenance": "https://github.com/astral-sh/uv",
+      "attribution": "Astral contributors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "Blender",
+      "pin": "4.3.2",
+      "license": "GPL-2.0-or-later",
+      "reason": "Assembly, bake and render",
+      "scope": "bentham/r61",
+      "provenance": "https://www.blender.org",
+      "attribution": "Blender Foundation and contributors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "Cycles",
+      "pin": "Blender 4.3.2",
+      "license": "Apache-2.0",
+      "reason": "Path tracing",
+      "scope": "bentham/r61",
+      "provenance": "https://www.cycles-renderer.org",
+      "attribution": "Blender Foundation and contributors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "Blender",
+      "pin": "5.2.6",
+      "license": "GPL-2.0-or-later",
+      "reason": "Assembly, bake and render",
+      "scope": "r5",
+      "provenance": "https://www.blender.org",
+      "attribution": "Blender Foundation and contributors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "Cycles",
+      "pin": "Blender 5.2.6",
+      "license": "Apache-2.0",
+      "reason": "Path tracing",
+      "scope": "r5",
+      "provenance": "https://www.cycles-renderer.org",
+      "attribution": "Blender Foundation and contributors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "Open Image Denoise",
+      "pin": "bpy 5.2.6 bundled",
+      "license": "Apache-2.0",
+      "reason": "Cycles denoise",
+      "scope": "r5",
+      "provenance": "https://www.openimagedenoise.org",
+      "attribution": "Intel and contributors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "FFmpeg / ffprobe",
+      "pin": "7.1.5",
+      "license": "LGPL-2.1+ or GPL by build, libx264 GPL",
+      "reason": "Encoding and inspection",
+      "scope": "cpu",
+      "provenance": "https://ffmpeg.org",
+      "attribution": "FFmpeg developers and VideoLAN x264 authors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "Bullet",
+      "pin": "3.24",
+      "license": "Zlib",
+      "reason": "PMX rigid bodies",
+      "scope": "prep",
+      "provenance": "https://github.com/bulletphysics/bullet3",
+      "attribution": "Erwin Coumans and contributors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "Gacha Setup",
+      "pin": "3.9.6",
+      "license": "GPL-3.0-or-later",
+      "reason": "P2.1 Eevee adapter only",
+      "scope": "dual",
+      "provenance": "https://github.com/PaoloESAN/gacha-setup/tree/v3.9.6",
+      "attribution": "Mken, OctavoPE, Enthralpy, Zutomi and contributors",
+      "classification": "ADAPT"
+    },
+    {
+      "name": "Cinzel",
+      "pin": "sha256:f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+      "license": "SIL OFL 1.1",
+      "reason": "Bold numeral mesh",
+      "scope": "prep",
+      "provenance": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf",
+      "attribution": "The Cinzel Project Authors",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "MMD Tools",
+      "pin": "4.5.14",
+      "license": "GPL-3.0-or-later",
+      "reason": "Legacy PMX import",
+      "scope": "legacy",
+      "provenance": "https://github.com/MMD-Blender/blender_mmd_tools",
+      "attribution": "MMD Tools project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "VRM Add-on",
+      "pin": "4.10.5",
+      "license": "MIT AND GPL-3.0-or-later",
+      "reason": "Legacy VRM import",
+      "scope": "legacy",
+      "provenance": "https://github.com/saturday06/VRM-Addon-for-Blender",
+      "attribution": "VRM Add-on project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    },
+    {
+      "name": "oidn",
+      "pin": "0.2.1",
+      "license": "Apache-2.0 (wrapper metadata)",
+      "reason": "Optional historical denoise",
+      "scope": "legacy",
+      "provenance": "https://pypi.org/project/oidn/0.2.1/",
+      "attribution": "oidn project contributors (retain upstream notices)",
+      "classification": "ADOPT"
+    }
+  ]
+}

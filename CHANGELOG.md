@@ -1,5 +1,9 @@
 # Perubahan
 
+## SYS-06 · Konsolidasi produksi
+
+Menggabungkan kemampuan Gratia sampai 4c97773 dengan baseline Bentham. Mencatat persetujuan final, hasil Vast.ai, keterbatasan artistik, standar paket, kontrak modul, kebijakan adopsi, registri dan regresi metadata. Kedua paket tetap terkunci. Pengembangan berikutnya menunggu audit ChatGPT.
+
 ## P2.R5 · Midnight Royal Celebration
 
 Owner menyetujui karakter Cycles R4. [Kontrol v6](knowledge/R5.md) mengunci gerak dan menambahkan pencahayaan, koreksi lokal SDF, ornamen istana, jam, grafis perayaan 3D serta angka Cinzel Bold. Adaptasi R6.1 memvalidasi paket, memilih perangkat, melanjutkan PNG, menghasilkan MP4 tanpa audio dan memeriksa checksum. Tidak ada perubahan pada Bentham.

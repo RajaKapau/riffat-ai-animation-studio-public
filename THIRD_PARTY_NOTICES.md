@@ -1,5 +1,24 @@
 # Hak dan dependensi
 
+## Open-Source First · SYS-06
+
+Search → Audit → Select → Adapt → Integrate → Validate → Reuse.
+
+ChatGPT mencari repositori, SKILL.md, pustaka, plugin, paper dan algoritma, mengaudit awal kode, lisensi serta hak penggunaan, memilih teknologi dan algoritma, merancang integrasi dan menetapkan urutan eksekusi. Codex menerima seleksi, memeriksa dokumentasi teknis dan kompatibilitas aktual, mengimplementasikan integrasi, menjalankan pengujian engineering, benchmark dan regresi, memproses Blender, mengemas dan melakukan QC teknis. Codex tidak mencari secara luas atau memilih pengganti sendiri. Jika gagal, simpan versi, lingkungan, reproduksi, bukti dan dampak, lalu laporkan ke ChatGPT. Tunggu seleksi dan persetujuan baru sebelum mengganti dependency.
+
+Klasifikasikan ADOPT, ADAPT, EXTRACT, REFERENCE, BENCHMARK atau REJECT. Catat provenance, pin versi/commit, lisensi, atribusi, alasan, kompatibilitas, cakupan regresi dan fallback sebelum integrasi. Audit hak aset secara terpisah.
+
+| Kelas | Batas penggunaan |
+|---|---|
+| ADOPT | Pakai distribusi terpilih pada versi terkunci. |
+| ADAPT | Pertahankan sumber, lisensi dan catatan perubahan adapter. |
+| EXTRACT | Ambil hanya bagian yang diizinkan dengan pemberitahuan dan kewajiban turunannya. |
+| REFERENCE | Pelajari konsep tanpa menyalin artefak. |
+| BENCHMARK | Bandingkan secara terisolasi dalam batas izin. |
+| REJECT | Catat alasan penolakan dan cegah pemakaian. |
+
+[Registri](knowledge/registries/dependencies.json) memisahkan pin per lingkungan. Pertahankan seluruh pemberitahuan paket asli. Tahan distribusi bila pin, hak atau bukti kompatibilitas belum lengkap. [Shortlist](ROADMAP.md) belum mendapat izin integrasi.
+
 Kode asli proyek yang dapat didistribusikan dilisensikan di bawah GPL-3.0-only sesuai LICENSE. Pemegang hak adalah kontributor masing-masing. Pastikan hak atas setiap kontribusi baru sebelum penggabungan. Pertahankan atribusi dan sumber yang sesuai saat redistribusi. Ketentuan ini tidak mencakup aset atau pustaka eksternal.
 
 ## Runtime dan alat

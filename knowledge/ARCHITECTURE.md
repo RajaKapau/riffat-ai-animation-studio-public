@@ -19,3 +19,34 @@ Jalur untuk satu klip adalah sumber berizin → impor dan pemetaan rig → anima
 Lihat juga phase09 untuk kontrak job, validation untuk tahapan validasi terdahulu, tools untuk storage, intake dan rekonstruksi. Infra menyimpan utilitas arsip opsional. Gate serta inventory historis mengharapkan manifest, STATUS.json dan bukti eksternal format lama dalam direktori khusus. Jangan gunakan status aktif untuk operasi arsip lama. Jangan jalankan transfer otomatis.
 
 Direktori evidence berisi data numerik terpilih untuk pengujian dan regenerasi. Kolom tabel lama dapat diringkas. Tidak ada animasi skeletal sumber atau scene di dalamnya. Jangan menganggap contoh satu karakter dapat diterapkan tanpa pemetaan ulang.
+
+## SYS-06 · Peta modul dan kontrak target v1
+
+Ini batas tanggung jawab untuk integrasi berikutnya. Lokasi relatif terhadap revisions/ kecuali ditandai lain. Skrip lama tetap memakai format aslinya. Blender memegang perakitan scene, rigging, bake animasi dan render Cycles. Tidak ada perpindahan engine.
+
+| Modul | Bukti yang ada | Masukan → keluaran dan batas |
+|---|---|---|
+| Asset Intelligence | on_demand, dual/atlas.py | Sumber privat, hak dan hash → inventaris rig, UV, material dan kekurangan. Tahan aset tanpa izin. |
+| Character Builder | scene_runner, universal/prepare.py, ny67/native.py | Inventaris dan profil → rig Blender, mesh netral, peta bobot dan permukaan. Ukur volume lokal ulang per rig. |
+| Hair Reconstruction | r4/locks.py | Saat ini hanya dinamika kelompok pada geometri tersedia. Foto multi-angle → rambut baru masih backlog. |
+| Motion Engine | ny67/animation.py, contact.py, r1/expression.py, bentham/r54d3 | Motion, morph dan kamera → track karakter dan objek pada satu jam, retarget, transisi, kontak tangan dan mulut. |
+| Physics Engine | universal, ny67/pmx_physics.py, r1, r2, r4 | Pose dan collider → deformasi torso, paha, rambut, telinga, kain dan aksesori. Bake sesudah pemeriksaan kontak. |
+| Hybrid Shader System | dual/sp_native.py, sp_cycles.py, r4/cycles_sp.py | Slot dan kanal → Eevee Native atau Cycles Enhanced. Hybrid NPR–PBR lintas game masih target. |
+| Artistic Director | r2–r5, bentham/r54c–r54e2 | Profil → framing, transisi, pencahayaan, lingkungan, cue dan grafis 3D. Owner memutuskan hasil visual. |
+| Blender/Cycles Render Backend | r5/assemble5.py, r5/scripts, bentham/r61 | Scene siap pakai dan profil → PNG berurutan dengan backend terkunci. |
+| Post-production Engine | bentham/r61/background.py, r5/scripts/sequence.py | Plate dan grafis MG-B atau RGB komposit R5 → MP4 sesuai aturan audio masing-masing. |
+| Production Runner | bentham/r61, r5/run | Paket → preflight Vast.ai, pilihan GPU, resume, encoding, verifikasi dan checksum. |
+| Quality Control | universal/surface_integrity.py, ny67/surface_qc.py, r1/sight.cpp | Mesh, kamera dan frame → laporan normal, persilangan, visibilitas dan integritas media. Pisahkan kontak numerik dari cacat terlihat. |
+| Knowledge and Recovery | ../tools/storage.py, ../knowledge | Manifes, hash dan sumber unik → checkpoint terverifikasi serta langkah pemulihan privat. |
+
+### Interface eksternal yang direncanakan
+
+Setiap permintaan membawa versi kontrak dan adapter, ID job, ID objek stabil, hash sumber dan profil, izin, transformasi ke ruang Blender, sumbu, satuan panjang, FPS rasional serta awal dan akhir inklusif. Gunakan jalur privat relatif terhadap root job. Balasan menyertakan ID yang sama, versi, daftar hasil dengan hash, ruang koordinat, metrik QC dan status PASS atau BLOCKED beserta sebab. Tolak versi asing, hak tidak jelas, waktu bergeser, hash berubah atau nilai non-finite. Tulis di staging terpisah. Jika gagal, pertahankan bake dan profil terakhir yang disetujui tanpa mengganti teknologi otomatis.
+
+| Extension point | Input wajib | Output dan syarat penerimaan |
+|---|---|---|
+| Solver eksternal | Topologi dan urutan vertex, rest pose, matriks bone per frame, pin, masker lapisan, collider dan track prop | Delta lokal per vertex atau transformasi bone teridentifikasi. Cocokkan indeks, jam dan satuan. Periksa strain, volume, winding, penetrasi dan settling sebelum bake serta sesudah reopen. |
+| Hair generator | Foto berizin, kamera terkalibrasi, scalp, hairline, rig kepala dan skala | Guides, clumps, geometri, UV, akar, kelompok dan bobot. Cocokkan siluet multi-angle, kelengkungan, pin dan jarak wajah sebelum dinamika. |
+| Material adapter | Slot semantik, UV, normal, tangen, peta kanal dan ruang warna, profil game, engine dan versi Blender | Graf node per slot, daftar tekstur dan atribut yang hilang. Uji seam, alpha, normal, identitas wajah, mata dan rambut pada cahaya terkunci. |
+
+[Registri parameter](registries/artist.json) menentukan versi dan sumber nilai. Resolusi dimulai dari preset eksplisit, lalu registry.json beserta extends relatif terhadap file induk. Gunakan pembaca lama untuk data lama. Tolak siklus, versi hilang dan konflik. Nilai snapshot di STATUS.json hanya untuk pelaporan. Metadata persetujuan terbaru mengikuti keputusan owner di STATUS.json. Ikuti [Open-Source First](../THIRD_PARTY_NOTICES.md) sebelum membuat adapter.

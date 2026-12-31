@@ -2,7 +2,19 @@
 
 Git menyimpan kode, pengujian dan parameter. Semua konten produksi tetap di luar indeks. Pastikan izin pemrosesan dan validasi asal sebelum mengekstrak. Manifest terluar ada di STATUS.json. Nama, lokasi dan kegunaan ada di ASSETS.json.
 
-## Paket mandiri
+## Standar pengiriman semua produksi
+
+Sebelum persetujuan akhir, siapkan paket privat mandiri dengan Scene.blend siap render, animasi dan physics yang sudah di-bake bila perlu, konfigurasi, dependensi lengkap atau instalasi otomatis versi terkunci sesuai izin, runner Vast.ai satu perintah, pemilihan GPU dan kunci backend, resume dengan deteksi frame rusak, encoding serta verifikasi hasil akhir. Sertakan SHA-256, manifes pemulihan, kredit dan batas penggunaan. Verifikasi isi paket, rentang, FPS, resolusi dan kebijakan audio. Setelah approval, owner dapat langsung merender tanpa tahap pengembangan lagi.
+
+### Gratia NewYear67 Final
+
+Gunakan [manifes asli](../revisions/r5/recovery-manifest.json) dan [keputusan terbaru](../STATUS.json). Pertahankan ZIP utuh. Jika hanya ada bagian, cocokkan urutan .001 dan seterusnya tanpa celah serta hash masing-masing dengan daftar pengiriman. Gabungkan biner berurutan ke ZIP baru di direktori privat kosong. Sebelum ekstraksi pastikan ukuran 558663203 byte dan SHA-256 berikut.
+
+`2ee61fc03110772db0da03198317948735f95a42731bcdc3277fcf55d9e3f65e`
+
+Cocokkan anggota dan hash dengan manifes. Untuk produksi yang diotorisasi, dari induk hasil ekstraksi gunakan `bash Gratia-NewYear67-Final/run` sesuai [panduan](../revisions/r5/VAST.md). Pertahankan frames, receipt, backend dan manifes saat resume. Isolasi ketidakcocokan. Verifikasi Final.mp4 tanpa audio, 240 frame dan checksum sebelum menghapus salinan kerja. Git tidak dapat memulihkan aset privat.
+
+## Paket mandiri Bentham Final V3
 
 Gunakan salinan resmi milik pemilik. Di checkout bersih, taruh ZIP utuh di output/storage/inbox/. Perintah berikut menolak input yang tidak sesuai dan target yang sudah ada. Ekstraksi dilakukan hanya setelah verifikasi.
 

@@ -1,6 +1,6 @@
 {
   "snapshot": "R6.1",
-  "migration": "SYS-05",
+  "migration": "SYS-06",
   "publication": "approved",
   "target": "RajaKapau/riffat-ai-animation-studio-public",
   "baseline": "Bentham Final V3",
@@ -55,17 +55,29 @@
     "production_speedup": null
   },
   "universal_capabilities": {
-    "scope": ["DEV-01", "DEV-02", "DEV-02.1"],
+    "scope": [
+      "DEV-01",
+      "DEV-02",
+      "DEV-02.1"
+    ],
     "profile": "revisions/universal/capabilities.json",
     "default": "disabled",
     "candidate": null,
-    "surface": {"artistic_approval": "APPROVED", "status": "CLOSED"},
+    "surface": {
+      "artistic_approval": "APPROVED",
+      "status": "CLOSED"
+    },
     "flexibility": {
       "engineering": "PASS",
       "opt_in_level": 3,
       "legacy_equivalent": "DEV-02 B",
       "mapping": "revisions/universal/flexibility.json",
-      "candidates": {"A": 7, "B": 8, "C": 9, "D": 10},
+      "candidates": {
+        "A": 7,
+        "B": 8,
+        "C": 9,
+        "D": 10
+      },
       "bentham_visual_validation": "OWNER REVIEW COMPLETE / BENTHAM CLOSED",
       "contact_qc": "CROSSINGS PRESENT IN PRIMARY AND CANDIDATES",
       "asset_integrity": "VERIFIED",
@@ -73,19 +85,33 @@
       "owner_engineering": "ACCEPTED",
       "artistic_approval": "NOT GRANTED",
       "artistic_target": "NOT ACHIEVED — DEFERRED TO PRODUCTION 002",
-      "production_002_candidates": [9, 10],
+      "production_002_candidates": [
+        9,
+        10
+      ],
       "selected_level": null
     },
     "extended_torso": {
       "version": "distributed_v2_extended",
-      "range": [1, 20],
+      "range": [
+        1,
+        20
+      ],
       "registry": "revisions/r4/registry.json",
-      "legacy_dispatch": [1, 10],
+      "legacy_dispatch": [
+        1,
+        10
+      ],
       "default_override": null,
       "level_20": "EXPERIMENTAL / GRATIA EXCEEDS COMBINED STRAIN LIMIT"
     },
     "synthetic_cpu": "PASS",
-    "evidence": ["validation/dev01.json", "validation/dev02.json", "validation/dev021.json", "validation/dev021-bentham.json"],
+    "evidence": [
+      "validation/dev01.json",
+      "validation/dev02.json",
+      "validation/dev021.json",
+      "validation/dev021-bentham.json"
+    ],
     "bentham_validation": "DEV-02.1 CPU F031-F150 ONLY / CLIPPING REVIEW REQUIRED",
     "gpu_validation": "DEFERRED / NOT TESTED",
     "artistic_approval": "DEV-01 APPROVED / DEV-02.1 DEFERRED TO PRODUCTION 002"
@@ -93,7 +119,7 @@
   "production_002": {
     "character": "Gratia",
     "phase": "P2.R5",
-    "status": "FINAL ARTISTIC REVIEW / VAST PACKAGE READY / NO P2.5",
+    "status": "P2.R5 DEVELOPMENT COMPLETE / NO P2.5",
     "game_identity": "Silver Palace",
     "model_audit": "COMPLETE / STATIC ONLY",
     "shader_reference": "PaoloESAN/gacha-setup v3.9.6 official release",
@@ -113,39 +139,64 @@
       "creator": "⑨依くん",
       "audit": "knowledge/NEWYEAR67.md",
       "status": "INTEGRATED / NATIVE KEYS / SILENT",
-      "frames": [0, 239],
+      "frames": [
+        0,
+        239
+      ],
       "fps": 30,
       "redistribution": "PROHIBITED",
       "commercial_permission": "UNCONFIRMED"
     },
     "game_accuracy": "UNVERIFIED",
-    "temporal_validation": "240 CPU RASTER FRAMES / CYCLES F239 / CPU SMOKE F150",
+    "temporal_validation": "LOCAL PREFLIGHT / 240 CPU RASTER FRAMES / CYCLES F239 / CPU SMOKE F150 / FULL RUN REPORTED BY OWNER",
     "engine_selected": "CYCLES",
     "eevee_r3": "ARTISTIC REJECTED / PRODUCTION 002",
-    "shader_approval": "R4 CHARACTER APPROVED / R5 FINISH PENDING",
+    "shader_approval": "CYCLES ENHANCED APPROVED",
     "r2_visual_recommendation": "C Enhanced",
     "r2_visual_approval": "ENGINEERING ACCEPTED / ARTISTIC NOT GRANTED",
     "body_size_scale": "relative_v1",
     "body_size": 10,
-    "target_volume_ratio": 1.50,
+    "target_volume_ratio": 1.5,
     "body_shape": 6,
     "body_shape_version": "upper_fullness_v1",
-    "numeric_contour_approval": "PENDING",
+    "numeric_contour_approval": "R5 PRESET ONLY / NO UNIVERSAL CALIBRATION",
     "registry": "revisions/r5/registry.json",
     "recovery_manifest": "revisions/r5/recovery-manifest.json",
     "elastic_version": "distributed_v2_extended",
     "visual_profile_selected": "royal_cycles/v1",
     "elastic_level": 15,
     "vertical_bounce": "OFF",
-    "surface_qc": "CROSSINGS PRESENT / REVIEW",
-    "gpu_validation": "NOT TESTED",
+    "surface_qc": "CROSSINGS PRESENT / ARTISTIC RESULT ACCEPTED",
+    "gpu_validation": "PASS / OWNER RUN ONLY",
     "p25": "NO SEPARATE PHASE",
     "render_profile": "revisions/r5/Render-Profiles.json",
     "package": "Gratia-NewYear67-Final.zip",
     "art_direction": "Midnight Royal Celebration / APPROVED",
     "character_r4": "APPROVED",
-    "production_render": "NOT STARTED",
-    "artistic_approval": "PENDING"
+    "production_render": "COMPLETED / OWNER REPORT",
+    "artistic_approval": "APPROVED",
+    "owner_report": {
+      "host": "Vast.ai",
+      "gpu": "RTX 5060 Ti 16 GB",
+      "backend": "OptiX",
+      "frames": 240,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "duration_s": 8,
+      "approx_render_minutes": 76,
+      "approx_last_frame_s": 18.8,
+      "output": "Final.mp4 VERIFIED AND DOWNLOADED",
+      "publication_metrics": null
+    }
   },
-  "priority": "Production 002 Gratia / await final P2.R5 approval before owner-run production"
+  "priority": "HOLD / PHY first after ChatGPT deep audit and execution order",
+  "registries": {
+    "artist": "knowledge/registries/artist.json",
+    "dependencies": "knowledge/registries/dependencies.json"
+  },
+  "review": "knowledge/PRODUCTION.md",
+  "backlog": "ROADMAP.md"
 }

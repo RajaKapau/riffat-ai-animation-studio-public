@@ -1,0 +1,345 @@
+{
+  "version": "SYS-06/1",
+  "default_override": null,
+  "paths": "repo root + JSON Pointer. Resolve exact schema only. Unknown values fail closed.",
+  "profiles": {
+    "artist_controls/v1": "revisions/ny67/gratia.json",
+    "artist_controls/v2": "revisions/r1/gratia.json",
+    "artist_controls/v3": "revisions/r2/gratia.json",
+    "artist_controls/v4": "revisions/r3/gratia.json",
+    "artist_controls/v5": "revisions/r4/gratia.json",
+    "artist_controls/v6": "revisions/r5/gratia.json"
+  },
+  "registry": "revisions/r5/registry.json",
+  "legacy": {
+    "bentham": "revisions/bentham/r61/PRODUCTION_CONFIG.json",
+    "scope": "Historical G30 motion and named look, light, shader, graphics and camera presets only. Keep native units, no conversion to relative_v1.",
+    "opt_in": "revisions/universal/capabilities.json",
+    "driver": "revisions/universal/flexibility.json"
+  },
+  "metadata": [
+    "artistic_approval",
+    "base",
+    "production",
+    "revision",
+    "schema",
+    "scope",
+    "shader_source"
+  ],
+  "parameters": {
+    "body_size": {
+      "source": "revisions/r5/gratia.json#/body_size",
+      "definition": "Local volume relative to original PMX",
+      "unit": "level → volume ratio",
+      "range": [
+        1,
+        10
+      ],
+      "mechanism": "Look up ratio, project regional volume, never multiply linear dimensions by ratio",
+      "dependency": "revisions/universal/relative_v1.json",
+      "version": "relative_v1",
+      "safe_scope": "5 original, recalibrate cloth and colliders for every change",
+      "experimental": "No extrapolation"
+    },
+    "body_shape": {
+      "source": "revisions/r5/gratia.json#/body_shape",
+      "definition": "Upper fullness at fixed target volume",
+      "unit": "level / regional radii",
+      "range": "5 original, 6 midpoint, 7 upper anchor",
+      "mechanism": "Interpolate before volume projection",
+      "dependency": "revisions/r2/elastic_response.json",
+      "version": "upper_fullness_v1",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "elastic_flexibility": {
+      "source": "revisions/r5/gratia.json#/elastic_flexibility",
+      "definition": "Opt-in internal torso response",
+      "unit": "level",
+      "range": [
+        1,
+        20
+      ],
+      "mechanism": "1–10 dispatch unchanged to distributed_v2 and dev_02_1 (3 = B). Above 10 keep driver 10, vary stiffness, damping and transfer",
+      "dependency": "revisions/r4/elastic20.json",
+      "version": "distributed_v2_extended",
+      "safe_scope": "Check strain, winding, settling and clothing even for 1–10",
+      "experimental": "11–20 per rig. Gratia 15 accepted. 20 combined strain 42.27% exceeds 41%"
+    },
+    "vertical_bounce": {
+      "source": "revisions/r5/gratia.json#/vertical_bounce",
+      "definition": "Separate vertical motion",
+      "unit": "level or null",
+      "range": "OFF or historical 1–5",
+      "mechanism": "Apply once, disabled with null. G30 base 4 corrected to effective 3",
+      "dependency": "revisions/ny67/elastic_relative.py",
+      "version": "historical_1_to_5",
+      "safe_scope": "Gratia transfer verified 3, 4 and OFF",
+      "experimental": "Other levels require calibration"
+    },
+    "hair_dynamics": {
+      "source": "revisions/r5/gratia.json#/hair_dynamics",
+      "definition": "Hair card response",
+      "unit": "level",
+      "range": "7 locked",
+      "mechanism": "Length, width, roots and clearance by group",
+      "dependency": "revisions/r4/locks.json",
+      "version": "compliant_cards_v1",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "rabbit_ear_dynamics": {
+      "source": "revisions/r5/gratia.json#/rabbit_ear_dynamics",
+      "definition": "Passive ear motion",
+      "unit": "increment from R1",
+      "range": "R1 +1 R2, +2 R4/R5",
+      "mechanism": "Modal transfer and tip clamp",
+      "dependency": "revisions/r4/locks.json",
+      "version": "compliant_cards_v1",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "thigh_dynamics": {
+      "source": "revisions/r5/gratia.json#/thigh_dynamics",
+      "definition": "Regional thigh response",
+      "unit": "increment from R1",
+      "range": "R1 +1",
+      "mechanism": "Adaptive deformation relative to measured motion",
+      "dependency": "revisions/r2/elastic_response.json",
+      "version": "distributed_v2",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "cloth_dynamics": {
+      "source": "revisions/r5/gratia.json#/cloth_dynamics",
+      "definition": "cloth secondary motion",
+      "unit": "level",
+      "range": "7 → 8",
+      "mechanism": "Region-specific frequency, damping, inertia and limits",
+      "dependency": "revisions/r2/secondary.json",
+      "version": "secondary_relative_r2",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "accessory_dynamics": {
+      "source": "revisions/r5/gratia.json#/accessory_dynamics",
+      "definition": "accessory secondary motion",
+      "unit": "level",
+      "range": "7 → 8",
+      "mechanism": "Region-specific frequency, damping, inertia and limits",
+      "dependency": "revisions/r2/secondary.json",
+      "version": "secondary_relative_r2",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "facial_expression": {
+      "source": "revisions/r5/gratia.json#/facial_expression",
+      "definition": "Morph intensity",
+      "unit": "level 6, gains, degrees",
+      "range": "Locked source value only",
+      "mechanism": "Map roles to expressions and gaze",
+      "dependency": "facial rig",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "camera": {
+      "source": "revisions/r5/gratia.json#/camera",
+      "definition": "Framing",
+      "unit": "PMX, radians, aspect",
+      "range": "Locked source value only",
+      "mechanism": "Adapt orthographic source",
+      "dependency": "camera track",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "lighting": {
+      "source": "revisions/r5/gratia.json#/lighting",
+      "definition": "Light rig",
+      "unit": "profile native",
+      "range": "Locked source value only",
+      "mechanism": "Apply scene lights",
+      "dependency": "Cycles",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "background": {
+      "source": "revisions/r5/gratia.json#/background",
+      "definition": "Stage",
+      "unit": "profile native",
+      "range": "Locked source value only",
+      "mechanism": "Assemble royal environment",
+      "dependency": "camera",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "motion": {
+      "source": "revisions/r5/gratia.json#/motion",
+      "definition": "Source clock",
+      "unit": "frames, fps",
+      "range": "Locked source value only",
+      "mechanism": "Synchronize character and prop",
+      "dependency": "NewYear67",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "output": {
+      "source": "revisions/r5/gratia.json#/output",
+      "definition": "Delivery",
+      "unit": "px, fps, frames, seconds",
+      "range": "Locked source value only",
+      "mechanism": "Select render profile",
+      "dependency": "Render-Profiles.json",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "calibration": {
+      "source": "revisions/r5/gratia.json#/calibration",
+      "definition": "Physics scale",
+      "unit": "m/PMX, steps",
+      "range": "Locked source value only",
+      "mechanism": "Convert offsets and collision proxies",
+      "dependency": "Bullet",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "motion_graphics": {
+      "source": "revisions/r5/gratia.json#/motion_graphics",
+      "definition": "Event cues",
+      "unit": "frame timeline",
+      "range": "Locked source value only",
+      "mechanism": "Stage effects in 3D",
+      "dependency": "motion",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "secondary_calibration": {
+      "source": "revisions/r5/gratia.json#/secondary_calibration",
+      "definition": "Transfer factors",
+      "unit": "multipliers",
+      "range": "Locked source value only",
+      "mechanism": "Apply per region",
+      "dependency": "secondary_relative_r2",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "regional_calibration": {
+      "source": "revisions/r5/gratia.json#/regional_calibration",
+      "definition": "Shape and response",
+      "unit": "local ratios",
+      "range": "Locked source value only",
+      "mechanism": "Map reference axes",
+      "dependency": "regional masks",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "strand_groups": {
+      "source": "revisions/r5/gratia.json#/strand_groups",
+      "definition": "Hair partitions",
+      "unit": "groups",
+      "range": "Locked source value only",
+      "mechanism": "Weight connected strands",
+      "dependency": "scalp",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "end_pose": {
+      "source": "revisions/r5/gratia.json#/end_pose",
+      "definition": "Final expression",
+      "unit": "frames, weights",
+      "range": "Locked source value only",
+      "mechanism": "Blend to smile",
+      "dependency": "morph roles",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "visual_config": {
+      "source": "revisions/r5/gratia.json#/visual_config",
+      "definition": "Finish",
+      "unit": "profile id",
+      "range": "Locked source value only",
+      "mechanism": "Lock style",
+      "dependency": "royal_cycles/v1",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "elastic_controls": {
+      "source": "revisions/r5/gratia.json#/elastic_controls",
+      "definition": "Effective response",
+      "unit": "driver level, factors, lag frames",
+      "range": "Locked source value only",
+      "mechanism": "Resolve table entry",
+      "dependency": "revisions/r4/levels.json",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "typography": {
+      "source": "revisions/r5/gratia.json#/typography",
+      "definition": "Numerals",
+      "unit": "font weight and profile units",
+      "range": "Locked source value only",
+      "mechanism": "Convert to mesh",
+      "dependency": "Cinzel",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "engine": {
+      "source": "revisions/r5/gratia.json#/engine",
+      "definition": "Render backend",
+      "unit": "enum",
+      "range": "Locked source value only",
+      "mechanism": "Select Blender backend",
+      "dependency": "bpy",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "shader": {
+      "source": "revisions/r5/gratia.json#/shader",
+      "definition": "Character material",
+      "unit": "profile name",
+      "range": "Locked source value only",
+      "mechanism": "Assign Cycles Enhanced",
+      "dependency": "material slots",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "shader_target": {
+      "source": "revisions/r5/gratia.json#/shader_target",
+      "definition": "Look intent",
+      "unit": "profile native",
+      "range": "Locked source value only",
+      "mechanism": "Guide material QC",
+      "dependency": "shader",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    },
+    "selected_profile": {
+      "source": "revisions/r5/gratia.json#/selected_profile",
+      "definition": "Visual preset",
+      "unit": "id",
+      "range": "Locked source value only",
+      "mechanism": "Resolve visual adapter",
+      "dependency": "revisions/r5/registry.json",
+      "version": "artist_controls/v6",
+      "safe_scope": "Gratia R5 only, check contacts and visible surfaces",
+      "experimental": "Uncalibrated changes blocked"
+    }
+  }
+}
