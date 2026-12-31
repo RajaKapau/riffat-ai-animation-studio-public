@@ -456,5 +456,13 @@
         "compatibility": "Rust 1.85+, not built or linked"
       }
     ]
+  },
+  "experimental_phy03": {
+    "inherits": "experimental_phy02",
+    "scope": "Reuse pinned NatuPy 0.1.0 and PositionBasedDynamics 2.2.2 XPBD bridge without modification. No Symplect3D runtime.",
+    "compatibility": "Blender 4.3.2 from bentham/r61 scope, system Python CPU tools from cpu scope. Synthetic only.",
+    "regression_coverage": "revisions/phy03/test_phy03.py",
+    "evidence": "validation/phy03.json",
+    "fallback": "Stop experiment on missing pin. Legacy production unchanged."
   }
 }

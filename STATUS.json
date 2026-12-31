@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / PHY-02 review before PHY-03",
+  "priority": "HOLD / PHY-03 owner review",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -204,9 +204,20 @@
     "baseline": "907121397773bbaa15c270925431a260b99fa1a9",
     "scope": "CPU synthetic only",
     "engineering": "Harness PASS / A ceiling exceeded / B residual penetration / C proxy gates PASS",
-    "artistic_approval": "PENDING / inter-region timing unresolved",
+    "artistic_approval": "TARGET NOT ACHIEVED / ENGINEERING ACCEPTED",
     "production_enabled": false,
     "evidence": "validation/phy02.json",
     "notes": "knowledge/PHY02.md"
+  },
+  "phy_03": {
+    "branch": "phy-03",
+    "baseline": "b443f9fa412bbfc4f794a90a70b3c1cfe28c2f3e",
+    "scope": "synthetic neutral 400 mL only",
+    "engineering": "PASS / sampled geometry and Blender 4.3.2 round trip",
+    "artistic_approval": "PENDING",
+    "production_enabled": false,
+    "recommendation": "C for review only",
+    "evidence": "validation/phy03.json",
+    "notes": "knowledge/PHY03.md"
   }
 }

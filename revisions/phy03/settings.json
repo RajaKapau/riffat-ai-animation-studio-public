@@ -1,0 +1,16 @@
+{
+  "scope": "phy03_synthetic_only",
+  "softness": 1.5,
+  "damping": 1.0,
+  "volume_ml": 400,
+  "condition": "none",
+  "base_mass_kg": 0.003,
+  "front_mass_ratio": 4.0,
+  "depth_power": 4,
+  "target_compliance_m_N": 0.06,
+  "front_compliance_ratio": 6.0,
+  "damping_ratio": 0.65,
+  "shear_N_m": 0.65,
+  "edge_compliance_m_N": 0.4,
+  "sweeps": 4
+}
