@@ -2,6 +2,8 @@
 
 SYS-06 · [Ulasan](PRODUCTION.md) · [Kontrak](ARCHITECTURE.md) · [Parameter](registries/artist.json) · [Kebijakan](../THIRD_PARTY_NOTICES.md) · [Dependensi](registries/dependencies.json) · [Backlog](../ROADMAP.md) · [Pemulihan](RECOVERY.md)
 
+[PHY-06/07 · Validasi sintetis dan batas karakter](PHY06.md) · [Production Runner](PRODUCTION_RUNNER.md) · [Data](../validation/phy06.json)
+
 [PHY-05 · Kontrol dan adapter Blender](PHY05.md) · [Data](../validation/phy05.json)
 
 [PHY-04 · General dan Internal Motion](PHY04.md) · [Data](../validation/phy04.json)

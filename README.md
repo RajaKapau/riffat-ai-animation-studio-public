@@ -6,6 +6,10 @@ Pipeline animasi vertikal berbasis Blender untuk persiapan karakter, gerakan dan
 
 Owner menyetujui [Midnight Royal Celebration](knowledge/R5.md) dan berhasil menjalankan [runner](revisions/r5/VAST.md) di Vast.ai dengan RTX 5060 Ti 16 GB dan OptiX. Final.mp4 telah diverifikasi dan diunduh. P2.R5 selesai.
 
+## PHY-06/07
+
+[Dual-Scale](knowledge/PHY06.md) tersedia sebagai opsi eksperimental di [tahap persiapan](knowledge/PRODUCTION_RUNNER.md). Legacy Elastic tetap fallback. Pengujian baru terbatas pada rig sintetis. Validasi karakter dan keputusan artistik aktual masih tertunda. [Reproduksi CPU](knowledge/RECOVERY.md#phy-0607).
+
 ## SYS-06
 
 Mulai dari [ulasan produksi](knowledge/PRODUCTION.md), [arsitektur Blender/Cycles](knowledge/ARCHITECTURE.md), [parameter](knowledge/registries/artist.json) dan [Open-Source First](THIRD_PARTY_NOTICES.md). [Backlog](ROADMAP.md) menunggu audit ChatGPT.

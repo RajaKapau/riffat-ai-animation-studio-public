@@ -472,5 +472,15 @@
     "regression_coverage": "revisions/phy05/test_phy05.py",
     "evidence": "validation/phy05.json",
     "fallback": "Reject incompatible rigs or parameters before release. Legacy Elastic remains available."
+  },
+  "experimental_phy06_07": {
+    "inherits": "experimental_phy05",
+    "scope": "Opt-in offline preparation only. No solver in the production render worker.",
+    "compatibility": "Blender 4.3.2 CPU and Cycles smoke. Two-bone synthetic rig, proxy 400 mL, linear skinning only.",
+    "provenance": "Same pinned NatuPy (adult only) and PositionBasedDynamics sources as experimental_phy02. No vendoring.",
+    "preview": "CPU OpenCV, Pillow 13.0.0, system DejaVu Sans, FFmpeg with libx264",
+    "regression_coverage": "revisions/phy06/test_phy06.py",
+    "evidence": "validation/phy06.json",
+    "fallback": "Block on incompatibility. Return to approved Legacy source explicitly."
   }
 }

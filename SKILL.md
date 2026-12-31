@@ -35,7 +35,9 @@ Untuk proyek baru baca knowledge/SURFACE.md dan knowledge/ADAPTIVE.md. Audit sea
 
 Owner menerima engineering DEV-02.1. Efek visual pada Bentham belum mencapai target. Semua level tetap opt-in. Pada Production 002, Elastic 9 dipakai di P2.4 dan Elastic 10 dipilih untuk P2.R1 sampai P2.R3. Mulai R4 gunakan [ekstensi opsional 1–20](revisions/r4/elastic20.json) melalui elastic20.solve pada torso yang telah dikalibrasi. Level 1–10 tetap memanggil distributed_v2. Level 11–20 mengubah kekakuan per sumbu, redaman, dukungan, jeda dan geser. Baca [koefisien](revisions/r4/levels.json) bersama preset driver asli. Jangan memasukkan angka di atas 10 langsung ke pembaca lama. Ukur regangan gabungan, penambat, volume, pemulihan, kontak dan inversi pada setiap motion. Level 20 melampaui batas 41% pada Gratia.
 
-## Dual-Scale · PHY-05
+## Dual-Scale · PHY-05 hingga PHY-07
+
+Ikuti [Production Runner](knowledge/PRODUCTION_RUNNER.md) untuk memilih backend eksperimental di tahap persiapan, sebelum bake dan pengemasan. Legacy tetap fallback. Lihat [bukti sintetis](knowledge/PHY06.md). Rig berbobot linear, panel terdaftar dan Cycles CPU telah diuji pada fixture. Karakter, kostum aktual dan persetujuan artistik karakter masih tertunda. Hentikan validasi karakter bila aset dan hak tidak memenuhi syarat. Verifikasi SHA-256 input dan kandidat, status verified.json serta QC scene lengkap. Jangan mengirim hasil parsial.
 
 Aktifkan hanya atas pilihan eksplisit. Pakai [registri dual_scale/v1](knowledge/registries/artist.json) sebagai sumber GMI (General Motion Intensity), IMI (Internal Motion Intensity) dan IMA (Internal Motion Area). Ketiganya menggantikan kontrol utama hanya di backend ini. Primary 1–10, ekstrem 11–20 memerlukan opt-in tersendiri. OFF terpisah dari Level 1. Jangan mengekspos persistence. Preset PHY04_B_APPROVED = 8/8/5, disetujui pada geometri sintetis. Jangan ubah Elastic 1–20, Body Size, Body Shape atau Bounce. Jangan menumpuk dua backend.
 

@@ -501,5 +501,21 @@
     },
     "limits": "400 mL proxy only. Check contact, pins, inversions, strain <=41% and volume for each combination and target. No automatic Body Size mapping.",
     "validation": "validation/phy05.json"
+  },
+  "elastic_backend": {
+    "default_override": null,
+    "fallback": "legacy",
+    "selection": "revisions/universal/prepare.py --elastic-backend",
+    "legacy": "Historical profiles unchanged. Prepared synthetic comparison uses elastic20 level 15.",
+    "experimental": {
+      "name": "dual-scale",
+      "controls": "#/dual_scale/controls",
+      "preset": "#/dual_scale/preset",
+      "levels": "#/dual_scale/levels",
+      "persistence": "internal PHY-04",
+      "enabled_by_default": false,
+      "subject": "Only synthetic fixture tested. Character approval pending.",
+      "evidence": "validation/phy06.json"
+    }
   }
 }

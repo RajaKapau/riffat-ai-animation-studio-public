@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / PHY-05 ChatGPT review before merge",
+  "priority": "HOLD / PHY-06-07 awaiting eligible rig and character review",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -243,5 +243,23 @@
     "registry": "knowledge/registries/artist.json#/dual_scale",
     "evidence": "validation/phy05.json",
     "notes": "knowledge/PHY05.md"
+  },
+  "phy_06_07": {
+    "branch": "phy-06-07",
+    "baseline": "9b2ecb681e697ecd8542c3257dafc58898c6087d",
+    "engineering": "PASS / synthetic CPU only, two-bone weighted Blender adapter and Cycles smoke",
+    "synthetic_artistic_approval": "PROVISIONAL / PHY-04 B and PHY-05 controls only",
+    "character_validation": "PENDING / no eligible adult or neutral rig with realistic topology",
+    "character_artistic_approval": "PENDING",
+    "costume_collision": "Synthetic registered panels only. Actual costume NOT TESTED.",
+    "backend": "dual-scale",
+    "availability": "EXPERIMENTAL / explicit preparation only",
+    "enabled_by_default": false,
+    "fallback": "Legacy Elastic",
+    "preset": "PHY04_B_APPROVED",
+    "registry": "knowledge/registries/artist.json#/elastic_backend",
+    "evidence": "validation/phy06.json",
+    "notes": "knowledge/PHY06.md",
+    "closure": "Reusable integration complete. Character validation and approval open. HAIR and SHD on hold."
   }
 }

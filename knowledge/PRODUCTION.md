@@ -2,6 +2,8 @@
 
 Laporan owner menjadi sumber keputusan artistik dan hasil produksi berikut. Engineering PASS berlaku pada cakupan regresi dan pemeriksaan terdokumentasi. Persetujuan artistik berlaku per hasil akhir. Keberhasilan runner di host produksi tidak membuktikan kualitas semua permukaan atau performa pada perangkat lain.
 
+Untuk proyek baru lihat [Production Runner](PRODUCTION_RUNNER.md) dan [batas validasi PHY-06/07](PHY06.md). Preset historis tetap berlaku.
+
 ## Production 001 — Bentham · APPROVED
 
 - Produksi pertama berhasil diselesaikan menggunakan Cycles dan Vast.ai.

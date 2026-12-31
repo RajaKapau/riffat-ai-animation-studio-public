@@ -70,4 +70,9 @@ def prepare(obj, profile, *, python=None, carrier=None, bone=None, frames=None):
 
 
 if __name__ == '__main__':
-    solve(Path(sys.argv[1]))
+    if sys.argv[1:2] == ['--elastic-backend']:
+        sys.path.insert(0, str(HERE.parent/'phy06'))
+        from runner06 import main
+        main()
+    else:
+        solve(Path(sys.argv[1]))

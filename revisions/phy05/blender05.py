@@ -10,7 +10,12 @@ from mathutils.bvhtree import BVHTree
 root,mode=sys.argv[-2:]
 root=Path(root)
 basis=np.array([[1.,0,0],[0,0,-1],[0,1,0]])
-out=root/'PHY-05.blend'
+weighted=mode.startswith('weighted-')
+if weighted:
+    mode=mode.removeprefix('weighted-')
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'phy06'))
+    from skin06 import capture
+out=root/('candidate.blend' if weighted else 'PHY-05.blend')
 
 
 def group(obj,name,ids):
@@ -40,10 +45,20 @@ def fixture():
     bone.tail=(0,1,0)
     bone.roll=0
     bone.name='Carrier'
+    if weighted:
+        support=arm.data.edit_bones.new('Support')
+        support.head,support.tail=(0,0,0),(0,1,0)
+        support.parent=bone
+        s.frame_end=len(data['p'])//4
     bpy.ops.object.mode_set(mode='OBJECT')
     bone=arm.pose.bones['Carrier']
     arm.hide_render=True
     for i,(p,r) in enumerate(zip(data['p'],data['r'])):
+        if weighted:
+            aux=arm.pose.bones['Support']
+            aux.rotation_mode='XYZ'
+            aux.rotation_euler[1]=float(p[0])*.8
+            aux.keyframe_insert('rotation_euler',frame=1+i/4)
         bone.location=p*10
         bone.rotation_quaternion=Matrix(r).to_quaternion()
         for k in ('location','rotation_quaternion'):
@@ -56,6 +71,12 @@ def fixture():
         obj=bpy.data.objects.new(name,mesh)
         s.collection.objects.link(obj)
         group(obj,'Carrier',range(len(mesh.vertices)))
+        if weighted:
+            aux=obj.vertex_groups.new(name='Support')
+            for v in mesh.vertices:
+                weight=.4+.25*v.co.z
+                aux.add([v.index],weight,'REPLACE')
+                obj.vertex_groups['Carrier'].add([v.index],1-weight,'REPLACE')
         obj.modifiers.new('Rig','ARMATURE').object=arm
         mat=bpy.data.materials.new(name)
         mat.use_nodes=True
@@ -136,6 +157,9 @@ def extract():
         pts,data[t]=arrays(obj)
         mat=transform(obj)
         data[x]=(pts@mat[:3,:3].T+mat[:3,3])@basis*unit
+        if weighted:
+            data[x+'_weights'],data[x+'_matrices']=capture(obj,arm,scene,unit,basis)
+            continue
         if any(any(obj.vertex_groups[g.group].name in arm.pose.bones and
                        obj.vertex_groups[g.group].name!='Carrier' and g.weight>0 for g in v.groups)
                for v in obj.data.vertices):
@@ -172,9 +196,10 @@ def verify():
             mat=np.array(ev.matrix_world)
             world=(pts@mat[:3,:3].T+mat[:3,3])*unit
             local=(world-bone[:3,3])@bone[:3,:3]@basis
-            errors.append(abs(local-src[x]-payload[k][i]).max())
+            rest=payload[x+'_posed'][i] if weighted else src[x]
+            errors.append(abs(local-rest-payload[k][i]).max())
             if obj==core:
-                pins.append(abs(local-src[x])[src['pins']].max())
+                pins.append(abs(local-rest)[src['pins']].max())
             trees.append(BVHTree.FromPolygons(world.tolist(),tri.tolist(),all_triangles=True))
             pair.append(local)
             coords.append(world.ravel())
@@ -187,7 +212,7 @@ def verify():
         np.save(root/'evaluated.npy',coords)
     else:
         result['reload_mm']=1000*abs(coords-np.load(root/'evaluated.npy')).max()
-    if hits or min(gaps)<.000799 or max(errors)>1e-6 or result.get('reload_mm',0)>.001:
+    if not np.isfinite(coords).all() or hits or min(gaps)<.000799 or max(errors)>1e-6 or result.get('reload_mm',0)>.001:
         raise ValueError(result)
     if mode=='reload' and scene['subject']=='synthetic_fixture':
         scene.frame_set(scene.frame_start+32)
@@ -215,7 +240,8 @@ else:
     elif mode=='bake':
         with np.load(root/'payload.npz') as data:
             for obj,k in [(core,'core'),(panel,'outer')]:
-                key(obj,data[k]@basis.T@np.linalg.inv(transform(obj)[:3,:3]).T/unit)
+                change=data[k+'_key'] if weighted else data[k]
+                key(obj,change@basis.T@np.linalg.inv(transform(obj)[:3,:3]).T/unit)
         verify()
         scene.frame_set(scene.frame_start+32)
         bpy.ops.wm.save_as_mainfile(filepath=str(out))

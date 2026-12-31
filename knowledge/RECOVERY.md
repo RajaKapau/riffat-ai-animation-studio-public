@@ -100,3 +100,27 @@ python tests/check.py
 ```
 
 Untuk salinan yang memenuhi kontrak, gunakan pipeline.py dengan direktori baru dan --input /path/to/copy.blend. Urutan --levels adalah GMI IMI IMA. OFF dipilih per kontrol. --allow-extreme memberi akses uji 11–20 tanpa menonaktifkan gate. Pertahankan input, profil dan hasil validasi proyek di penyimpanan privat. Jangan mengganti solver saat verifikasi gagal.
+
+## PHY-06/07
+
+Mulai dari checkout bersih di Linux x86-64 dan Python 3.12.14. Ikuti [pin PHY-02](PHY02.md#reproduksi-terisolasi) serta [registri dependensi](registries/dependencies.json). Gunakan venv requirements-test.txt dengan NumPy 2.2.6, SciPy 1.18.1, Pillow 13.0.0 dan OpenCV headless 4.12.0.88, Blender 4.3.2, FFmpeg/libx264, DejaVu Sans regular dan bold serta g++ 14.2. Gunakan checkout privat tepercaya sesuai provenance registry. NAT dan PBD_SRC menunjuk root sumber masing-masing. Build memeriksa pin PositionBasedDynamics serta kebersihan checkout.
+
+```bash
+set -eu
+test "$(git -C "$NAT" rev-parse HEAD)" = 1a670c3200bfa291daf37f8d082a164c81fd90ea
+test -z "$(git -C "$NAT" status --porcelain)"
+work=$(mktemp -d)
+export PBD_SRC PHY_LIB="$work/phy.so" PYTHONPATH="$NAT/src" OPENBLAS_NUM_THREADS=1
+bash revisions/phy02/build.sh
+python tests/check.py
+python revisions/phy06/runner06.py "$work/ab"
+python revisions/phy06/review06.py "$work/ab" "$work/PHY-06-07.mp4"
+ffmpeg -v error -xerror -i "$work/PHY-06-07.mp4" -f null -
+digest=$(sha256sum "$work/ab/input.blend" | cut -d' ' -f1)
+python revisions/universal/prepare.py --elastic-backend dual-scale \
+    --subject synthetic_fixture --input "$work/ab/input.blend" \
+    --verified-sha256 "$digest" "$work/check"
+cmp "$work/ab/B/evaluated.npy" "$work/check/evaluated.npy"
+```
+
+Tes test_approved_reference menghitung ulang impuls gabungan PHY-04 pada 120 Hz dan membandingkan puncak serta strain terhadap bukti tersimpan. Pastikan suite PHY-06 tidak skip. Periksa comparison.json, A dan B masing-masing memiliki verified.json, dan video 444 frame. Hash file Blender dan waktu CPU dapat berubah antar-run. Bandingkan koordinat, input A dan B dalam run yang sama dan metrik geometri. Simpan artefak terpisah dari Git. Ikuti [Production Runner](PRODUCTION_RUNNER.md) untuk fallback dan review.
