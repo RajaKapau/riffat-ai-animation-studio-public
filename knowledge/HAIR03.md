@@ -1,6 +1,6 @@
 # HAIR-03 · Material rambut berbasis referensi
 
-Owner memilih A asli pada HAIR-02. Rekonstruksi B/C saat itu ditolak. Huruf B/C dalam **HAIR-03** adalah dua eksperimen baru pada mesh A. Tidak ada perubahan default produksi. Penilaian artistik tertunda.
+Owner memilih A asli pada HAIR-02. Rekonstruksi B/C saat itu ditolak. Huruf B/C dalam **HAIR-03** adalah dua eksperimen baru pada mesh A. Tidak ada perubahan default produksi. Owner kemudian menerima arah shading B untuk baseline [HAIR-04](HAIR04.md).
 
 ## Pemakaian pada salinan privat
 

@@ -2,6 +2,8 @@
 
 SYS-06 · [Ulasan](PRODUCTION.md) · [Kontrak](ARCHITECTURE.md) · [Parameter](registries/artist.json) · [Kebijakan](../THIRD_PARTY_NOTICES.md) · [Dependensi](registries/dependencies.json) · [Backlog](../ROADMAP.md) · [Pemulihan](RECOVERY.md)
 
+[HAIR-04 · Geometri lokal](HAIR04.md) · [Kode](../revisions/hair04) · [Bukti](../validation/hair04.json) · [Pemulihan](RECOVERY.md#hair-04)
+
 [HAIR-03 · Peningkatan material](HAIR03.md) · [Kode](../revisions/hair03) · [Bukti](../validation/hair03.json) · [Pemulihan](RECOVERY.md#hair-03)
 
 [HAIR-02 · Rekonstruksi pada karakter](HAIR02.md) · [Kode](../revisions/hair02) · [Bukti agregat](../validation/hair02.json)

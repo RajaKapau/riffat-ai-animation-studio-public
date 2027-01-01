@@ -1,0 +1,25 @@
+{
+  "stage": "HAIR-04",
+  "branch": "hair-04-geometry-enhancement",
+  "parent": {
+    "branch": "hair-03-enhancement",
+    "commit": "4f3c4d053b51042f4521d257b5e9f30dd34a2d5c",
+    "manifest_sha256": "ad38c214bc71c82f02a284cf7c11bf8617a086246739dce76b44bd343bf055f5",
+    "scene_sha256": "2afa5d7c7645bf22ee28e46fd18418b44dc531c61d190265844aa0b0a1f823f3"
+  },
+  "private_root": "output/storage/hair04",
+  "private_manifest": "Recovery.json",
+  "inputs": ["HAIR-03 B.blend", "HAIR-02 Gratia.pmx", "Gratia.json", "rig.json", "geo.npz", "Review-kit.zip", "Screenshot gratia.zip", "mapping.json"],
+  "recovery": [
+    "Verify private Recovery.json and SHA256SUMS against the authorised storage. Verify both ancestors, hashes and rights.",
+    "Restore sorted original PNGs as ref0.png through ref16.png. Use matching valid and refmask files. Do not execute embedded scripts.",
+    "Run revisions/hair04/run.py in a fresh directory with the private mapping and strength 1. See knowledge/HAIR04.md.",
+    "Compare frozen camera residuals, mesh and position array hashes, gates and review images. Saved Blender binaries may have different file metadata.",
+    "Keep PMX intact. Use A if controls, alignment or validation fail. Stop for owner review."
+  ],
+  "render": {"engine":"CYCLES","device":"CPU","seed":53,"samples":9,"turn_samples":6,"denoise":"CPU OIDN FAST","view":"Standard","exposure":0},
+  "registry": "knowledge/registries/dependencies.json#experimental_hair04",
+  "evidence": "validation/hair04.json",
+  "public_assets": false,
+  "merge": false
+}

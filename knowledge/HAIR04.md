@@ -1,0 +1,37 @@
+# HAIR-04 · Geometri rambut lokal
+
+Owner menerima arah material HAIR-03 B. Pada HAIR-04, A adalah berkas B itu tanpa perubahan. B mengatur posisi dan orientasi, C mengatur penampang dan kelengkungan, D menggabungkan keluarga kontrol yang didukung lalu menguji ulang. B adalah rekomendasi tinjauan, bukan default. PMX asli tetap tersimpan. Jangan terapkan geometri atau integrasikan branch sebelum owner menilai hasilnya.
+
+## Satu perintah pada salinan privat
+
+Periksa hak, SHA-256 dan [manifest](../revisions/hair04/recovery-manifest.json). Gunakan Python CPU dengan NumPy, SciPy, OpenCV dan Pillow, FFmpeg pada PATH serta interpreter bersih berisi bpy. Blender membuka berkas dengan eksekusi skrip tertanam dimatikan. Semua berkas keluaran termasuk JSON pemetaan bersifat privat.
+
+```sh
+python revisions/hair04/run.py --scene "$INPUT" --references "$REFS" \
+  --config "$MAP" --strength 1 --output "$NEW" --bpy-python "$BPY_PYTHON"
+```
+
+Gunakan direktori tujuan baru. Tanpa --config, pembaca mencari mapping.json di direktori acuan. Tanpa keduanya, pengenal konservatif mencari satu mesh dengan slot Hair atau 髪 dan tulang Head atau 頭. Kamera depan berupa perkiraan dan semua bagian terkunci. Periksa hasil pemetaan, tambahkan anotasi dan gunakan direktori baru. Ambiguitas objek atau rig menghentikan proses. Berkas yang diterima saat ini berupa satu mesh segitiga dalam meter pada transformasi identitas, Z atas, muka menghadap −Y, UV aktif, material berbasis node, kamera aktif, modifier armature pada rest pose dan tanpa shape key lama. Siapkan salinan khusus untuk aset di luar kontrak ini.
+
+## Pemetaan dan satuan
+
+- Tetapkan object, head dan daftar indeks slot slots untuk rambut. face, eyes, crown adalah daftar slot struktural. exclude mengabaikan objek tak relevan seperti latar. pivot dalam meter, unit dalam meter per satuan skala kamera.
+- Setiap entri views berisi image relatif terhadap direktori acuan, viewport [lebar,tinggi], principal [cx,cy] dan camera [azimut derajat,elevasi derajat,u,v,piksel per unit,fokal piksel]. Koordinat piksel dari kiri atas, tanpa roll atau distorsi lensa. points memetakan [indeks vertex nonrambut,x,y]. Gunakan mata, hidung, dagu, garis wajah dan mahkota. mask dan valid opsional adalah PNG biner rambut dan area sah. Bila kamera diketahui langsung, calibrated dapat diisi true. Jangan gunakan untuk melegitimasi tebakan.
+- groups opsional memuat id unik, region, enabled, serta vertices atau patches. Nama patch berupa indeks slot, tanda hubung dan indeks vertex terkecil. Gabungkan beberapa patch atau bagi dengan daftar vertex eksplisit tanpa tumpang tindih. Petakan seluruh rambut. regions dapat mematikan satu wilayah. axis dari akar ke ujung dan outward ke luar adalah vektor lokal objek. Default masing-masing [0,0,-1] dan [0,-1,0]. Koreksi manual untuk kepangan melengkung dan pusaran. anchor adalah fraksi panjang proyeksi yang dikunci. Batas segmen, sambungan dan vertex yang berbagi permukaan luar ikut dipasak.
+- Di setiap view, traces memetakan ID ke baris [y,x kiri,x kanan] pada bagian yang terpisah jelas. tips memetakan ID ke [vertex ujung,x,y]. order opsional memetakan ID ke daftar [vertex rambut,vertex tetap,tanda] dengan +1 untuk rambut di depan. Tandai holdout true untuk validasi. confidence nol menonaktifkan observasi. Gunakan setidaknya dua sudut pelatihan berbeda ≥10° dan satu sudut uji per grup. Tanpa tiga landmark atau kamera terverifikasi, observasi tidak ikut fitting.
+- views_render berisi [nama,indeks view,[pusat x,pusat y,lebar crop],lebar keluaran,tinggi keluaran]. Gunakan front, left, right, detail dan eyes untuk lembar depan. Gunakan full, profileL, profileR, back dan top untuk lembar kedua. rear_index menentukan tampilan ID belakang bila ada. spp untuk gambar diam. turntable berisi frames, center dalam meter, span dalam meter, width dan height. Output video 8 fps. Tanpa perbaikan yang aman sistem hanya merender A lalu memakai ulang hasil itu dan melewati video duplikat.
+- Lihat [fixture](../revisions/hair04/smoke.py) dan fungsi fixture di test_hair04.py untuk contoh mandiri. Jalankan `python revisions/hair04/smoke.py "$NEW" "$BPY_PYTHON"` untuk membuat dua pita berujung meruncing, rig, tiga kamera, uji Lattice berbobot, fitting, validasi dan pratinjau kecil.
+
+## Metode dan pemulihan
+
+OpenCV memproyeksikan landmark. SciPy membatasi parameter kamera dan menyelaraskan tepi struktur terdekat. Kunci fit.json sebelum optimasi bentuk. Galat RMS dan batas ketidakpastian adalah indikator praktis, bukan interval kepercayaan statistik. BMesh memberi konektivitas. Periksa seam UV, slot, arah normal, tulang dominan, kedekatan dan arah aliran di blueprint.json sebelum menerima grup. Nomor stabil pada topologi yang sama. Z-buffer mengukur keterlihatan, lebar, lengkung, tetangga, jarak ke tepi dan landmark. Posisi pusat yang terproyeksi dapat tersembunyi. Mask warna tidak memisahkan semua lapisan atau alpha.
+
+Pengontrol menggunakan kerangka lateral, luar, panjang. lift_mm, separation_mm, curve_mm, tip_mm dan tiga vektor sections_mm memasukkan milimeter. rotation_deg adalah vektor rotasi lokal dalam derajat. thickness berisi tiga rasio jari-jari melintang positif. Peralihan kubik dan polinomial menghubungkan pangkal bebas, tengah dan ujung. Skala global 0–1 mencampur koordinat dengan basis. Pada salinan hasil, setel nilai HAIR04.B, C atau D ke nol untuk reset. Untuk membangun ulang gunakan geometry.rebuild(mesh, groups, corrections[tag], strength) dengan mesh.npz dan hasil geometry.groups. Jangan menerapkan dua kali. Gunakan Basis asli saat rig dievaluasi. Tidak ada solver dinamika baru.
+
+Batas perpindahan memakai nilai terkecil di antara lebar kepala dibagi 12, panjang bebas dibagi 6 dan jari-jari ditambah jarak bebas lokal. Optimasi soft-L1 dimulai dengan translasi atau lengkung lalu menambah rotasi atau ketebalan. Residual meliputi tepi, irisan siluet, celah ke garis tengah, ujung, urutan depan, regangan, pasak, jarak tetangga dan gerak minimal. Interval scanline hanya layak untuk satu bentang terlihat. Periksa order secara visual karena pasangan collar hanya proksi kedalaman. D membatasi pencarian pada keluarga yang lolos uji per grup. Selisih subpiksel kecil mengutamakan kontrol yang lebih sederhana. Simpan trial.json untuk usulan dan presets.json untuk hasil setelah validasi. Jangan gunakan usulan yang ditolak.
+
+Gerbang membandingkan basis, UV, indeks, bobot, rig, normal, material, pose, perpindahan, galat pasak, mata dan pasangan BVH. Regangan tepi maksimum 16% merupakan batas internal percobaan. Kenaikan kontak internal saat pose perlu ditinjau dan tidak boleh melewati hitungan rest A. Jumlah pasangan bukan ukuran kedalaman penetrasi. Render Cycles CPU sesudah gerbang, tanpa manipulasi visual per kandidat. HAIR-03 tetap modul material. HAIR-01/02 dan AnyHair tetap jalur rekonstruksi tersendiri. Dinamika belum diuji.
+
+## Bukti Gratia
+
+[Ringkasan pengukuran](../validation/hair04.json). Dari 32 grup hanya dua helai panjang dekat wajah memiliki korespondensi yang cukup kuat. B memperbaiki posisi ujung dan celah dekat kerah. D sedikit lebih baik pada lebar irisan siluet secara agregat, tetapi selisih tepi B/D sekitar 0,03 px jauh di bawah ketidakpastian kamera. Poni tengah, akar, kepangan dan ponytail tetap. Cahaya, alpha, bayangan dan pose dapat menjelaskan sebagian perbedaan. Profil uji 10 masih sulit. Mask lokal di profil itu justru memburuk. Kualitas artistik menunggu keputusan owner. Satu karakter dan satu fixture tidak membuktikan otomatisasi universal.

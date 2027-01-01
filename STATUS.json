@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / HAIR-03 artistic review. Original PMX remains active. No merge, dynamics or global SHD.",
+  "priority": "HOLD / HAIR-04 owner visual review. Original PMX remains active. No merge, dynamics or global SHD.",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -301,7 +301,7 @@
     "baseline": "382b7a1472ac2820eeb840bc0e7f5b614f985ea0",
     "scope": "Opt-in static Cycles material and directional surface",
     "engineering": "Static CPU with limitations",
-    "artistic": "PENDING OWNER REVIEW",
+    "artistic": "OWNER APPROVED SHADING DIRECTION / B baseline for HAIR-04",
     "recommendation": "B / compare against A",
     "fallback": "Original PMX",
     "enabled_by_default": false,
@@ -311,5 +311,20 @@
     "notes": "knowledge/HAIR03.md",
     "evidence": "validation/hair03.json",
     "recovery": "revisions/hair03/recovery-manifest.json"
+  },
+  "hair_04": {
+    "branch": "hair-04-geometry-enhancement",
+    "baseline": "4f3c4d053b51042f4521d257b5e9f30dd34a2d5c",
+    "scope": "Opt-in local geometry on HAIR-03 B",
+    "engineering": "PASS with limitations / static and one pose",
+    "artistic": "PENDING OWNER REVIEW",
+    "recommendation": "B / placement",
+    "fallback": "A resets geometry. Original PMX remains immutable.",
+    "enabled_by_default": false,
+    "dynamics": false,
+    "merge": "HOLD",
+    "notes": "knowledge/HAIR04.md",
+    "evidence": "validation/hair04.json",
+    "recovery": "revisions/hair04/recovery-manifest.json"
   }
 }

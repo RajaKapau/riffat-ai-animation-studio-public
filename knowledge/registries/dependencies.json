@@ -577,5 +577,62 @@
         "attribution": "THIRD_PARTY_NOTICES.md"
       }
     ]
+  },
+  "experimental_hair04": {
+    "scope": "ADOPT / local geometry, frozen projection and CPU review only",
+    "inherits": "experimental_hair03",
+    "enabled_by_default": false,
+    "compatibility": "Separate CPython 3.12 analysis and CPython 3.13 bpy via NPZ and JSON. No vendoring or new install.",
+    "components": [
+      {
+        "name": "Blender / bpy",
+        "version": "5.2.6 LTS",
+        "license": "GPL-2.0-or-later, Cycles core Apache-2.0",
+        "role": "BMesh, rig, Shape Keys, BVH, Cycles CPU. Lattice group smoke only",
+        "provenance": "https://www.blender.org/about/license/"
+      },
+      {
+        "name": "NumPy",
+        "version": "2.2.6 / 2.6.0",
+        "license": "BSD-3-Clause",
+        "role": "local frames / bpy arrays",
+        "provenance": "https://numpy.org/doc/stable/license.html"
+      },
+      {
+        "name": "SciPy",
+        "version": "1.18.1",
+        "license": "BSD-3-Clause",
+        "role": "connectivity, KD tree and bounded fitting",
+        "provenance": "https://github.com/scipy/scipy"
+      },
+      {
+        "name": "opencv-python-headless",
+        "version": "4.12.0.88",
+        "license": "MIT wrapper / Apache-2.0 OpenCV",
+        "role": "projection and edges",
+        "provenance": "https://github.com/opencv/opencv"
+      },
+      {
+        "name": "Pillow",
+        "version": "13.0.0",
+        "license": "MIT-CMU",
+        "role": "review layout",
+        "provenance": "https://pypi.org/project/pillow/13.0.0/"
+      },
+      {
+        "name": "FFmpeg",
+        "version": "7.1.5 Debian",
+        "license": "GPL-enabled build with GPL libx264",
+        "role": "local MP4 encode",
+        "provenance": "https://ffmpeg.org"
+      }
+    ],
+    "excluded": "libigl and Mesh Deform not needed. AnyHair remains separate.",
+    "regression_coverage": [
+      "revisions/hair04/test_hair04.py",
+      "revisions/hair04/smoke.py"
+    ],
+    "fallback": "Unmodified input scene",
+    "evidence": "validation/hair04.json"
   }
 }

@@ -1,0 +1,371 @@
+{
+  "validation": {
+    "A": {
+      "contacts": {
+        "head": 97,
+        "accessory": 0,
+        "other_hair": 788,
+        "other": 12,
+        "internal": 67
+      },
+      "vectors_invalid": [
+        0,
+        1
+      ],
+      "vertex_count": 166981,
+      "triangles": 242705,
+      "pose_motion_m": 0.08427217602729797,
+      "posed_contacts": {
+        "head": 97,
+        "acc": 0,
+        "hair": 788,
+        "other": 0,
+        "internal": 66
+      },
+      "pose_outside_mm": 0.0
+    },
+    "B": {
+      "max_mm": 12.487194061279297,
+      "median_moved_mm": 3.9344253540039062,
+      "moved": 661,
+      "attachment_mm": 0.0,
+      "outside": 0,
+      "new_degenerate": 0,
+      "inverted": 0,
+      "max_strain": 0.08116006851196289,
+      "contacts": {
+        "head": 97,
+        "accessory": 0,
+        "other_hair": 763,
+        "other": 0,
+        "internal": 67
+      },
+      "reload": true,
+      "vectors_invalid": [
+        0,
+        1
+      ],
+      "posed_distance_m": 0.012487206608057022,
+      "exact_reset": true,
+      "max_eye_pixel_loss": 0,
+      "posed_contacts": {
+        "head": 97,
+        "acc": 0,
+        "hair": 763,
+        "other": 0,
+        "internal": 67
+      },
+      "pose_outside_mm": 0.0
+    },
+    "C": {
+      "max_mm": 10.112393379211426,
+      "median_moved_mm": 5.6437153816223145,
+      "moved": 661,
+      "attachment_mm": 0.0,
+      "outside": 0,
+      "new_degenerate": 0,
+      "inverted": 0,
+      "max_strain": 0.12668335437774658,
+      "contacts": {
+        "head": 97,
+        "accessory": 0,
+        "other_hair": 748,
+        "other": 10,
+        "internal": 67
+      },
+      "reload": true,
+      "vectors_invalid": [
+        0,
+        1
+      ],
+      "posed_distance_m": 0.010112405754625797,
+      "exact_reset": true,
+      "max_eye_pixel_loss": 0,
+      "posed_contacts": {
+        "head": 97,
+        "acc": 0,
+        "hair": 748,
+        "other": 0,
+        "internal": 66
+      },
+      "pose_outside_mm": 0.0
+    },
+    "D": {
+      "max_mm": 12.068525314331055,
+      "median_moved_mm": 3.7177016735076904,
+      "moved": 661,
+      "attachment_mm": 0.0,
+      "outside": 0,
+      "new_degenerate": 0,
+      "inverted": 0,
+      "max_strain": 0.08408641815185547,
+      "contacts": {
+        "head": 97,
+        "accessory": 0,
+        "other_hair": 763,
+        "other": 0,
+        "internal": 67
+      },
+      "reload": true,
+      "vectors_invalid": [
+        0,
+        1
+      ],
+      "posed_distance_m": 0.012068526819348335,
+      "exact_reset": true,
+      "max_eye_pixel_loss": 0,
+      "posed_contacts": {
+        "head": 97,
+        "acc": 0,
+        "hair": 763,
+        "other": 0,
+        "internal": 66
+      },
+      "pose_outside_mm": 0.0
+    }
+  },
+  "metrics": {
+    "A": {
+      "render": {
+        "frames": 34,
+        "wall_s": 128.91703946599426,
+        "cpu_s": 493.85973607499994,
+        "peak_mib": 1028.6875
+      },
+      "train": {
+        "observations": 5,
+        "boundary_px": 7.498224685190992,
+        "strip_iou": 0.20360015438325424,
+        "gap_px": 6.3472842471459305,
+        "width_error_px": 2.444017365350212,
+        "landmark_px": 11.093161847249025,
+        "wrong_order": 0.0
+      },
+      "held": {
+        "observations": 6,
+        "boundary_px": 10.057397899425345,
+        "strip_iou": 0.18154410414988445,
+        "gap_px": 9.667737111547263,
+        "width_error_px": 3.117131683207999,
+        "landmark_px": 10.862846723282825,
+        "wrong_order": 0.0
+      }
+    },
+    "B": {
+      "render": {
+        "frames": 34,
+        "wall_s": 267.3793371600273,
+        "cpu_s": 837.407049257,
+        "peak_mib": 1041.69921875
+      },
+      "train": {
+        "observations": 5,
+        "boundary_px": 1.9777587440762505,
+        "strip_iou": 0.693769855321716,
+        "gap_px": 1.4484160171887903,
+        "width_error_px": 2.3506972875410095,
+        "landmark_px": 3.535642539466955,
+        "wrong_order": 0.0
+      },
+      "held": {
+        "observations": 6,
+        "boundary_px": 3.729827079251201,
+        "strip_iou": 0.5847507424189201,
+        "gap_px": 3.582473118129109,
+        "width_error_px": 3.0344345002459536,
+        "landmark_px": 3.6598508218194836,
+        "wrong_order": 0.0
+      }
+    },
+    "C": {
+      "render": {
+        "frames": 10,
+        "wall_s": 88.21634750801417,
+        "cpu_s": 342.204622199,
+        "peak_mib": 1053.5234375
+      },
+      "train": {
+        "observations": 5,
+        "boundary_px": 5.245148839077099,
+        "strip_iou": 0.35482648061325606,
+        "gap_px": 4.7494818756468025,
+        "width_error_px": 2.486104884989683,
+        "landmark_px": 10.83645426601955,
+        "wrong_order": 0.2
+      },
+      "held": {
+        "observations": 6,
+        "boundary_px": 7.5839887625020515,
+        "strip_iou": 0.2904690590141729,
+        "gap_px": 7.069462504543412,
+        "width_error_px": 3.3315195898875714,
+        "landmark_px": 10.662266341252902,
+        "wrong_order": 0.0
+      }
+    },
+    "D": {
+      "render": {
+        "frames": 10,
+        "wall_s": 85.47319913800635,
+        "cpu_s": 336.155872628,
+        "peak_mib": 1060.05859375
+      },
+      "train": {
+        "observations": 5,
+        "boundary_px": 1.832708618929867,
+        "strip_iou": 0.7124340586773455,
+        "gap_px": 1.3563229521033684,
+        "width_error_px": 2.247804747771194,
+        "landmark_px": 3.534068084189549,
+        "wrong_order": 0.0
+      },
+      "held": {
+        "observations": 6,
+        "boundary_px": 3.699405512185717,
+        "strip_iou": 0.5908191079503584,
+        "gap_px": 3.521483553552184,
+        "width_error_px": 3.047486887468827,
+        "landmark_px": 3.8850609408934367,
+        "wrong_order": 0.0
+      }
+    }
+  },
+  "fit": [
+    {
+      "before_px": 1.226507362970009,
+      "rms_px": 1.0541833201558546,
+      "uncertainty_px": 1.5,
+      "landmarks": 18
+    },
+    {
+      "before_px": 10.886072717391421,
+      "rms_px": 1.1939106394481374,
+      "uncertainty_px": 1.5,
+      "landmarks": 14
+    },
+    {
+      "before_px": 5.223944304870628,
+      "rms_px": 3.3332339469684373,
+      "uncertainty_px": 3.3332339469684373,
+      "landmarks": 5
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": 2.3762441866396657,
+      "rms_px": 0.9147993657422466,
+      "uncertainty_px": 6,
+      "landmarks": 3
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": 12.068033776467239,
+      "rms_px": 3.1478769681581555,
+      "uncertainty_px": 3.1478769681581555,
+      "landmarks": 9
+    },
+    {
+      "before_px": 1.4514107353592944,
+      "rms_px": 0.9691660553697168,
+      "uncertainty_px": 1.5,
+      "landmarks": 18
+    },
+    {
+      "before_px": 9.830699860147863,
+      "rms_px": 3.475357671922791,
+      "uncertainty_px": 3.475357671922791,
+      "landmarks": 10
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    },
+    {
+      "before_px": null,
+      "rms_px": null,
+      "uncertainty_px": 6,
+      "landmarks": 0
+    }
+  ],
+  "recommendation": "B",
+  "artistic": "PENDING",
+  "stage": "HAIR-04",
+  "branch": "hair-04-geometry-enhancement",
+  "baseline": "4f3c4d053b51042f4521d257b5e9f30dd34a2d5c",
+  "engineering": "PASS with limitations",
+  "scope": "Static review plus head pose",
+  "merge": false,
+  "reference": {
+    "images": 17,
+    "manually_anchored": 7,
+    "groups": 32,
+    "corrected": 2,
+    "training": [
+      0,
+      1,
+      2
+    ],
+    "held": [
+      10,
+      12,
+      13,
+      14
+    ],
+    "notes": "Only traced spans, 5 training and 6 held view-clump pairs. Scores average per pair. Manual masks, perspective and occlusion limit inference. Profile 10 local mask regresses."
+  },
+  "limitations": [
+    "One short tangent inherited on a locked ponytail loop. No new invalid vectors.",
+    "One extra internal BVH pair in B vs posed A, within rest count. Existing intersections remain.",
+    "C violates one training depth proxy. B and D have no measured order reversals.",
+    "Timer sums include different workloads and contention. A and B include 24 extra turntable frames."
+  ],
+  "invariant_check": "Basis topology, UV, materials, weights, rig, custom normals, eye area, reload, reset and repeat positions verified",
+  "synthetic": "Twin ribbons, native Lattice with vertex group, rig, CLI, Cycles CPU and video verified"
+}
