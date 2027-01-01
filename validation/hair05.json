@@ -1,0 +1,337 @@
+{
+  "stage": "HAIR-05",
+  "scope": "Static CPU previews plus one rig pose. Timers are validation process seconds and RSS MiB. Per-render timings remain in private QC.",
+  "views": 17,
+  "reserved_current_stage": [
+    6,
+    8,
+    10,
+    12,
+    13,
+    14
+  ],
+  "landmark_views": 7,
+  "controlled": "Same nonhair geometry, material graphs and views. 36 packed images per scene.",
+  "enhanced_groups": 25,
+  "original_groups": 32,
+  "solver": "AnyHair 1.4.3 ABI 101. Equal points, offsets, radii, guides and locks in two runs.",
+  "rebuild": "Reloaded positions, topology, UV and assignments match a separate B/C/D build.",
+  "metrics": {
+    "A": {
+      "all_views": {
+        "n": 17,
+        "iou": 0.7489861922024139,
+        "contour_px": 10.388928104849423
+      },
+      "reserved": {
+        "n": 6,
+        "iou": 0.7412678534731653,
+        "contour_px": 9.098886171976725
+      },
+      "front": {
+        "iou": 0.6381416656877716,
+        "contour_px": 5.363265037536621
+      },
+      "eye_proxy": [
+        999,
+        1004
+      ],
+      "area_share": [
+        0.475935,
+        0.210475,
+        0.11197,
+        0.20162
+      ],
+      "projection_cpu_s": 65.61075415,
+      "contact": {
+        "rest": {
+          "head": {
+            "pairs": 402,
+            "area_fraction": 0.010021087427493938
+          },
+          "accessory": {
+            "pairs": 1567,
+            "area_fraction": 0.007692734143645743
+          },
+          "body": {
+            "pairs": 1169,
+            "area_fraction": 0.014259152809734176
+          }
+        },
+        "posed": {
+          "head": {
+            "pairs": 402,
+            "area_fraction": 0.010022415823775912
+          },
+          "accessory": {
+            "pairs": 1567,
+            "area_fraction": 0.007693745005905128
+          },
+          "body": {
+            "pairs": 2408,
+            "area_fraction": 0.02550375334612847
+          }
+        }
+      },
+      "faces": 29909,
+      "vertices": 24326,
+      "coverage": 1.0,
+      "counts": {
+        "short_tangent_corners": 1,
+        "degenerate": 0,
+        "flat_uv": 22
+      },
+      "clump_contacts": 69,
+      "cross_pairs": 6432,
+      "pose_max_mm": 9.574297904968262,
+      "pose_added_mm": 0.0,
+      "cpu": 9.783797643,
+      "rss": 579.94140625,
+      "packed": 36
+    },
+    "B": {
+      "all_views": {
+        "n": 17,
+        "iou": 0.7462577327549033,
+        "contour_px": 10.756145224851721
+      },
+      "reserved": {
+        "n": 6,
+        "iou": 0.7368692881965118,
+        "contour_px": 9.341123819351196
+      },
+      "front": {
+        "iou": 0.6480882035587467,
+        "contour_px": 5.405848026275635
+      },
+      "eye_proxy": [
+        976,
+        1004
+      ],
+      "area_share": [
+        0.465555,
+        0.21521,
+        0.11481,
+        0.204425
+      ],
+      "projection_cpu_s": 81.213726042,
+      "contact": {
+        "rest": {
+          "head": {
+            "pairs": 372,
+            "area_fraction": 0.009812485664860178
+          },
+          "accessory": {
+            "pairs": 1394,
+            "area_fraction": 0.00789207569542221
+          },
+          "body": {
+            "pairs": 1253,
+            "area_fraction": 0.01602201924408346
+          }
+        },
+        "posed": {
+          "head": {
+            "pairs": 372,
+            "area_fraction": 0.009813813978142386
+          },
+          "accessory": {
+            "pairs": 1394,
+            "area_fraction": 0.007893134582112408
+          },
+          "body": {
+            "pairs": 2177,
+            "area_fraction": 0.02372692868368183
+          }
+        }
+      },
+      "faces": 29909,
+      "vertices": 24326,
+      "coverage": 1.0,
+      "counts": {
+        "short_tangent_corners": 1,
+        "degenerate": 0,
+        "flat_uv": 22,
+        "short_flow": 0,
+        "brow_points": 1140
+      },
+      "clump_contacts": 66,
+      "cross_pairs": 6530,
+      "pose_max_mm": 9.574297904968262,
+      "pose_added_mm": 0.0,
+      "cpu": 6.523216481,
+      "rss": 630.9609375,
+      "packed": 36
+    },
+    "C": {
+      "all_views": {
+        "n": 17,
+        "iou": 0.7368214390824142,
+        "contour_px": 11.741957944982191
+      },
+      "reserved": {
+        "n": 6,
+        "iou": 0.7250806382159513,
+        "contour_px": 10.241600592931112
+      },
+      "front": {
+        "iou": 0.6182850630722678,
+        "contour_px": 7.185699462890625
+      },
+      "eye_proxy": [
+        1010,
+        1004
+      ],
+      "area_share": [
+        0.42291,
+        0.239325,
+        0.111885,
+        0.22588
+      ],
+      "projection_cpu_s": 79.857978261,
+      "contact": {
+        "rest": {
+          "head": {
+            "pairs": 285,
+            "area_fraction": 0.0007377450060124355
+          },
+          "accessory": {
+            "pairs": 1535,
+            "area_fraction": 0.0045387895732307325
+          },
+          "body": {
+            "pairs": 1253,
+            "area_fraction": 0.012289185052737071
+          }
+        },
+        "posed": {
+          "head": {
+            "pairs": 285,
+            "area_fraction": 0.0007378202981887922
+          },
+          "accessory": {
+            "pairs": 1535,
+            "area_fraction": 0.004539256036435974
+          },
+          "body": {
+            "pairs": 2276,
+            "area_fraction": 0.018685100205972353
+          }
+        }
+      },
+      "faces": 138695,
+      "vertices": 75024,
+      "coverage": 0.9973214285714286,
+      "counts": {
+        "short_tangent_corners": 1,
+        "degenerate": 0,
+        "flat_uv": 18,
+        "short_flow": 0,
+        "brow_points": 6610,
+        "lock": 48,
+        "follower": 55,
+        "guide": 20,
+        "native": 51
+      },
+      "clump_contacts": 697,
+      "cross_pairs": 50295,
+      "pose_max_mm": 9.574297904968262,
+      "pose_added_mm": 0.00013657139788847417,
+      "cpu": 12.070964863,
+      "rss": 694.203125,
+      "packed": 36,
+      "isolated": 0,
+      "indirect": 3,
+      "max_guide_turn_deg": 29.815150696551168
+    },
+    "D": {
+      "all_views": {
+        "n": 17,
+        "iou": 0.6922182641439583,
+        "contour_px": 14.616383075714111
+      },
+      "reserved": {
+        "n": 6,
+        "iou": 0.6911354623782874,
+        "contour_px": 12.78720466295878
+      },
+      "front": {
+        "iou": 0.6056915399239544,
+        "contour_px": 7.885884761810303
+      },
+      "eye_proxy": [
+        1010,
+        1004
+      ],
+      "area_share": [
+        0.318905,
+        0.219255,
+        0.133465,
+        0.328375
+      ],
+      "projection_cpu_s": 87.219852962,
+      "contact": {
+        "rest": {
+          "head": {
+            "pairs": 303,
+            "area_fraction": 0.0007053881788224698
+          },
+          "accessory": {
+            "pairs": 2485,
+            "area_fraction": 0.003148499343337223
+          },
+          "body": {
+            "pairs": 237,
+            "area_fraction": 0.0004074296295457449
+          }
+        },
+        "posed": {
+          "head": {
+            "pairs": 303,
+            "area_fraction": 0.000705388049587901
+          },
+          "accessory": {
+            "pairs": 2485,
+            "area_fraction": 0.003148497628977316
+          },
+          "body": {
+            "pairs": 529,
+            "area_fraction": 0.0011606652010893957
+          }
+        }
+      },
+      "faces": 223340,
+      "vertices": 112161,
+      "coverage": 1.0,
+      "counts": {
+        "short_tangent_corners": 0,
+        "degenerate": 0,
+        "flat_uv": 0,
+        "short_flow": 0,
+        "brow_points": 6942,
+        "lock": 74,
+        "follower": 55,
+        "guide": 20,
+        "native": 67
+      },
+      "clump_contacts": 995,
+      "cross_pairs": 97371,
+      "pose_max_mm": 0.00013657139788847417,
+      "pose_added_mm": 0.00013657139788847417,
+      "cpu": 20.907605430999997,
+      "rss": 766.04296875,
+      "packed": 36,
+      "isolated": 0,
+      "indirect": 4,
+      "max_guide_turn_deg": 32.71243724567061
+    }
+  },
+  "limitations": [
+    "Masks and focal length are approximate. Six views held out from this fit have prior exposure.",
+    "BVH contacts include intentional overlaps. No penetration depth or animation guarantee.",
+    "Indirect contacts do not prove correct attachments. PMX mixed weights explain residuals relative to rigid head rotation.",
+    "Frontal eye proxy excludes cornea. See knowledge/HAIR05.md for units and scope."
+  ],
+  "review": "Compare A/C. No proven overall gain. Keep A provisional and PMX as fallback.",
+  "artistic": "PENDING OWNER REVIEW"
+}

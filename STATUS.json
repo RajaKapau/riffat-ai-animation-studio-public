@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / HAIR-04 owner visual review. Original PMX remains active. No merge, dynamics or global SHD.",
+  "priority": "HOLD / HAIR-05 visual review. HAIR-04 B provisional only. Original PMX remains active.",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -326,5 +326,20 @@
     "notes": "knowledge/HAIR04.md",
     "evidence": "validation/hair04.json",
     "recovery": "revisions/hair04/recovery-manifest.json"
+  },
+  "hair_05": {
+    "branch": "hair-05-reconstruction",
+    "baseline": "01c2efc64a13d7c23471aaac9e80a2117fbb1e2f",
+    "scope": "Static enhancement, partial and full reconstruction",
+    "engineering": "Reproducible CPU previews with contact and reference-match limitations",
+    "artistic": "PENDING OWNER REVIEW",
+    "review": "A vs C. Keep A pending review.",
+    "fallback": "Original PMX",
+    "enabled_by_default": false,
+    "dynamics": false,
+    "merge": "HOLD",
+    "notes": "knowledge/HAIR05.md",
+    "evidence": "validation/hair05.json",
+    "recovery": "revisions/hair05/recovery-manifest.json"
   }
 }

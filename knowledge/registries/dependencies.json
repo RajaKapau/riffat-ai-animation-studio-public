@@ -634,5 +634,22 @@
     ],
     "fallback": "Unmodified input scene",
     "evidence": "validation/hair04.json"
+  },
+  "experimental_hair05": {
+    "inherits": [
+      "experimental_hair01",
+      "experimental_hair02",
+      "experimental_hair04"
+    ],
+    "scope": "Private static CPU evaluation",
+    "enabled_by_default": false,
+    "compatibility": "CPython 3.12, NumPy 2.2.6, OpenCV 4.12, SciPy 1.18.1, separate CPython 3.13 bpy 5.2.6. No add-on required in saved scenes.",
+    "solver": "AnyHair 1.4.3 standalone ABI 101, Apache-2.0, pinned in hair01/interchange.py",
+    "concept": "Tokoya scalp mapping only. No bundled code or runtime.",
+    "fallback": "Native explicit guides and followers. Original PMX if validation fails.",
+    "regression_coverage": [
+      "revisions/hair05/test_hair05.py"
+    ],
+    "evidence": "validation/hair05.json"
   }
 }

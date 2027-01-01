@@ -61,6 +61,10 @@ Untuk karakter lain pilih versi kontrol secara eksplisit. Pisahkan skala histori
 
 Sebelum mengatur intensitas, ukur simpangan mesh dalam ruang induk sepanjang klip. Pisahkan area bebas, penambat, struktur dan bagian tertutup. Audit kontribusi rig, pakaian, collider, jeda dan pemulihan. Perubahan ukuran memerlukan evaluasi ulang proksi volume, lapisan, tumbukan dan hasil bake. Validasi gerak bersama dan kesetaraan geometri setiap scene setelah berkas dibuka ulang. Laporkan persilangan segitiga, kandidat terlihat dari kamera dan artefak yang terkonfirmasi secara terpisah. Sampel still terbatas tidak membuktikan kestabilan seluruh klip.
 
+## HAIR-05 · Rekonstruksi geometri opt-in
+
+Pulihkan [input privat](knowledge/HAIR05.md) sesuai manifest. HAIR-04 B hanya baseline sementara A. Bekukan kamera dari landmark nonrambut, mask dan material HAIR-03 B. Petakan kelompok dan titik ikat, pisahkan observasi dari perkiraan, lalu jalankan revisions/hair05/run.py di folder baru. B memakai koreksi berjangkar, C mengganti kelompok terpilih dan D membangun semua lapisan. Periksa dahulu kontak, UV, pose, proyeksi dan siluet pada sudut cadangan. Bandingkan clay, detail serta turntable A/C. Pertahankan PMX asli sebagai fallback. Tunggu keputusan owner. Tunda shader, transparansi alis, dinamika dan merge.
+
 ## HAIR-04 · Geometri lokal opt-in
 
 Owner menerima arah shading B HAIR-03. Untuk [koreksi geometri](knowledge/HAIR04.md) gunakan salinan scene itu sebagai A. Verifikasi manifest dan 17 acuan privat Gratia. Untuk karakter lain petakan ulang sesuai topologi, rig, kamera dan hak aset. Jalankan revisions/hair04/run.py pada direktori baru. Kunci kamera dari landmark nonrambut, tinjau ID dan korespondensi lintas sudut, sisihkan sudut validasi. Pertahankan area ambigu. Periksa mata, drift, kontak, pose, reload, reset dan checksum. B HAIR-04 direkomendasikan untuk tinjauan saja. PMX asli tetap fallback. Pisahkan geometri dari shader, rekonstruksi dan dinamika. Hentikan sebelum merge dan tunggu keputusan visual.

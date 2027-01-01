@@ -173,6 +173,10 @@ python "$p/audit01.py" "$work" "$work/HAIR-01-QC.json"
 
 Jangan jalankan loader XGen sebagai bagian dari pemeriksaan. Hentikan pemakaian kandidat bila root, kontak, identitas mesh, versi atau reload gagal. Kembali ke builder native atau sumber PMX lama yang tidak diubah. Pertahankan sumber privat dan semua metadata hak.
 
+## HAIR-05
+
+Cocokkan [manifest](../revisions/hair05/recovery-manifest.json), Recovery.json privat, SHA256SUMS, izin dan checkpoint induk. Pulihkan HAIR-04 B sebagai A serta input [rekonstruksi](HAIR05.md). Gunakan direktori keluaran kosong dan proses Blender terpisah dengan autoexec mati. Bandingkan hash geometri hasil buka ulang, cakupan, kontak, proyeksi serta pose. Biarkan sumber asli dan seluruh pratinjau di penyimpanan privat.
+
 ## HAIR-04
 
 Pulihkan [manifest](../revisions/hair04/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Cocokkan kedua checkpoint asal dan identitas HAIR-03 B sebelum membuka A. Petakan 17 PNG dalam urutan nama terurut, mask, landmark dan ID clump. Ikuti [alur satu perintah](HAIR04.md) di lokasi baru. Cocokkan hash posisi, UV, bobot, graf dan pose. Jangan menimpa PMX, menggunakan fixture sebagai pengganti, atau memublikasikan keluaran privat.

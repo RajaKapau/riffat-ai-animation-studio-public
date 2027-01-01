@@ -537,5 +537,32 @@
     },
     "builder": "revisions/hair02/sculpt.py",
     "reference": "knowledge/HAIR02.md"
+  },
+  "experimental_hair05": {
+    "enabled_by_default": false,
+    "scope": "Internal review controls only",
+    "schema": "hair_blueprint/v1",
+    "modes": {
+      "A": "HAIR-04 B",
+      "B": "enhancement",
+      "C": "partial",
+      "D": "full"
+    },
+    "parameters": {
+      "enhance": "HAIR-04 group controls in mm, degrees, ratios and pinned root fraction",
+      "radii": "scalp semiaxes in head units",
+      "guide": "ordered XYZ in head units",
+      "width_thickness": "diameters in head units",
+      "twist": "radians",
+      "taper": "onset in (0,1)",
+      "diameters": "arc fraction, width ratio, depth ratio",
+      "ridge": "section relief ratio 0..0.18",
+      "camber": "centre bow / half depth, -0.5..0.5",
+      "wisps": "integer 0..64 per open lock before filtering",
+      "remove": "ordered source group indices",
+      "partial": "replacement lock IDs",
+      "brow_box": "min and max XYZ, metres"
+    },
+    "reference": "knowledge/HAIR05.md"
   }
 }

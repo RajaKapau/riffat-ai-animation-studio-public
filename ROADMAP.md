@@ -36,7 +36,9 @@ Target: motion-driven volumetric deformation, layered elasticity, inertia, dampi
 
 Owner memilih A pada [HAIR-02](knowledge/HAIR02.md). B dan C membuktikan jalur rekonstruksi secara teknis, tetapi ditolak secara artistik.
 
-Owner menerima arah material B [HAIR-03](knowledge/HAIR03.md). [HAIR-04](knowledge/HAIR04.md) menguji koreksi lokal pada dua helai sisi wajah. Tinjau B terhadap A dan D, terutama ujung, siluet profil dan kontak saat kepala berputar. PMX tetap default. Tunggu persetujuan visual sebelum integrasi. Dinamika dan SHD global tetap tertunda.
+Owner menerima arah material B [HAIR-03](knowledge/HAIR03.md). [HAIR-04](knowledge/HAIR04.md) menguji koreksi lokal pada dua helai sisi wajah. B menjadi acuan sementara tanpa persetujuan artistik.
+
+[HAIR-05](knowledge/HAIR05.md) membandingkan enhancement dan dua cakupan rekonstruksi. Tinjau A/C, belahan poni, pelipis, kontak mahkota serta celah ujung ekor. Backlog HAIR-06 mencakup warna, pantulan anisotropik, detail serat dan transparansi selektif di depan alis. PMX tetap default. Tunggu persetujuan visual sebelum integrasi. Dinamika dan SHD global tetap tertunda.
 
 Target:
 

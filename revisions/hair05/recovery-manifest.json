@@ -1,0 +1,24 @@
+{
+  "stage": "HAIR-05",
+  "branch": "hair-05-reconstruction",
+  "parent": {
+    "branch": "hair-04-geometry-enhancement",
+    "commit": "01c2efc64a13d7c23471aaac9e80a2117fbb1e2f",
+    "manifest_sha256": "fa2987210761d239ca4f2a0ae4291f7cd74e8b76aa85c0b59ef8497cffd33658",
+    "B_as_A_sha256": "b9f8e21f3e950533ba1cfa2c4d7da85d197045dbdbff2d650ff112bca9a578b9"
+  },
+  "private_root": "output/storage/hair05",
+  "private_manifest": "Recovery.json",
+  "review": ["A.blend","B.blend","C.blend","D.blend","Neutral.png","Reference.png","Detail.png","Turntable.mp4","Blueprint.zip","QC.json","Engineering-Report.md"],
+  "source": ["A.blend","mesh.npz","positions.npz","mapping.json","fit.json","design.json","blueprint.json","ref{0..16}.png","refmask{0..16}.png","valid{0..16}.png"],
+  "recovery": [
+    "Check owner rights and private hashes including ancestor PMX, 17 originals, HAIR-03 B and HAIR-04 A-D. Do not use substitute assets.",
+    "Populate a separate private source directory. Use the frozen fit. Keep head_extra and the revised view split from the final blueprint.",
+    "Use run.py with the reviewed AnyHair checkout and --review C. Compare reloaded geometry digests, per-view errors and pose checks. Saved Blender metadata and timings may differ.",
+    "Keep A if evidence is weak. Original PMX remains the production fallback. Stop for owner review."
+  ],
+  "cycles_cpu": {"seed":53,"calibrated_spp":9,"detail_spp":7,"clay_spp":5,"turn_spp":6,"denoise":"CPU OIDN FAST"},
+  "registry": "knowledge/registries/dependencies.json#experimental_hair05",
+  "public_assets": false,
+  "merge": false
+}
