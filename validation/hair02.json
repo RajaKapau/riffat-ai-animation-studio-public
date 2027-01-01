@@ -1,0 +1,138 @@
+{
+  "stage": "HAIR-02",
+  "baseline": "0b87d693effe1d79b004d1d840943b3d5972554d",
+  "branch": "hair-02-gratia",
+  "engineering": "STATIC PREVIEW / WITH LIMITATIONS",
+  "artistic": "PENDING OWNER REVIEW",
+  "recommended": "A",
+  "merge": false,
+  "dynamics": false,
+  "default_changed": false,
+  "controls": "Neutral recovered Cycles P2.1 / same non-hair positions, faces, UV layers, slot names, lighting and cameras",
+  "views": "14 fitted horizontal / diagonal plus three high-angle diagnostics. Mean IoU over frames, approximate HSV and manual ROI. Z-tested triangle surfaces only. No strand or alpha raster. No synthetic scores.",
+  "blender": "bpy 5.2.6 scene / 4.3.2 generic writer smoke",
+  "anyhair": {
+    "abi": 101,
+    "pin": "5b5aa91734ba721471f22a47e1fc0a5d9053ea27",
+    "repeat_equal": true,
+    "curves": 1261,
+    "guides": 79,
+    "retained": 290
+  },
+  "checks": {
+    "total": 360,
+    "passed": 353,
+    "skipped": 7,
+    "failed": 0,
+    "skips": "Legacy private fixtures",
+    "writer_smoke": true
+  },
+  "modes": {
+    "A": {
+      "visible_mask_iou": {
+        "first_14": 0.76762,
+        "all_17": 0.722474,
+        "full_length_5": 0.754541
+      },
+      "hair_mesh": {
+        "faces": 29909,
+        "vertices": 24326,
+        "finite": true,
+        "degenerate": 0,
+        "uv_flat": 22,
+        "uv_outside": 0,
+        "repeated_directed_edges": 0,
+        "pmx_opposed_faces": 3
+      },
+      "strand_count": 0,
+      "scalp": {
+        "hit": 3360,
+        "crown_hit": 958
+      },
+      "overlap_pairs": {
+        "head": 402,
+        "accessories": 1567,
+        "body": 424,
+        "armor": 757
+      },
+      "segments": 0,
+      "nonclear_segments": 0,
+      "build_reload_cpu_s": 8.64,
+      "process_rss_mib": 643.14,
+      "reload_equal": true
+    },
+    "B": {
+      "visible_mask_iou": {
+        "first_14": 0.766661,
+        "all_17": 0.722143,
+        "full_length_5": 0.756418
+      },
+      "hair_mesh": {
+        "faces": 73974,
+        "vertices": 44640,
+        "finite": true,
+        "degenerate": 0,
+        "uv_flat": 22,
+        "uv_outside": 0,
+        "repeated_directed_edges": 0,
+        "pmx_opposed_faces": 3
+      },
+      "strand_count": 18,
+      "scalp": {
+        "hit": 3360,
+        "crown_hit": 958
+      },
+      "overlap_pairs": {
+        "head": 402,
+        "accessories": 2448,
+        "body": 424,
+        "armor": 748
+      },
+      "segments": 1152,
+      "nonclear_segments": 0,
+      "build_reload_cpu_s": 11.57,
+      "process_rss_mib": 763.8,
+      "reload_equal": true
+    },
+    "C": {
+      "visible_mask_iou": {
+        "first_14": 0.736183,
+        "all_17": 0.702083,
+        "full_length_5": 0.685245
+      },
+      "hair_mesh": {
+        "faces": 191940,
+        "vertices": 96177,
+        "finite": true,
+        "degenerate": 0,
+        "uv_flat": 0,
+        "uv_outside": 0,
+        "repeated_directed_edges": 0,
+        "pmx_opposed_faces": 0
+      },
+      "strand_count": 650,
+      "scalp": {
+        "hit": 3360,
+        "crown_hit": 958
+      },
+      "overlap_pairs": {
+        "head": 424,
+        "accessories": 2393,
+        "body": 200,
+        "armor": 231
+      },
+      "segments": 26482,
+      "nonclear_segments": 0,
+      "build_reload_cpu_s": 20.66,
+      "process_rss_mib": 1221.79,
+      "reload_equal": true
+    }
+  },
+  "limitations": [
+    "Mask and camera uncertainty exceed A/B margin",
+    "Static intersections include designed contacts and are topology-dependent",
+    "Rest attachment only. No motion validation",
+    "Closed hair regions and material response behind the crown inferred",
+    "Retained PMX has flat UV triangles and opposed normals"
+  ]
+}

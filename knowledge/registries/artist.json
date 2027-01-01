@@ -517,5 +517,25 @@
       "subject": "Only synthetic fixture tested. Character approval pending.",
       "evidence": "validation/phy06.json"
     }
+  },
+  "experimental_hair02": {
+    "enabled_by_default": false,
+    "schema": "revisions/hair01/blueprint.schema.json",
+    "inner_field": "blueprint",
+    "additional_inputs": [
+      "radii",
+      "fit",
+      "braids",
+      "partial",
+      "constraints"
+    ],
+    "scope": "Fitted static previews only",
+    "modes": {
+      "A": "original",
+      "B": "partial",
+      "C": "full hybrid"
+    },
+    "builder": "revisions/hair02/sculpt.py",
+    "reference": "knowledge/HAIR02.md"
   }
 }

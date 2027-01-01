@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / HAIR-01 review. No merge or HAIR-02.",
+  "priority": "HOLD / HAIR-02 artistic review. No merge, HAIR-03 or hair dynamics.",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -281,5 +281,19 @@
     "evidence": "validation/hair01.json",
     "notes": "knowledge/HAIR01.md",
     "merge": "HOLD"
+  },
+  "hair_02": {
+    "branch": "hair-02-gratia",
+    "baseline": "0b87d693effe1d79b004d1d840943b3d5972554d",
+    "scope": "Gratia / private static reconstruction review",
+    "engineering": "Validated with limitations / mesh intersections remain",
+    "artistic": "PENDING OWNER REVIEW",
+    "recommendation": "A / original PMX",
+    "enabled_by_default": false,
+    "dynamics": false,
+    "merge": "HOLD",
+    "schema": "revisions/hair01/blueprint.schema.json",
+    "evidence": "validation/hair02.json",
+    "notes": "knowledge/HAIR02.md"
   }
 }

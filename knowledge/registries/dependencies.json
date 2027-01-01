@@ -539,5 +539,14 @@
         "compatibility": "Existing PHY pin retained. Not loaded by HAIR-01."
       }
     ]
+  },
+  "experimental_hair02": {
+    "inherits": "experimental_hair01",
+    "scope": "Static CPU only / isolated AnyHair 1.4.3 ABI 101 and native Blender meshes and curves",
+    "compatibility": "Recovered P2.1 Cycles scene in its original bpy 5.2.6 runtime. Generic writer smoke in Blender 4.3.2.",
+    "regression_coverage": "revisions/hair02/test_hair02.py",
+    "fallback": "Original PMX hair",
+    "evidence": "validation/hair02.json",
+    "enabled_by_default": false
   }
 }

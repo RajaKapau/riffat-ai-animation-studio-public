@@ -32,7 +32,9 @@ Target: motion-driven volumetric deformation, layered elasticity, inertia, dampi
 
 ### HAIR — Reference-Based Hair Reconstruction
 
-[HAIR-01](knowledge/HAIR01.md) selesai di branch hair-01 untuk fixture orisinal. Tiga mode native dan jembatan AnyHair CLI sudah diuji. Tahan merge dan HAIR-02 untuk keputusan owner. Belum ada evaluasi karakter atau rekonstruksi otomatis.
+[HAIR-01](knowledge/HAIR01.md) selesai di branch hair-01 untuk fixture orisinal. Tiga mode native dan jembatan AnyHair CLI sudah diuji.
+
+[HAIR-02](knowledge/HAIR02.md) mencapai evaluasi statis Gratia pada branch hair-02-gratia. Rekomendasi sementara A. Tinjau anyaman, arah poni dan pemisahan ujung dari kamera identik. Kontak mesh dan area tersembunyi masih memerlukan penilaian. Tunggu keputusan owner sebelum merge, HAIR-03 atau dinamika. Tidak ada perubahan default produksi.
 
 Target:
 
