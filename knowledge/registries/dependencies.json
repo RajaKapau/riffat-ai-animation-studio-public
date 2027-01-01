@@ -548,5 +548,34 @@
     "fallback": "Original PMX hair",
     "evidence": "validation/hair02.json",
     "enabled_by_default": false
+  },
+  "experimental_hair03": {
+    "scope": "Opt-in static material on existing object-linked PMX hair slots",
+    "compatibility": "bpy 5.2.6 Cycles CPU, OIDN CPU. No new installation. No AnyHair runtime.",
+    "regression_coverage": [
+      "revisions/hair03/test_hair03.py",
+      "revisions/hair03/smoke.py"
+    ],
+    "fallback": "Original PMX hair",
+    "evidence": "validation/hair03.json",
+    "enabled_by_default": false,
+    "components": [
+      {
+        "name": "Blender",
+        "version": "5.2.6",
+        "license": "GPL-2.0-or-later",
+        "role": "Native node graph and Cycles CPU (Cycles core Apache-2.0)",
+        "provenance": "https://www.blender.org/about/license/"
+      },
+      {
+        "name": "Gacha Setup",
+        "version": "3.9.6",
+        "license": "GPL-3.0-or-later (metadata), GPLv3 LICENSE",
+        "role": "Silver Palace material reference only, no loading or vendoring",
+        "provenance": "https://github.com/PaoloESAN/gacha-setup/tree/v3.9.6",
+        "archive_sha256": "c0cbfe268ef42daf5ae6f54b7c5318d5b61d1387e5e0c4de39c9e973dab0bab0",
+        "attribution": "THIRD_PARTY_NOTICES.md"
+      }
+    ]
   }
 }

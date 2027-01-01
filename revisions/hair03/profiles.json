@@ -1,0 +1,11 @@
+{
+  "status": "experimental",
+  "default": "original",
+  "probes": {"cross": 0.0, "along": 0.25},
+  "B": {
+    "rotation": 0.25, "anisotropy": 0.64,
+    "secondary": 0.048, "roughness": 0.39, "spread": 0.12,
+    "normal": 0.48, "root": 0.94, "tip": 1.04, "lift": 0.265
+  },
+  "C_surface": {"frequency": 448, "strength": 0.32, "distance": 0.00033, "normal": 0.86, "roughness_delta": 0.052}
+}

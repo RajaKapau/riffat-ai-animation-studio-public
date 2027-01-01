@@ -1,0 +1,27 @@
+{
+  "stage": "HAIR-03",
+  "branch": "hair-03-enhancement",
+  "baseline": "382b7a1472ac2820eeb840bc0e7f5b614f985ea0",
+  "scope": "Gratia static preview / Blender 5.2.6 Cycles CPU",
+  "artistic": "PENDING OWNER REVIEW",
+  "recommended": "B",
+  "default": "Original PMX",
+  "merge": false,
+  "geometry_changed": false,
+  "inherited_static_qc": "hair02.json / modes.A",
+  "silhouette": {
+    "source": "Recomputed from 17 prior A visible masks. Same camera projections and mesh for A/B/C. HSV, occlusion, alpha and camera uncertainty.",
+    "mean_14": 0.76762,
+    "mean_17": 0.722474,
+    "front": 0.667748
+  },
+  "protected_edges": 53769,
+  "height_alignment_uv_v_area": {"front": 0.93405, "rear": 0.87268},
+  "static_control": "10 views each, seed 53, 5 spp, CPU OIDN FAST, Standard, exposure 0",
+  "timing_caveat": "Elapsed and process CPU sums in seconds. Peak process RSS in MiB, shared B/C process. Overlapping workloads, no performance inference.",
+  "stills": {
+    "A": {"wall": 99.43, "cpu": 308.5, "rss": 1066.84},
+    "B": {"wall": 77.42, "cpu": 265.31, "rss": 1064.38},
+    "C": {"wall": 130.56, "cpu": 395.61, "rss": 1240.9}
+  }
+}

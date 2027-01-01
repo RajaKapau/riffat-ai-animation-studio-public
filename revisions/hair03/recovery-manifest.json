@@ -1,0 +1,42 @@
+{
+  "stage": "HAIR-03",
+  "parent": {
+    "branch": "hair-02-gratia",
+    "commit": "382b7a1472ac2820eeb840bc0e7f5b614f985ea0"
+  },
+  "runtime": {
+    "bpy": "5.2.6",
+    "engine": "CYCLES",
+    "device": "CPU",
+    "autoexec": false,
+    "seed": 53,
+    "view": "Standard",
+    "exposure": 0,
+    "still_samples": 5,
+    "denoiser": "OPENIMAGEDENOISE CPU FAST",
+    "sweep_samples": 4,
+    "sweep_denoise": false
+  },
+  "private_inputs": [
+    "HAIR-02 Recovery.json",
+    "Original A.blend",
+    "Gratia.pmx",
+    "geo.npz",
+    "rig.json",
+    "Gratia.json",
+    "Review-kit.zip",
+    "Screenshot gratia.zip"
+  ],
+  "private_verification": "Recovery.json, invariants.json, SHA-256. Check both stages before opening files.",
+  "profiles": "profiles.json",
+  "steps": [
+    "Verify authorization, archive members and source hashes",
+    "Recover original A and 17 references with HAIR-02 calibration",
+    "Verify UV and surface diagnostics, lock lighting and view controls",
+    "Apply material03.apply on separate copies, compare qc03 digests",
+    "Verify saved private previews and rebuild from source"
+  ],
+  "fallback": "original",
+  "artistic": "PENDING",
+  "merge": false
+}

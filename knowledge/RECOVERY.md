@@ -173,6 +173,10 @@ python "$p/audit01.py" "$work" "$work/HAIR-01-QC.json"
 
 Jangan jalankan loader XGen sebagai bagian dari pemeriksaan. Hentikan pemakaian kandidat bila root, kontak, identitas mesh, versi atau reload gagal. Kembali ke builder native atau sumber PMX lama yang tidak diubah. Pertahankan sumber privat dan semua metadata hak.
 
+## HAIR-03
+
+Periksa [manifest](../revisions/hair03/recovery-manifest.json), checksum privat dan hak akses. Pulihkan A asli dari HAIR-02 beserta kamera, mask dan input. Gunakan direktori baru, runtime terkunci, autoexec mati, tanpa add-on eksternal. Verifikasi slot dan map sebelum menerapkan [profil](HAIR03.md). Cocokkan digest mesh dan graf sesudah simpan, buka ulang dan pembangunan ulang. Hentikan bila sumber hilang atau hash berubah. Simpan branch HAIR-02 dan seluruh sumber unik.
+
 ## HAIR-02
 
 Gunakan branch hair-02-gratia berbasis 0b87d693effe1d79b004d1d840943b3d5972554d. Periksa manifest privat, hash dan hak terlebih dahulu. Buka hanya salinan A, B atau C dengan autoexec mati pada runtime Cycles asal. Gunakan salinan P2.1 netral untuk pembangunan ulang dan pertahankan final produksi. Nama material dapat tertaut ke objek. Pulihkan dua UV, atribut shader, bentuk rest, bobot dan label komponen sebelum mengganti permukaan. Pulihkan dokumen fit, kamera, mask dan parameter AnyHair yang sesuai dengan checkpoint. Bandingkan digest geometri dan kontrol nonrambut setelah buka ulang. Git memuat [kode](HAIR02.md) dan bukti agregat saja. Jangan mengganti input privat dengan hasil fixture.

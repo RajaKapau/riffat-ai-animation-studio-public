@@ -61,9 +61,13 @@ Untuk karakter lain pilih versi kontrol secara eksplisit. Pisahkan skala histori
 
 Sebelum mengatur intensitas, ukur simpangan mesh dalam ruang induk sepanjang klip. Pisahkan area bebas, penambat, struktur dan bagian tertutup. Audit kontribusi rig, pakaian, collider, jeda dan pemulihan. Perubahan ukuran memerlukan evaluasi ulang proksi volume, lapisan, tumbukan dan hasil bake. Validasi gerak bersama dan kesetaraan geometri setiap scene setelah berkas dibuka ulang. Laporkan persilangan segitiga, kandidat terlihat dari kamera dan artefak yang terkonfirmasi secara terpisah. Sampel still terbatas tidak membuktikan kestabilan seluruh klip.
 
+## HAIR-03 · Material rambut opt-in
+
+Owner memilih A asli pada HAIR-02 dan menolak B/C rekonstruksi. Untuk [peningkatan material](knowledge/HAIR03.md), mulai dari salinan privat A. Periksa lisensi, hash, landmark, arah UV, normal dan mask. Uji kamera dan cahaya sebelum memutuskan perubahan bentuk. Kunci kontrol untuk A asli, B material, C material dengan detail permukaan. Gunakan Cycles CPU dan slot rambut terverifikasi. C tidak mengubah geometri pada Gratia. Periksa digest mesh, rig dan graf setelah reload dan rebuild. Pulihkan material asli bila ada regresi. Angka eksperimen tetap internal. Tunggu penilaian artistik sebelum merge atau perubahan default. Dinamika dan SHD global tetap tertunda.
+
 ## HAIR-02 · Rekonstruksi multi-sudut
 
-Gunakan [panduan evaluasi](knowledge/HAIR02.md) hanya pada salinan privat berizin. Pisahkan kepala, rambut dan aksesori serta simpan indeks sumber dan rig. Validasi field blueprint terhadap v1, periksa arah kulit kepala, jalur kepangan, hubungan induk, diameter dan kurva ujung. Kunci pose, kamera dan cahaya lintas A asli, B parsial, C hibrida penuh. Ukur mask terlihat pada referensi aktual. Laporkan bagian hasil inferensi, kontak mesh, radius serat dan digest reload. Kembalikan ke PMX bila hasil belum disetujui. Minta evaluasi visual owner sebelum merge, HAIR-03 atau dinamika baru.
+Gunakan [panduan evaluasi](knowledge/HAIR02.md) hanya pada salinan privat berizin. Pisahkan kepala, rambut dan aksesori serta simpan indeks sumber dan rig. Validasi field blueprint terhadap v1, periksa arah kulit kepala, jalur kepangan, hubungan induk, diameter dan kurva ujung. Kunci pose, kamera dan cahaya lintas A asli, B parsial, C hibrida penuh. Ukur mask terlihat pada referensi aktual. Laporkan bagian hasil inferensi, kontak mesh, radius serat dan digest reload. Kembalikan ke PMX bila hasil belum disetujui. Keputusan di atas berlaku untuk Gratia. Rekonstruksi tetap terpisah.
 
 ## HAIR-01 · Geometri rambut opt-in
 

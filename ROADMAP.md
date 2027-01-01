@@ -34,7 +34,9 @@ Target: motion-driven volumetric deformation, layered elasticity, inertia, dampi
 
 [HAIR-01](knowledge/HAIR01.md) selesai di branch hair-01 untuk fixture orisinal. Tiga mode native dan jembatan AnyHair CLI sudah diuji.
 
-[HAIR-02](knowledge/HAIR02.md) mencapai evaluasi statis Gratia pada branch hair-02-gratia. Rekomendasi sementara A. Tinjau anyaman, arah poni dan pemisahan ujung dari kamera identik. Kontak mesh dan area tersembunyi masih memerlukan penilaian. Tunggu keputusan owner sebelum merge, HAIR-03 atau dinamika. Tidak ada perubahan default produksi.
+Owner memilih A pada [HAIR-02](knowledge/HAIR02.md). B dan C membuktikan jalur rekonstruksi secara teknis, tetapi ditolak secara artistik.
+
+[HAIR-03](knowledge/HAIR03.md) menguji material dan detail permukaan pada mesh asli. Tinjau pemisahan poni, pantulan pada sisi gelap, kepangan dan keterbacaan mata. Kandidat B direkomendasikan untuk ditinjau. A tetap fallback. Berhenti sebelum integrasi, dinamika rambut atau SHD global.
 
 Target:
 

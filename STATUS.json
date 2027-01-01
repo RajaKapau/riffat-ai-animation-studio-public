@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / HAIR-02 artistic review. No merge, HAIR-03 or hair dynamics.",
+  "priority": "HOLD / HAIR-03 artistic review. Original PMX remains active. No merge, dynamics or global SHD.",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -287,7 +287,7 @@
     "baseline": "0b87d693effe1d79b004d1d840943b3d5972554d",
     "scope": "Gratia / private static reconstruction review",
     "engineering": "Validated with limitations / mesh intersections remain",
-    "artistic": "PENDING OWNER REVIEW",
+    "artistic": "OWNER DECISION / A selected, B and C rejected",
     "recommendation": "A / original PMX",
     "enabled_by_default": false,
     "dynamics": false,
@@ -295,5 +295,21 @@
     "schema": "revisions/hair01/blueprint.schema.json",
     "evidence": "validation/hair02.json",
     "notes": "knowledge/HAIR02.md"
+  },
+  "hair_03": {
+    "branch": "hair-03-enhancement",
+    "baseline": "382b7a1472ac2820eeb840bc0e7f5b614f985ea0",
+    "scope": "Opt-in static Cycles material and directional surface",
+    "engineering": "Static CPU with limitations",
+    "artistic": "PENDING OWNER REVIEW",
+    "recommendation": "B / compare against A",
+    "fallback": "Original PMX",
+    "enabled_by_default": false,
+    "geometry_changed": false,
+    "dynamics": false,
+    "merge": "HOLD",
+    "notes": "knowledge/HAIR03.md",
+    "evidence": "validation/hair03.json",
+    "recovery": "revisions/hair03/recovery-manifest.json"
   }
 }
