@@ -1,0 +1,15 @@
+{
+  "stage":"HAIR-06",
+  "branch":"hair-06-advanced-shading",
+  "parent":{"branch":"hair-05-reconstruction","commit":"43f530837b91b75bcebd2ca2179a3ac2b77c731e","manifest_sha256":"8e3b44320227916036fd07570e52b361bcdc168243b31bafc996bbb0b47a8430","B_as_A_sha256":"09c8a1fa82b84eb87cc8bf998740bf4d4816782db7e0a0fb6c019348f35523c8"},
+  "private_root":"output/storage/hair06",
+  "private_manifest":"Recovery.json",
+  "source":["A.blend","B-geom.npz","B-check.json","attrs.npz","mapping.json","fit.json","profile.json","plan.json","ref{0..16}.png","valid{0..16}.png","refmask{0..16}.png"],
+  "review":["A.blend","B.blend","C.blend","01-Reference.png","02-Macro.png","03-Features.png","04-Light.mp4","Engineering-Report.md","QC.json","Profile.zip"],
+  "cycles_cpu":{"seed":53,"ref":9,"macro":10,"probe":8,"detail":7,"sweep":6,"denoiser":"OIDN CPU FAST","exposure":0,"view":"Standard"},
+  "instructions":"knowledge/HAIR06.md",
+  "registry":"knowledge/registries/dependencies.json#experimental_hair06",
+  "fallback":"HAIR-03 B on unchanged HAIR-05 B",
+  "public_assets":false,
+  "merge":false
+}

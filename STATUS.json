@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / HAIR-05 visual review. HAIR-04 B provisional only. Original PMX remains active.",
+  "priority": "HOLD / HAIR-06 visual review. HAIR-05 B chosen as experimental geometry. Original PMX remains active.",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -332,8 +332,8 @@
     "baseline": "01c2efc64a13d7c23471aaac9e80a2117fbb1e2f",
     "scope": "Static enhancement, partial and full reconstruction",
     "engineering": "Reproducible CPU previews with contact and reference-match limitations",
-    "artistic": "PENDING OWNER REVIEW",
-    "review": "A vs C. Keep A pending review.",
+    "artistic": "Owner selected B for HAIR-06",
+    "review": "Geometry match deferred.",
     "fallback": "Original PMX",
     "enabled_by_default": false,
     "dynamics": false,
@@ -341,5 +341,19 @@
     "notes": "knowledge/HAIR05.md",
     "evidence": "validation/hair05.json",
     "recovery": "revisions/hair05/recovery-manifest.json"
+  },
+  "hair_06": {
+    "branch": "hair-06-advanced-shading",
+    "baseline": "43f530837b91b75bcebd2ca2179a3ac2b77c731e",
+    "scope": "Static material comparison on identical HAIR-05 B geometry",
+    "engineering": "CPU review with documented limitations",
+    "artistic": "PENDING OWNER REVIEW",
+    "fallback": "HAIR-03 B on HAIR-05 B",
+    "enabled_by_default": false,
+    "dynamics": false,
+    "merge": "HOLD",
+    "notes": "knowledge/HAIR06.md",
+    "evidence": "validation/hair06.json",
+    "recovery": "revisions/hair06/recovery-manifest.json"
   }
 }

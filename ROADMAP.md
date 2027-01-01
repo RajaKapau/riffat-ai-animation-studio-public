@@ -38,7 +38,7 @@ Owner memilih A pada [HAIR-02](knowledge/HAIR02.md). B dan C membuktikan jalur r
 
 Owner menerima arah material B [HAIR-03](knowledge/HAIR03.md). [HAIR-04](knowledge/HAIR04.md) menguji koreksi lokal pada dua helai sisi wajah. B menjadi acuan sementara tanpa persetujuan artistik.
 
-[HAIR-05](knowledge/HAIR05.md) membandingkan enhancement dan dua cakupan rekonstruksi. Tinjau A/C, belahan poni, pelipis, kontak mahkota serta celah ujung ekor. Backlog HAIR-06 mencakup warna, pantulan anisotropik, detail serat dan transparansi selektif di depan alis. PMX tetap default. Tunggu persetujuan visual sebelum integrasi. Dinamika dan SHD global tetap tertunda.
+[HAIR-06](knowledge/HAIR06.md) menunggu pemilihan visual A/B/C. Owner memilih B [HAIR-05](knowledge/HAIR05.md) untuk pengujian material. Periksa warna poni, visibilitas alis, stabilitas serat dan arah kilau. Kesetaraan geometri, kontak dan celah ujung kuncir tetap tertunda. Pertahankan PMX asli. Tahan integrasi, dinamika rambut dan SHD global.
 
 Target:
 

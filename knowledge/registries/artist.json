@@ -564,5 +564,14 @@
       "brow_box": "min and max XYZ, metres"
     },
     "reference": "knowledge/HAIR05.md"
+  },
+  "experimental_hair06": {
+    "enabled_by_default": false,
+    "registry": "revisions/hair06/artist.json",
+    "format": "[initial, min, max] excluding C overrides",
+    "profile": "revisions/hair06/fixture.json",
+    "reference": "knowledge/HAIR06.md",
+    "scope": "Material only, pending owner review",
+    "fallback": "A"
   }
 }

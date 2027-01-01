@@ -188,3 +188,7 @@ Periksa [manifest](../revisions/hair03/recovery-manifest.json), checksum privat 
 ## HAIR-02
 
 Gunakan branch hair-02-gratia berbasis 0b87d693effe1d79b004d1d840943b3d5972554d. Periksa manifest privat, hash dan hak terlebih dahulu. Buka hanya salinan A, B atau C dengan autoexec mati pada runtime Cycles asal. Gunakan salinan P2.1 netral untuk pembangunan ulang dan pertahankan final produksi. Nama material dapat tertaut ke objek. Pulihkan dua UV, atribut shader, bentuk rest, bobot dan label komponen sebelum mengganti permukaan. Pulihkan dokumen fit, kamera, mask dan parameter AnyHair yang sesuai dengan checkpoint. Bandingkan digest geometri dan kontrol nonrambut setelah buka ulang. Git memuat [kode](HAIR02.md) dan bukti agregat saja. Jangan mengganti input privat dengan hasil fixture.
+
+## HAIR-06
+
+Verifikasi [manifest](../revisions/hair06/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Salin B HAIR-05 byte demi byte sebagai A. Pulihkan 17 gambar dan mask asli dari HAIR-05, lalu konfigurasi dan atribut dari Profile.zip privat. Periksa hak penggunaan. Jalankan [prosedur](HAIR06.md) di ruang baru. Bandingkan hash graf dan data mesh pada QC.json. Metadata Blender, waktu render dan denoising bisa berbeda. Pertahankan A saat validasi gagal. Jangan publikasikan input atau hasil visual.

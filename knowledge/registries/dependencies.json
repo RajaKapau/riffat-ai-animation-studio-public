@@ -651,5 +651,38 @@
       "revisions/hair05/test_hair05.py"
     ],
     "evidence": "validation/hair05.json"
+  },
+  "experimental_hair06": {
+    "enabled_by_default": false,
+    "runtime": "CPython 3.13 / bpy 5.2.6 / NumPy 2.6 / Cycles CPU. No add-on.",
+    "analysis": "CPython 3.12 / NumPy 2.2.6 / OpenCV 4.12 / Pillow 13 / FFmpeg 7.1.5",
+    "inherits": [
+      "experimental_hair04"
+    ],
+    "sources": [
+      {
+        "name": "Gacha Setup",
+        "version": "3.9.6",
+        "provenance": "https://github.com/PaoloESAN/gacha-setup",
+        "commit": "43f27e8dcc1a6d779b721fda5e0d85c3ee801ed6",
+        "license": "GPL-3.0 repository. No separate library redistribution grant established.",
+        "role": "Silver Palace node links and sp_shader channel semantics independently adapted to Cycles. No embedded vendor code or binary.",
+        "library_sha256": "161d26a6c27364a60af12e667c3109503f4c5ab52033f38db0063f10ce32546d"
+      },
+      {
+        "name": "Endfield Character Rendering",
+        "provenance": "https://github.com/congyuxiaoyoudao/Endfield_Character_Rendering",
+        "commit": "2634c570011f0dd2c9199dc0e719136c69ca933e",
+        "license": "MIT / 2025 TheOnlyProblem",
+        "role": "Concept only. View gate and layered brow visibility. No Unity URP, vertex offset or vendor code."
+      }
+    ],
+    "fallback": "HAIR-03 B",
+    "regression_coverage": [
+      "revisions/hair06/test_hair06.py",
+      "revisions/hair06/smoke.py",
+      "revisions/hair06/verify.py"
+    ],
+    "evidence": "validation/hair06.json"
   }
 }

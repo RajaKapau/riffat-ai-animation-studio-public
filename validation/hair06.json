@@ -1,0 +1,24 @@
+{
+  "stage": "HAIR-06",
+  "baseline": "HAIR-05 B geometry with HAIR-03 B material",
+  "runtime": "bpy 5.2.6 LTS, Cycles CPU",
+  "artistic": "PENDING OWNER REVIEW",
+  "geometry_equivalence_to_reference": "DEFERRED",
+  "recovered_screenshots": 17,
+  "static_checks": {
+    "object_vertices": 166981,
+    "object_faces": 242705,
+    "hair_vertices": 24326,
+    "hair_faces": 29909,
+    "evaluated_vertex_sha256": "e2995e49faaef97691afd3b519648fb3259093c72a72b2325cc2c9baeafda00d",
+    "identical": ["vertices", "evaluated coordinates", "topology", "shape keys", "UV0", "UV1", "weights", "armature rest hierarchy", "normals", "nonhair materials", "six H05 fields"],
+    "source_limits": {"flat_uv_triangles":22, "short_tangent_corners":1, "degenerate_faces":0},
+    "reload": "PASS",
+    "reset": "PASS",
+    "graph_rebuild": "PASS",
+    "synthetic_bpy": "PASS"
+  },
+  "evidence_private": "QC.json and Recovery.json in the restricted review directory",
+  "limits": ["Frozen head and expression", "Uncertain source light and tone curve", "Regional mask uncertainty", "No animation rig validation", "No dynamics"],
+  "merge": false
+}

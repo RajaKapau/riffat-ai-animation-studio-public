@@ -1,5 +1,7 @@
 # HAIR-05 · Rekonstruksi geometri bertingkat
 
+**Keputusan setelah review** — Owner memilih B untuk [HAIR-06](HAIR06.md). Kesesuaian geometri dengan acuan masih tertunda. Catatan berikut merekam evaluasi sebelum keputusan.
+
 [Implementasi](../revisions/hair05) · [Bukti](../validation/hair05.json) · [Pemulihan](../revisions/hair05/recovery-manifest.json)
 
 Owner belum menyetujui geometri HAIR-04. Pertahankan PMX asli sebagai fallback. A adalah salinan B HAIR-04. Semua perbandingan material memakai graf B HAIR-03. Override clay dan pencahayaan lingkungan netral 0,72 hanya hidup selama render clay. Tidak ada perubahan produksi, shader, PHY atau Hair Dynamics.
