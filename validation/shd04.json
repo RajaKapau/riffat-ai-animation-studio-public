@@ -1,0 +1,175 @@
+{
+  "scope": "Static Cycles CPU, SHD-02 C baseline, object-level material overrides",
+  "engineering": "PASS static preservation / reload / independent rebuild / fallback",
+  "artistic": "PENDING OWNER REVIEW",
+  "runtime": "5.2.6 LTS",
+  "tests": {
+    "total": 397,
+    "skipped": 11,
+    "passed": 386,
+    "failures": 0,
+    "excluded": [
+      "hair07",
+      "hair071",
+      "hair072"
+    ],
+    "summary": "386 lulus, 11 dilewati dan 0 gagal dari 397 pengujian"
+  },
+  "unchanged": {
+    "counts": [
+      166981,
+      242705
+    ],
+    "uv_layers": 2,
+    "shape_keys": 3,
+    "packed": 36,
+    "actions": 0
+  },
+  "source_views": 17,
+  "comparisons": [
+    "face",
+    "left",
+    "right",
+    "length"
+  ],
+  "lights": [
+    "front",
+    "side",
+    "rear"
+  ],
+  "plates": 24,
+  "reused": 1,
+  "probes": 8,
+  "metric": "CIE76 of display median Lab, equal weight per eligible head region then per angle",
+  "mean": {
+    "A": 5.5971,
+    "B": 5.7864,
+    "C": 5.5048
+  },
+  "per_view": {
+    "face": {
+      "A": 5.0442,
+      "B": 5.484,
+      "C": 4.9331
+    },
+    "left": {
+      "A": 2.6075,
+      "B": 2.5488,
+      "C": 2.2359
+    },
+    "right": {
+      "A": 5.5827,
+      "B": 6.1072,
+      "C": 5.4839
+    },
+    "length": {
+      "A": 9.1538,
+      "B": 9.0056,
+      "C": 9.3664
+    }
+  },
+  "portrait": {
+    "Face": {
+      "A": 2.0578,
+      "B": 5.0482,
+      "C": 3.7028
+    },
+    "Eyes": {
+      "A": 2.7048,
+      "B": 2.6319,
+      "C": 2.8521
+    },
+    "Fringe": {
+      "A": 3.4252,
+      "B": 2.9301,
+      "C": 2.5996
+    },
+    "Length": {
+      "A": 11.9892,
+      "B": 11.3259,
+      "C": 10.5779
+    }
+  },
+  "nose_dx95": {
+    "A": 5.0,
+    "B": 1.0,
+    "C": 2.0
+  },
+  "alpha_crossings_max": {
+    "A": 0,
+    "B": 189,
+    "C": 189
+  },
+  "eye_holes": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "face_near_clip": {
+    "face": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0
+    },
+    "front": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 1.3844
+    },
+    "side": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0
+    },
+    "rear": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0
+    }
+  },
+  "isolated": {
+    "control": [
+      0.0,
+      9.0
+    ],
+    "no_self": [
+      0.583,
+      9.0
+    ],
+    "no_cast": [
+      0.785,
+      9.2
+    ],
+    "soft_sdf": [
+      6.29,
+      4.0
+    ],
+    "terminator": [
+      0.0,
+      9.0
+    ],
+    "forward_normal": [
+      0.819,
+      9.2
+    ],
+    "unlit": [
+      20.913,
+      1.0
+    ],
+    "rotate": [
+      25.866,
+      2.0
+    ]
+  },
+  "isolated_units": [
+    "mean absolute RGB delta from control in lower face",
+    "95th percentile horizontal luma step at nose"
+  ],
+  "limitations": [
+    "one private static SP profile",
+    "reference light unknown",
+    "approximate eroded material IDs",
+    "no animation or temporal stability test",
+    "sun direction must be synchronized with SP_LightDir"
+  ]
+}

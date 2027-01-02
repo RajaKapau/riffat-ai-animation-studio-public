@@ -1,0 +1,15 @@
+{
+  "branch": "shd-03-04-premium-head",
+  "parent": "ac3d982a925006b4d93d3d181322eaa64ed30368",
+  "parent_manifest": "0e2bf9f3e5c0aed3f67f8d577a4d7f595304cd72c2d0bb32d833e1c57b74038a",
+  "baseline": "SHD-02 C",
+  "fallback": ["SHD-02 A", "SHD-02 B"],
+  "approval": "Color foundation only. SHD-03/04 pending visual review.",
+  "enabled_by_default": false,
+  "runtime": "Blender bpy 5.2.6 LTS / Cycles CPU",
+  "dependency_registry": "experimental_shd04",
+  "private_inputs": ["SHD-02 Recovery.json and packed candidates", "SHD-02 workspace and calibrated reference crops", "head.json"],
+  "instructions": "knowledge/SHD04.md",
+  "exports": ["A.blend", "B.blend", "C.blend", "01-Front.png", "02-Diagonal.png", "03-Eyes.png", "04-Hair.png", "05-Light.png", "Profile.zip", "QC.json", "Report.md"],
+  "private_only": true
+}

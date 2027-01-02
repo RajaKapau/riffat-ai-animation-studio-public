@@ -42,7 +42,7 @@ Owner menerima arah material B [HAIR-03](knowledge/HAIR03.md). [HAIR-04](knowled
 
 ### SHD — Hybrid NPR–PBR Shader System
 
-[SHD-01/02](knowledge/SHD02.md) berhenti pada evaluasi visual owner. SHD-03–08 belum dimulai.
+[SHD-01/02](knowledge/SHD02.md) diterima sebagai fondasi warna. C menjadi baseline dengan A/B sebagai cadangan. [SHD-03/04](knowledge/SHD04.md) menunggu evaluasi artistik wajah, mata dan rambut. SHD-05–08 belum dimulai. Integrasi ke main ditahan.
 
 Target:
 

@@ -1,6 +1,6 @@
 # SHD-01/02 · Fondasi material dan warna
 
-[HAIR-08](HAIR08.md) menutup dinamika. [A/B/C](../revisions/shd02/presets.json) berikut khusus evaluasi material statis. Lihat [bukti agregat](../validation/shd02.json) dan laporan privat. Owner menentukan persetujuan visual. SHD-03–08 belum dimulai.
+[HAIR-08](HAIR08.md) menutup dinamika. [A/B/C](../revisions/shd02/presets.json) berikut khusus evaluasi material statis. Lihat [bukti agregat](../validation/shd02.json) dan laporan privat. Owner menerima fondasi warna C untuk [SHD-03/04](SHD04.md). A dan B tetap tersedia. Persetujuan artistik final masih terbuka.
 
 ## Matriks audit SHD-01
 

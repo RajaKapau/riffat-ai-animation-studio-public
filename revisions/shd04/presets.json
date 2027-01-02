@@ -1,0 +1,7 @@
+{
+  "version":1,
+  "review_only":true,
+  "A":{},
+  "B":{"sdf_width":0.255,"sdf_weight":0.39,"nose":0.34,"cheek":0.41,"scatter":0.055,"physical":0.18,"normal_wrap":0.44,"parallax":0.031,"catch":0.69,"caustic":0.32,"iris_depth":0.17,"sheen":0.125,"primary":0.55,"secondary":0.062,"rough":0.365,"fiber":1.08,"window":0.62,"ink":0.46,"gradient":0.098},
+  "C":{"sdf_width":0.158,"sdf_weight":0.68,"nose":0.45,"cheek":0.52,"scatter":0.085,"physical":0.245,"normal_wrap":0.29,"parallax":0.037,"catch":0.88,"caustic":0.39,"iris_depth":0.26,"sheen":0.21,"primary":0.59,"secondary":0.079,"rough":0.348,"fiber":1.22,"window":0.67,"ink":0.42,"gradient":0.155,"key_bounce":0.105}
+}

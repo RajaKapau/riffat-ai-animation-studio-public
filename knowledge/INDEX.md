@@ -2,6 +2,8 @@
 
 SYS-06 · [Ulasan](PRODUCTION.md) · [Kontrak](ARCHITECTURE.md) · [Parameter](registries/artist.json) · [Kebijakan](../THIRD_PARTY_NOTICES.md) · [Dependensi](registries/dependencies.json) · [Backlog](../ROADMAP.md) · [Pemulihan](RECOVERY.md)
 
+[SHD-03/04 · Kepala anime](SHD04.md) · [Modul](../revisions/shd04) · [Bukti](../validation/shd04.json)
+
 [HAIR-08 · Penutupan](HAIR08.md) · [SHD-01/02 · Audit dan warna](SHD02.md) · [Bukti](../validation/shd02.json)
 
 [HAIR-07.2 · Respons hierarkis](HAIR072.md) · [Kode](../revisions/hair072) · [Bukti](../validation/hair072.json) · [Pemulihan](RECOVERY.md#hair-072)

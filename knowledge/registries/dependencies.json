@@ -856,5 +856,24 @@
       "revisions/shd02/integrity.py",
       "revisions/shd02/smoke.py"
     ]
+  },
+  "experimental_shd04": {
+    "enabled_by_default": false,
+    "inherits": [
+      "experimental_shd02"
+    ],
+    "sources": "Reuse audited SHD-01 pinned commits, license decisions and component rights in experimental_shd02.sources. No new dependency.",
+    "techniques": [
+      "Gacha Setup 3.9.6 Silver Palace angular SDF and atlas concepts",
+      "Endfield references for eye layers and material-specific response",
+      "HoyoToon feature checklist only"
+    ],
+    "runtime": "bpy 5.2.6 LTS native Cycles CPU, same analysis environment as SHD-02",
+    "redistribution": "No external source, library, character or screenshot bundled.",
+    "regression_coverage": [
+      "revisions/shd04/test_head.py",
+      "revisions/shd04/build.py",
+      "revisions/shd04/diagnose.py"
+    ]
   }
 }

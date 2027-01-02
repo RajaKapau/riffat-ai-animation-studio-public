@@ -640,5 +640,30 @@
     "schema": "revisions/shd02/schema.json",
     "scope": "Static private review. No automatic migration.",
     "enabled_by_default": false
+  },
+  "head_review": {
+    "registry": "revisions/shd04/presets.json",
+    "enabled_by_default": false,
+    "baseline": "SHD-02 C",
+    "fallback": [
+      "SHD-02 A",
+      "SHD-02 B"
+    ],
+    "artist_controls": [],
+    "classification": {
+      "anime_npr": [
+        "face",
+        "iris",
+        "limbus",
+        "lash"
+      ],
+      "hybrid": [
+        "cornea",
+        "length",
+        "fringe"
+      ]
+    },
+    "private": "slot IDs, atlas coordinates, pigment values, landmark cameras, masks and QC rectangles",
+    "scope": "Static Silver Palace regional material adapter. Review settings only."
   }
 }

@@ -59,3 +59,7 @@ Bentham Final V3 menjadi produksi pertama. G30, MG-B dan V3 dipilih. Pengukuran 
 ## HAIR-08 · SHD-01/02
 
 Owner memilih HAIR-05 B, HAIR-06 C sementara dan A Legacy untuk dinamika produksi. Pengembangan dinamika ditutup. Cabang evaluasi menambahkan audit Cycles, profil warna opsional, material berbasis peran, kalibrasi warna multi-sudut dan QC statis. Approval warna masih menunggu review. Produksi yang sudah selesai tidak berubah.
+
+## SHD-03 dan SHD-04 · Evaluasi kepala
+
+SHD-02 C diterima sebagai fondasi warna. Tambahkan [modul Cycles](knowledge/SHD04.md) untuk bayangan wajah, respons mata dan dua lobus rambut, diagnostik statis, kontrol integritas serta pemulihan kandidat. Tunggu penilaian owner.

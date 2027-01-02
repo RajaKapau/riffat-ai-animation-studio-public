@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / SHD-01 and SHD-02 owner review",
+  "priority": "HOLD / SHD-03 and SHD-04 owner visual review",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -406,11 +406,22 @@
     "branch": "shd-01-02-color-foundation",
     "baseline": "d988df2cc28cac2a10e5bbc27d4b6b90fb37e879",
     "scope": "Static Cycles CPU, HAIR-06 C / linear color / regional response",
-    "artistic": "PENDING OWNER REVIEW",
+    "artistic": "Color foundation accepted. C is the head baseline. A and B retained. Final art pending.",
     "merge": "HOLD",
     "enabled_by_default": false,
     "notes": "knowledge/SHD02.md",
     "evidence": "validation/shd02.json",
     "recovery": "revisions/shd02/recovery-manifest.json"
+  },
+  "shd_03_04": {
+    "branch": "shd-03-04-premium-head",
+    "baseline": "ac3d982a925006b4d93d3d181322eaa64ed30368",
+    "scope": "Gratia static Cycles CPU, A = SHD-02 C, B = Premium Anime, C = Hybrid Cinematic",
+    "artistic": "PENDING OWNER REVIEW",
+    "merge": "HOLD",
+    "enabled_by_default": false,
+    "notes": "knowledge/SHD04.md",
+    "evidence": "validation/shd04.json",
+    "recovery": "revisions/shd04/recovery-manifest.json"
   }
 }

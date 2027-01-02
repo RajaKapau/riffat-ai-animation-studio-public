@@ -31,7 +31,7 @@ Ini batas tanggung jawab untuk integrasi berikutnya. Lokasi relatif terhadap rev
 | Hair Reconstruction | r4/locks.py | Dinamika kelompok lama dipertahankan. HAIR-01 membangun geometri dari blueprint. Pemetaan multi-sudut HAIR-02–05 tersedia. Ikuti keputusan HAIR-08. |
 | Motion Engine | ny67/animation.py, contact.py, r1/expression.py, bentham/r54d3 | Motion, morph dan kamera → track karakter dan objek pada satu jam, retarget, transisi, kontak tangan dan mulut. |
 | Physics Engine | universal, ny67/pmx_physics.py, r1, r2, r4 | Pose dan collider → deformasi torso, paha, rambut, telinga, kain dan aksesori. Bake sesudah pemeriksaan kontak. |
-| Hybrid Shader System | dual/sp_native.py, sp_cycles.py, r4/cycles_sp.py | Slot dan kanal → Eevee Native atau Cycles Enhanced. SHD-01/02 menambahkan profil linear dan regional statis di revisions/shd02. Validasi lintas game belum tersedia. |
+| Hybrid Shader System | dual/sp_native.py, sp_cycles.py, r4/cycles_sp.py | Slot dan kanal → Eevee Native atau Cycles Enhanced. SHD-01/02 menambahkan profil linear dan regional statis di revisions/shd02. SHD-03/04 menambahkan adapter kepala untuk graf regional SP dan H06 di revisions/shd04. Validasi lintas game belum tersedia. |
 | Artistic Director | r2–r5, bentham/r54c–r54e2 | Profil → framing, transisi, pencahayaan, lingkungan, cue dan grafis 3D. Owner memutuskan hasil visual. |
 | Blender/Cycles Render Backend | r5/assemble5.py, r5/scripts, bentham/r61 | Scene siap pakai dan profil → PNG berurutan dengan backend terkunci. |
 | Post-production Engine | bentham/r61/background.py, r5/scripts/sequence.py | Plate dan grafis MG-B atau RGB komposit R5 → MP4 sesuai aturan audio masing-masing. |

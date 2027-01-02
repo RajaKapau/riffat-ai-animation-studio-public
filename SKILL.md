@@ -67,7 +67,11 @@ Sebelum mengatur intensitas, ukur simpangan mesh dalam ruang induk sepanjang kli
 
 ## SHD-01 dan SHD-02 · Warna Cycles
 
-Gunakan [matriks dan prosedur](knowledge/SHD02.md). Audit setiap slot, kanal dan hak aset. Pisahkan Anime NPR, Hybrid dan Realistic PBR. Mulai dari material asli dan profil privat. Bandingkan A/B/C dengan kamera, cahaya dan transformasi identik. Periksa sisi lain serta pencahayaan netral, clipping, detail, warna regional dan integritas scene. Tahan promosi sebelum penilaian visual. Jangan menyalin profil Gratia sebagai standar atau memulai SHD-03–08.
+Gunakan [matriks dan prosedur](knowledge/SHD02.md). Audit setiap slot, kanal dan hak aset. Pisahkan Anime NPR, Hybrid dan Realistic PBR. Mulai dari material asli dan profil privat. Bandingkan A/B/C dengan kamera, cahaya dan transformasi identik. Periksa sisi lain serta pencahayaan netral, clipping, detail, warna regional dan integritas scene. Owner menerima fondasi warna C. Pertahankan A/B sebagai cadangan dan simpan nilai Gratia secara privat.
+
+## SHD-03 dan SHD-04 · Kepala anime
+
+Gunakan [panduan kepala](knowledge/SHD04.md) dan [preset evaluasi](revisions/shd04/presets.json). Mulai dari SHD-02 C. Verifikasi SDF, atlas, arah kepala, slot dan hak karakter. Sinkronkan SP_LightDir dengan matahari pada salinan untuk pengujian. Bandingkan wajah, iris, poni dan rambut panjang pada kamera tetap serta cahaya depan, samping dan belakang. Pisahkan hasil teknik dari keputusan artistik. Tunggu owner sebelum integrasi atau SHD-05–08.
 
 ## HAIR-06 · Warna, pantulan dan visibilitas alis
 

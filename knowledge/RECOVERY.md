@@ -208,3 +208,7 @@ Periksa [manifest](../revisions/hair072/recovery-manifest.json), Recovery.json d
 ## SHD-01/02
 
 Gunakan [manifest](../revisions/shd02/recovery-manifest.json) dan [prosedur](SHD02.md) dengan induk privat HAIR-06 C. Verifikasi SHA256SUMS dan Recovery.json sebelum membuka salinan dengan autoexec mati.
+
+## SHD-03/04
+
+Gunakan [manifest](../revisions/shd04/recovery-manifest.json) dan [urutan pemulihan](SHD04.md). Verifikasi SHD-02 C serta kamera dan referensi privat. Pertahankan SHD-02 A/B. Berkas .blend untuk review telah memuat tekstur.
