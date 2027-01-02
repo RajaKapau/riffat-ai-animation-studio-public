@@ -1,0 +1,26 @@
+{
+  "version":"hair_dynamics/xpbd1",
+  "status":"experimental",
+  "default_override":null,
+  "controls":{
+    "intensity":"Hair Motion Intensity",
+    "flexibility":"Hair Flexibility",
+    "inertia":"Hair Inertia",
+    "persistence":"Hair Persistence",
+    "independence":"Hair Group Independence",
+    "internal":"Hair Internal Dynamics"
+  },
+  "range":[1,10],
+  "columns":["frequency_hz","damping_ratio","load_fraction","density_kg_m","radius_m","reference_length_m"],
+  "profiles":{
+    "scalp":[14,1,0,0.012,0.002,0.15],
+    "braid":[12,0.92,0,0.020,0.005,0.14],
+    "fringe":[3.35,0.47,0.69,0.0024,0.003,0.15],
+    "temple":[3.1,0.5,0.68,0.004,0.004,0.22],
+    "frame":[2.75,0.44,0.78,0.0032,0.004,0.21],
+    "side":[3.05,0.48,0.74,0.0028,0.004,0.18],
+    "tail":[1.68,0.41,0.86,0.014,0.018,0.78],
+    "secondary":[1.88,0.39,0.85,0.0055,0.009,0.6],
+    "wisp":[2.57,0.38,0.75,0.0016,0.0025,0.18]
+  }
+}

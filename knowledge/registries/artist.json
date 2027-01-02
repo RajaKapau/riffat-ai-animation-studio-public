@@ -571,7 +571,15 @@
     "format": "[initial, min, max] excluding C overrides",
     "profile": "revisions/hair06/fixture.json",
     "reference": "knowledge/HAIR06.md",
-    "scope": "Material only, pending owner review",
+    "scope": "Owner selected C, further surface work deferred to SHD",
     "fallback": "A"
+  },
+  "experimental_hair07": {
+    "enabled_by_default": false,
+    "registry": "revisions/hair07/registry.json",
+    "reference": "knowledge/HAIR07.md",
+    "legacy": "compliant_cards_v1 via controls. Historical solver retained in legacy.py.",
+    "scope": "Experimental levels 1–10. C guide response at 60 Hz, one factor at a time.",
+    "fallback": "HAIR-06 C without dynamics"
   }
 }

@@ -61,6 +61,10 @@ Untuk karakter lain pilih versi kontrol secara eksplisit. Pisahkan skala histori
 
 Sebelum mengatur intensitas, ukur simpangan mesh dalam ruang induk sepanjang klip. Pisahkan area bebas, penambat, struktur dan bagian tertutup. Audit kontribusi rig, pakaian, collider, jeda dan pemulihan. Perubahan ukuran memerlukan evaluasi ulang proksi volume, lapisan, tumbukan dan hasil bake. Validasi gerak bersama dan kesetaraan geometri setiap scene setelah berkas dibuka ulang. Laporkan persilangan segitiga, kandidat terlihat dari kamera dan artefak yang terkonfirmasi secara terpisah. Sampel still terbatas tidak membuktikan kestabilan seluruh klip.
 
+## HAIR-07 · Dinamika rambut eksperimental
+
+Gunakan [prosedur dinamika](knowledge/HAIR07.md). Owner memilih geometri sementara HAIR-05 B dan material HAIR-06 C termasuk transparansi selektif. Tunda warna, shading dan detail ke SHD. Verifikasi Base, rig, UV, profil, guide dan hak aset. Pisahkan gerak carrier dari delta rambut. Bandingkan legacy, XPBD regional dan distribusi berkopel dengan input identik pada 60/120 Hz. Bake satu kali dari 120 Hz ke 30 fps. Periksa akar, tekuk, kontak guide dan segitiga terhadap pose sama, mata, transfer, reload dan determinisme. Pertahankan C HAIR-06 tanpa dinamika bila gagal. Enam kontrol bersifat opt-in. Tunggu keputusan visual sebelum integrasi.
+
 ## HAIR-06 · Warna, pantulan dan visibilitas alis
 
 Gunakan [prosedur material](knowledge/HAIR06.md) dan manifest privat. Cocokkan B HAIR-05 pilihan owner sebagai A. Pertahankan seluruh geometri. Verifikasi enam atribut, arah atlas, alis dan kanal mask per slot sebelum menyesuaikan profil. Kunci kamera, cahaya, pose dan manajemen warna. Pisahkan koreksi warna, shader B, dua teknik alis dan detail C. Periksa fallback, mesh, rig, graf setelah reload dan perubahan antarframe. Gunakan A bila tidak yakin. Pisahkan persetujuan visual dari QC. Jangan mengaktifkan preset global atau menggabungkan branch saat review tertunda.

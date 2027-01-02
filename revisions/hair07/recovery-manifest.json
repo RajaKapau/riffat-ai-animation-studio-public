@@ -1,0 +1,25 @@
+{
+  "stage":"HAIR-07",
+  "branch":"hair-07-advanced-dynamics",
+  "parent":{
+    "branch":"hair-06-advanced-shading",
+    "commit":"397156304facd2c4da3dfa05bf18e62fd55a66ee",
+    "manifest_sha256":"f3da31d47cd434af18199a249519193c8ba20eff1967f3145c529ae748d93041",
+    "C_as_Base_sha256":"de2f12e8a3d5bc3d72cd75d0492e94776844fef36db3d54ace3e341ea3c1ffdf"
+  },
+  "private_root":"output/storage/hair07",
+  "private_manifest":"Recovery.json",
+  "profile":["profile.json","legacy.json","attrs.npz","B-geom.npz","invariants.json","groom.npz","drive.npz","analysis.json"],
+  "review":["01-Motion.mp4","02-Detail.png","03-Diagnostic.png","A.blend","B.blend","C.blend","Engineering-Report.md","QC.json","Profile.zip"],
+  "legacy_inputs":["rig.json","geo.npz","original PMX","private Bullet 3.24 bridge"],
+  "solver_hz":[60,120],
+  "bake_hz":120,
+  "fps":30,
+  "frames":[1,121],
+  "cycles_cpu":{"seed":71,"animation_spp":2,"macro_spp":6,"denoiser":"OIDN CPU FAST"},
+  "registry":"knowledge/registries/dependencies.json#experimental_hair07",
+  "instructions":"knowledge/HAIR07.md",
+  "fallback":"HAIR-06 C without dynamics",
+  "public_assets":false,
+  "merge":false
+}

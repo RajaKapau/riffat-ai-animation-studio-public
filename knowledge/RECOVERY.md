@@ -192,3 +192,7 @@ Gunakan branch hair-02-gratia berbasis 0b87d693effe1d79b004d1d840943b3d5972554d.
 ## HAIR-06
 
 Verifikasi [manifest](../revisions/hair06/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Salin B HAIR-05 byte demi byte sebagai A. Pulihkan 17 gambar dan mask asli dari HAIR-05, lalu konfigurasi dan atribut dari Profile.zip privat. Periksa hak penggunaan. Jalankan [prosedur](HAIR06.md) di ruang baru. Bandingkan hash graf dan data mesh pada QC.json. Metadata Blender, waktu render dan denoising bisa berbeda. Pertahankan A saat validasi gagal. Jangan publikasikan input atau hasil visual.
+
+## HAIR-07
+
+Verifikasi [manifest](../revisions/hair07/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Untuk playback buka satu salinan A, B atau C dengan autoexec mati. Untuk rebuild gunakan folder baru dan salin C HAIR-06 sebagai Base.blend. Periksa hash, hak dan versi sebelum memakai Profile.zip serta input A terpisah. Ikuti [langkah CPU](HAIR07.md) dan periksa ulang hash buffer, kontak, graf, atribut dan rig. Bila ada perbedaan pertahankan C HAIR-06 tanpa simulasi. Jangan memulihkan aset privat dari Git atau mengganti data hilang dengan fixture.

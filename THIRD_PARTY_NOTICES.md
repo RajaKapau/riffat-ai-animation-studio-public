@@ -73,3 +73,9 @@ Lihat [pin dan hash lisensi](knowledge/registries/dependencies.json) pada experi
 ## HAIR-06
 
 Kredit Gacha Setup v3.9.6 mengikuti catatan di atas. Graf Silver Palace dan modul [sp_shader](https://github.com/PaoloESAN/gacha-setup/tree/43f27e8dcc1a6d779b721fda5e0d85c3ee801ed6/setup_wizard/sp_shader) dipelajari dan konsep warna, mask, konversi normal dan dua kilau diimplementasikan ulang secara independen. Lisensi repositori GPLv3. Tidak ada lisensi redistribusi terpisah yang terverifikasi untuk library biner. [Endfield Character Rendering](https://github.com/congyuxiaoyoudao/Endfield_Character_Rendering/tree/2634c570011f0dd2c9199dc0e719136c69ca933e), Copyright (c) 2025 TheOnlyProblem, MIT, digunakan sebagai referensi konsep pembobotan sudut alis dan material hibrida. Tidak ada kode vendor, Unity, library shader, model, tekstur atau screenshot dalam distribusi HAIR-06. Gratia / Silver Palace, MMD SheepyLord, khusus tinjauan privat.
+
+## HAIR-07
+
+See [pinned components and roles](knowledge/registries/dependencies.json) under experimental_hair07. The local C++ bridge links PositionBasedDynamics 2.2.2 externally with its MPL-2.0 Eigen subset. Retain the MIT notice and license from that checkout with any build. Legacy comparisons use the existing Bullet 3.24 bridge (zlib). AnyHair 1.4.3 (Apache-2.0) provides cached guide data through the HAIR-01 interchange. No upstream binaries or data are distributed here.
+
+XPBD Hair (MIT, © 2026 Yoshihiko Tsukamoto) informed constraint ordering and relative sweep. Symplect3D (MIT, © 2026 tuzumi minami) informed torsional response and obstacle clearance. Neither source code nor runtime is included. The dense dance check is private, numerical and noncommercial. Motion/Camera: Aileen_71. No motion, media or character assets are licensed for redistribution by this repository.
