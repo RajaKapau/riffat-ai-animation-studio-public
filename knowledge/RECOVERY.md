@@ -204,3 +204,7 @@ Gunakan [manifest](../revisions/hair071/recovery-manifest.json), Recovery.json d
 ## HAIR-07.2
 
 Periksa [manifest](../revisions/hair072/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Jalankan [pemulihan](HAIR072.md) hanya dengan checkpoint HAIR-07 dan HAIR-07.1 yang cocok. Berkas C4–C6 memuat dua klip terpisah. Buka dengan autoexec mati. Pertahankan checkpoint lama dan jangan publikasikan aset atau menimpa file sumber.
+
+## SHD-01/02
+
+Gunakan [manifest](../revisions/shd02/recovery-manifest.json) dan [prosedur](SHD02.md) dengan induk privat HAIR-06 C. Verifikasi SHA256SUMS dan Recovery.json sebelum membuka salinan dengan autoexec mati.

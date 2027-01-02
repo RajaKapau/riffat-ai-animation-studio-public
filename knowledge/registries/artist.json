@@ -571,7 +571,7 @@
     "format": "[initial, min, max] excluding C overrides",
     "profile": "revisions/hair06/fixture.json",
     "reference": "knowledge/HAIR06.md",
-    "scope": "Owner selected C, further surface work deferred to SHD",
+    "scope": "HAIR-08 provisional C with selective transparency, SHD under review",
     "fallback": "A"
   },
   "experimental_hair07": {
@@ -611,5 +611,34 @@
     ],
     "new_controls": [],
     "notes": "Reuse all seven controls via hierarchical_v1 only. Modal calibration values are internal. Never migrate presets implicitly."
+  },
+  "hair_production": {
+    "decision": "HAIR-08",
+    "geometry": "HAIR-05 B Advanced Enhancement",
+    "material": "HAIR-06 C Hybrid",
+    "material_status": "provisional",
+    "selective_transparency": true,
+    "dynamics_default": "A Legacy",
+    "source": "revisions/hair07/legacy.py",
+    "entry": "old",
+    "mapping": "Character calibration required. Keep historical presets.",
+    "experimental": [
+      "B",
+      "C",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "development": "closed",
+    "reference": "knowledge/HAIR08.md"
+  },
+  "shader_review": {
+    "registry": "revisions/shd02/presets.json",
+    "schema": "revisions/shd02/schema.json",
+    "scope": "Static private review. No automatic migration.",
+    "enabled_by_default": false
   }
 }

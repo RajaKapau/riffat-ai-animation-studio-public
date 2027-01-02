@@ -61,17 +61,13 @@ Untuk karakter lain pilih versi kontrol secara eksplisit. Pisahkan skala histori
 
 Sebelum mengatur intensitas, ukur simpangan mesh dalam ruang induk sepanjang klip. Pisahkan area bebas, penambat, struktur dan bagian tertutup. Audit kontribusi rig, pakaian, collider, jeda dan pemulihan. Perubahan ukuran memerlukan evaluasi ulang proksi volume, lapisan, tumbukan dan hasil bake. Validasi gerak bersama dan kesetaraan geometri setiap scene setelah berkas dibuka ulang. Laporkan persilangan segitiga, kandidat terlihat dari kamera dan artefak yang terkonfirmasi secara terpisah. Sampel still terbatas tidak membuktikan kestabilan seluruh klip.
 
-## HAIR-07.2 · Kalibrasi karakter gerak
+## HAIR-08 · Penutupan
 
-Owner menilai C2 dan C3 menjanjikan dan gerak A lebih menonjol. Belum ada persetujuan. Gunakan [prosedur hierarkis](knowledge/HAIR072.md) hanya atas permintaan. Pulihkan A dan C3, bandingkan proyeksi tanpa gerak kepala, kecepatan, lag, ayunan bersama, gerak relatif, regangan serta pemulihan per wilayah. Pisahkan beban melalui proyeksi massa sebelum XPBD. Pertahankan tujuh kontrol lama. Verifikasi 29 kelompok, kontak pada pose yang sama dan bake terpisah 30 fps. Tahan merge dan promosi preset sampai keputusan owner.
+[Keputusan owner](knowledge/HAIR08.md) berlaku untuk produksi baru. Pilih HAIR-05 B Advanced Enhancement, HAIR-06 C Hybrid sementara termasuk transparansi selektif dan A Legacy sebagai default dinamika. Validasi rig dan pemetaan lokal. Simpan semua dinamika C sebagai riset. Pengembangan dinamika ditutup. Pertahankan PMX asli, fallback statis dan preset historis.
 
-## HAIR-07.1 · Kelenturan pangkal dan respons regional
+## SHD-01 dan SHD-02 · Warna Cycles
 
-Tidak satu pun kandidat HAIR-07 mendapat persetujuan visual. Owner melihat B dan C hampir diam serta A masih kaku. Gunakan [alur eksperimen](knowledge/HAIR071.md) dan full_length_v1 hanya bila dipilih. Pertahankan profil historis, B HAIR-05 dan C HAIR-06. Periksa kelompok terkunci, tengkuk dan helai bebas, lokasi u = 0, redaman, beban, kontrol Proximal Flexibility serta pengaruh koreksi regangan. Bandingkan RMS pada 10/25/50/75/100% dan kontak aktual per frame. Tinjau video dengan pembesaran seragam. Tunggu keputusan owner sebelum integrasi.
-
-## HAIR-07 · Dinamika rambut eksperimental
-
-Gunakan [prosedur dinamika](knowledge/HAIR07.md). Owner memilih geometri sementara HAIR-05 B dan material HAIR-06 C termasuk transparansi selektif. Tunda warna, shading dan detail ke SHD. Verifikasi Base, rig, UV, profil, guide dan hak aset. Pisahkan gerak carrier dari delta rambut. Bandingkan legacy, XPBD regional dan distribusi berkopel dengan input identik pada 60/120 Hz. Bake satu kali dari 120 Hz ke 30 fps. Periksa akar, tekuk, kontak guide dan segitiga terhadap pose sama, mata, transfer, reload dan determinisme. Pertahankan C HAIR-06 tanpa dinamika bila gagal. Enam kontrol bersifat opt-in. Tunggu keputusan visual sebelum integrasi.
+Gunakan [matriks dan prosedur](knowledge/SHD02.md). Audit setiap slot, kanal dan hak aset. Pisahkan Anime NPR, Hybrid dan Realistic PBR. Mulai dari material asli dan profil privat. Bandingkan A/B/C dengan kamera, cahaya dan transformasi identik. Periksa sisi lain serta pencahayaan netral, clipping, detail, warna regional dan integritas scene. Tahan promosi sebelum penilaian visual. Jangan menyalin profil Gratia sebagai standar atau memulai SHD-03–08.
 
 ## HAIR-06 · Warna, pantulan dan visibilitas alis
 

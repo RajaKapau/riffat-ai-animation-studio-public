@@ -768,5 +768,93 @@
     ],
     "evidence": "validation/hair072.json",
     "fallback": "HAIR-06 C without dynamics"
+  },
+  "experimental_shd02": {
+    "enabled_by_default": false,
+    "inherits": [
+      "experimental_hair06"
+    ],
+    "sources": [
+      {
+        "role": "ADAPT",
+        "provenance": "https://github.com/PaoloESAN/gacha-setup",
+        "commit": "43f27e8dcc1a6d779b721fda5e0d85c3ee801ed6",
+        "license": "GPL-3.0 repository. Individual libraries below.",
+        "compatibility": "3.9.6 tag and release SHA confirmed. Data blocks read with scripts disabled. SP channel conventions, AKE role split, ZZZ eye layers. No add-on activation.",
+        "libraries": [
+          {
+            "file": "Silver Palace Shader.blend",
+            "sha256": "161d26a6c27364a60af12e667c3109503f4c5ab52033f38db0063f10ce32546d",
+            "readable_groups": 17,
+            "shader_to_rgb": 0,
+            "credit": "SP",
+            "license": "Separate grant not established. Concepts only, no redistribution."
+          },
+          {
+            "file": "AKE.blend",
+            "sha256": "da6c86e85f996023f297c693a0af0f3ac66fb600d2b039e0b10541a6f309e331",
+            "readable_groups": 72,
+            "shader_to_rgb": 0,
+            "credit": "Endfield PBRToon / Xiyang",
+            "license": "Separate grant not established. Concepts only, no redistribution."
+          },
+          {
+            "file": "ZZZ Setup v7.blend",
+            "sha256": "8f39ca7bcd6834ae99f32f4bef4ead2b1b107c4e1181c5f23659bd5157ca9e46",
+            "readable_groups": 36,
+            "shader_to_rgb": 0,
+            "credit": "ZZZ / Omatsuri",
+            "license": "Separate grant not established. Concepts only, no redistribution."
+          },
+          {
+            "file": "Kythera's ZZZ Shader V2.blend",
+            "sha256": "81271f10208354cb81738851916f53b239e346ebbe17bf1bf5dfe630152eb18b",
+            "readable_groups": 10,
+            "shader_to_rgb": 2,
+            "credit": "ZZZ / Kytherity",
+            "license": "Separate grant not established. Concepts only, no redistribution."
+          },
+          {
+            "file": "Kythera's ZZZ Shader V2.1.blend",
+            "sha256": "b078be8a83108a7133c5b4fb4b0166021c74a2ea18d24d86868fa0ac8fc95c8c",
+            "readable_groups": 6,
+            "shader_to_rgb": 0,
+            "credit": "ZZZ / Kytherity",
+            "license": "Separate grant not established. Concepts only, no redistribution."
+          }
+        ],
+        "version": "3.9.6",
+        "release_sha256": "c0cbfe268ef42daf5ae6f54b7c5318d5b61d1387e5e0c4de39c9e973dab0bab0"
+      },
+      {
+        "role": "REFERENCE",
+        "provenance": "https://github.com/congyuxiaoyoudao/Endfield_Character_Rendering",
+        "commit": "2634c570011f0dd2c9199dc0e719136c69ca933e",
+        "license": "MIT, 2025 TheOnlyProblem",
+        "compatibility": "Unity URP. Existing brow and eye separation concept only."
+      },
+      {
+        "role": "REFERENCE",
+        "provenance": "https://github.com/blurfeng/arknights-endfield-npr",
+        "commit": "c5be997dab13b6b404d2476fcec97ec7c7872a31",
+        "license": "GPL-3.0 repository. Asset rights independent.",
+        "compatibility": "Unreal 5.8. Documented regional NPR and PBR split only."
+      },
+      {
+        "role": "BENCHMARK",
+        "provenance": "https://github.com/Hoyotoon/HoyoToon-Blender",
+        "commit": "e8ee15be9da5019b1d2b646a191deeeee4153d3c",
+        "license": "HTSL-1.1 custom with attribution, exclusions, prohibited uses and redistribution conditions",
+        "compatibility": "Feature checklist only. Tree has README and LICENSE, recommends Goo Engine and Blender 4.1 wizard. No port, binary, derivative or executed comparison."
+      }
+    ],
+    "runtime": "Blender bpy 5.2.6 LTS, CPython 3.13.5, NumPy 2.6.0, Cycles CPU",
+    "analysis": "CPython 3.12.14, NumPy 2.2.6, OpenCV 4.12.0, Pillow 13.0.0, SciPy inherited through hair04",
+    "fallback": "Original packed material slots, no shader corrections",
+    "regression_coverage": [
+      "revisions/shd02/test_color.py",
+      "revisions/shd02/integrity.py",
+      "revisions/shd02/smoke.py"
+    ]
   }
 }

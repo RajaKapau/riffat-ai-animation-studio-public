@@ -1,0 +1,123 @@
+{
+  "scope": "SHD-01/02 static Gratia review only",
+  "engineering": "PASS for static scene and CPU verification",
+  "artistic": "PENDING OWNER REVIEW",
+  "parent": "d988df2cc28cac2a10e5bbc27d4b6b90fb37e879",
+  "stack": "bpy 5.2.6 Cycles CPU",
+  "references": 17,
+  "slots": 20,
+  "packed_images": 36,
+  "geometry_counts": [
+    166981,
+    242705
+  ],
+  "source_actions": 0,
+  "probes": 12,
+  "review_stills": 21,
+  "fit": [
+    "front",
+    "left"
+  ],
+  "transfer": [
+    "right",
+    "back"
+  ],
+  "comparison": "Equal mean of per-angle means of visible regional median Lab distances (CIE76). Not intrinsic albedo.",
+  "mean": {
+    "A": 10.8629,
+    "B": 7.6327,
+    "C": 5.7886
+  },
+  "mean_other_angles": {
+    "A": 11.4951,
+    "B": 8.6095,
+    "C": 7.0055
+  },
+  "angles": {
+    "front": {
+      "A": 10.3012,
+      "B": 6.8086,
+      "C": 4.831
+    },
+    "left": {
+      "A": 10.1603,
+      "B": 6.5032,
+      "C": 4.3123
+    },
+    "right": {
+      "A": 10.5088,
+      "B": 7.869,
+      "C": 6.2173
+    },
+    "back": {
+      "A": 12.4815,
+      "B": 9.3501,
+      "C": 7.7937
+    }
+  },
+  "near_clip_pct": {
+    "front": {
+      "A": 1.919,
+      "B": 1.789,
+      "C": 2.0573
+    },
+    "left": {
+      "A": 0.8413,
+      "B": 0.8535,
+      "C": 1.1098
+    },
+    "right": {
+      "A": 2.9893,
+      "B": 2.5904,
+      "C": 3.5677
+    },
+    "back": {
+      "A": 1.6942,
+      "B": 1.562,
+      "C": 1.4846
+    },
+    "face": {
+      "A": 3.3919,
+      "B": 3.0091,
+      "C": 3.2955
+    },
+    "full": {
+      "A": 1.5931,
+      "B": 1.4541,
+      "C": 1.5182
+    },
+    "neutral": {
+      "A": 1.3532,
+      "B": 1.287,
+      "C": 1.8288
+    }
+  },
+  "checks": [
+    "packed files",
+    "static data and pose",
+    "restore A",
+    "reload B/C",
+    "same-host independent rebuild",
+    "synthetic four roles"
+  ],
+  "limitations": [
+    "lighting and display unknown",
+    "no head-to-toe reference",
+    "no active animation",
+    "brighter peaks in right view",
+    "regional masks approximate",
+    "no leather ID confirmed"
+  ],
+  "tests": {
+    "total": 390,
+    "skipped": 11,
+    "passed": 379,
+    "failures": 0,
+    "excluded": [
+      "hair07",
+      "hair071",
+      "hair072"
+    ],
+    "summary": "379 lulus, 11 dilewati, 0 gagal dari 390 kasus"
+  }
+}

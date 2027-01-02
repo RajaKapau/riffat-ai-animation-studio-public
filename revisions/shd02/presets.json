@@ -1,0 +1,7 @@
+{
+ "A":{"linear":false,"regional":false},
+ "B":{"linear":true,"regional":false},
+ "C":{"linear":true,"regional":true},
+ "fit":{"min_pixels":96,"min_views":2,"max_log_ratio":0.48,"deadband":0.035,"damping":0.65},
+ "bands":[0.02,0.22,0.4,0.95]
+}

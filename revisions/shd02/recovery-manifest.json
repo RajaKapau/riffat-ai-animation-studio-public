@@ -1,0 +1,44 @@
+{
+  "parent_manifest": "f3da31d47cd434af18199a249519193c8ba20eff1967f3145c529ae748d93041",
+  "branch": "shd-01-02-color-foundation",
+  "base": "d988df2cc28cac2a10e5bbc27d4b6b90fb37e879",
+  "parent": "HAIR-06 C static",
+  "private_only": true,
+  "bpy": "5.2.6",
+  "dynamics": false,
+  "inputs": [
+    "HAIR-06 Recovery.json",
+    "C.blend",
+    "B-geom.npz",
+    "mapping.json",
+    "fit.json",
+    "ref0.png through ref16.png"
+  ],
+  "private_profile": [
+    "profile.json",
+    "shots.json",
+    "regional.json"
+  ],
+  "fallback": "Unmodified A.blend matched against HAIR-06 C",
+  "verification": [
+    "integrity.py",
+    "quality.py",
+    "test_color.py",
+    "smoke.py"
+  ],
+  "instructions": "knowledge/SHD02.md",
+  "delivery": [
+    "01-Full.png",
+    "02-Face.png",
+    "03-Materials.png",
+    "04-Color.png",
+    "A.blend",
+    "B.blend",
+    "C.blend",
+    "QC.json",
+    "Report.md",
+    "Profile.zip",
+    "Recovery.json",
+    "SHA256SUMS"
+  ]
+}

@@ -192,7 +192,7 @@
       "publication_metrics": null
     }
   },
-  "priority": "HOLD / HAIR-07.2 owner visual review. HAIR-05 B geometry, HAIR-06 C material. Keep original PMX.",
+  "priority": "HOLD / SHD-01 and SHD-02 owner review",
   "registries": {
     "artist": "knowledge/registries/artist.json",
     "dependencies": "knowledge/registries/dependencies.json"
@@ -361,7 +361,7 @@
     "baseline": "397156304facd2c4da3dfa05bf18e62fd55a66ee",
     "scope": "Experimental CPU benchmark and baked playback",
     "engineering": "PASS for reproducible review. Residual contacts and local mesh strain remain.",
-    "artistic": "None approved. Owner reports minimal visible motion on B/C and stiffness on A.",
+    "artistic": "A Legacy selected by owner at HAIR-08. B and C research only.",
     "fallback": "HAIR-06 C without dynamics",
     "enabled_by_default": false,
     "merge": "HOLD",
@@ -374,7 +374,7 @@
     "baseline": "6faebda3fbe5f451edbeaa18db007758c957d5ae",
     "scope": "Full-length CPU benchmark, experimental C1/C2/C3. Review movement, contacts and local compression.",
     "engineering": "See validation/hair071.json for measured gates",
-    "artistic": "No approval. Owner finds C2/C3 promising and A visually more dynamic.",
+    "artistic": "C1–C3 archived at HAIR-08.",
     "fallback": "HAIR-06 C without dynamics",
     "enabled_by_default": false,
     "merge": "HOLD",
@@ -387,12 +387,30 @@
     "baseline": "51ba813e3605e0222ca22faa7036790e3a375c22",
     "scope": "Experimental regional calibration and hierarchical CPU dynamics, C4/C5/C6",
     "engineering": "See validation/hair072.json for gates and limitations",
-    "artistic": "PENDING OWNER REVIEW",
+    "artistic": "C4–C6 archived at HAIR-08. Owner chose A Legacy.",
     "fallback": "HAIR-06 C without dynamics",
     "enabled_by_default": false,
     "merge": "HOLD",
     "notes": "knowledge/HAIR072.md",
     "evidence": "validation/hair072.json",
     "recovery": "revisions/hair072/recovery-manifest.json"
+  },
+  "hair_08": {
+    "status": "CLOSED",
+    "geometry": "HAIR-05 B",
+    "material": "HAIR-06 C provisional",
+    "dynamics_default": "A Legacy",
+    "notes": "knowledge/HAIR08.md"
+  },
+  "shd_01_02": {
+    "branch": "shd-01-02-color-foundation",
+    "baseline": "d988df2cc28cac2a10e5bbc27d4b6b90fb37e879",
+    "scope": "Static Cycles CPU, HAIR-06 C / linear color / regional response",
+    "artistic": "PENDING OWNER REVIEW",
+    "merge": "HOLD",
+    "enabled_by_default": false,
+    "notes": "knowledge/SHD02.md",
+    "evidence": "validation/shd02.json",
+    "recovery": "revisions/shd02/recovery-manifest.json"
   }
 }

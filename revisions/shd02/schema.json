@@ -1,0 +1,19 @@
+{
+  "version": "shd_linear_v1",
+  "families": {
+    "anime_npr": ["face", "iris", "cornea", "lash", "decal"],
+    "hybrid": ["hair", "skin", "silk"],
+    "realistic_pbr": ["fabric", "leather", "metal", "accessory"],
+    "preserve": ["passthrough"]
+  },
+  "spaces": {
+    "BaseMap":"sRGB", "MatcapMap":"sRGB", "EmissiveMap":"sRGB",
+    "NormalMap":"Non-Color", "MRA Map":"Non-Color", "Skin Mask":"Non-Color",
+    "SpecularMask":"Non-Color", "Lighting Blend Mask":"Non-Color",
+    "Caustic Texture":"Non-Color", "SDF Shadow Map":"Non-Color"
+  },
+  "channels":{"MRA Map":["metallic","roughness","ao"], "NormalMap":"DirectX, green already inverted in adapter"},
+  "gain_range":[0.35,1.85],
+  "defaults":{"mode":"A","slots":{}},
+  "unknown":"retain"
+}

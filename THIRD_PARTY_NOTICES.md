@@ -79,3 +79,11 @@ Kredit Gacha Setup v3.9.6 mengikuti catatan di atas. Graf Silver Palace dan modu
 See [pinned components and roles](knowledge/registries/dependencies.json) under experimental_hair07. The local C++ bridge links PositionBasedDynamics 2.2.2 externally with its MPL-2.0 Eigen subset. Retain the MIT notice and license from that checkout with any build. Legacy comparisons use the existing Bullet 3.24 bridge (zlib). AnyHair 1.4.3 (Apache-2.0) provides cached guide data through the HAIR-01 interchange. No upstream binaries or data are distributed here.
 
 XPBD Hair (MIT, © 2026 Yoshihiko Tsukamoto) informed constraint ordering and relative sweep. Symplect3D (MIT, © 2026 tuzumi minami) informed torsional response and obstacle clearance. Neither source code nor runtime is included. The dense dance check is private, numerical and noncommercial. Motion/Camera: Aileen_71. No motion, media or character assets are licensed for redistribution by this repository.
+
+## HAIR-08 and SHD-01/02
+
+[Registry with pins and per-library fingerprints](knowledge/registries/dependencies.json) · [scope and compatibility](knowledge/SHD02.md). The historical HAIR-07 A path remains subject to its Bullet license. No physics binary is included.
+
+Gacha Setup v3.9.6 by Mken, OctavoPE, Enthralpy, Zutomi and contributors is the adaptation reference. The package's GPL terms do not establish redistribution rights to every bundled asset. Silver Palace, AKE / Endfield PBRToon (Xiyang) and the ZZZ libraries (including Kytherity and contributors credited in the ZZZ README) were inspected privately. Channel conventions, surface separation and eye layers inform the native implementation. No external node group, setup script or library is bundled.
+
+Endfield Character Rendering (MIT, © 2025 TheOnlyProblem) and blurfeng's Unreal Endfield NPR project (GPL-3.0) are conceptual references. HoyoToon-Blender (HTSL-1.1) is a documented capability benchmark only. No third-party shader implementation, conversion, wizard, executable or character asset from these sources is distributed. Gratia / Silver Palace MMD by SheepyLord and owner screenshots are restricted to private review. No commercial permission is inferred.

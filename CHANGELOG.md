@@ -55,3 +55,7 @@ Konsolidasi sumber lintas revisi hingga R6.1, pengelolaan storage, validasi arsi
 ## R6.1
 
 Bentham Final V3 menjadi produksi pertama. G30, MG-B dan V3 dipilih. Pengukuran produksi menggantikan perkiraan CPU lama sebagai acuan perencanaan. Lihat knowledge/PRODUCTION.md.
+
+## HAIR-08 · SHD-01/02
+
+Owner memilih HAIR-05 B, HAIR-06 C sementara dan A Legacy untuk dinamika produksi. Pengembangan dinamika ditutup. Cabang evaluasi menambahkan audit Cycles, profil warna opsional, material berbasis peran, kalibrasi warna multi-sudut dan QC statis. Approval warna masih menunggu review. Produksi yang sudah selesai tidak berubah.
