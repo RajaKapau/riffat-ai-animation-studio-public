@@ -750,5 +750,23 @@
     ],
     "evidence": "validation/hair071.json",
     "fallback": "HAIR-06 C without dynamics"
+  },
+  "experimental_hair072": {
+    "enabled_by_default": false,
+    "inherits": [
+      "experimental_hair071",
+      "experimental_hair07"
+    ],
+    "reference": "knowledge/HAIR072.md",
+    "runtime": "Same CPU stack and licenses. PositionBasedDynamics 2.2.2 native XPBD distance, cached AnyHair 1.4.3 curvature, XPBD Hair 0.2.2 architectural reference only. Bullet 3.24 legacy carrier for private second clip only.",
+    "sources_ref": "experimental_hair07.sources",
+    "analysis": "Python 3.12 / NumPy 2.2.6 / SciPy 1.18.1, bpy 5.2.6 Cycles CPU, Pillow 13.0.0, FFmpeg 7.1.5. No new dependency.",
+    "regression_coverage": [
+      "revisions/hair072/test_hierarchy.py",
+      "revisions/hair072/verify.py",
+      "revisions/hair072/qc.py"
+    ],
+    "evidence": "validation/hair072.json",
+    "fallback": "HAIR-06 C without dynamics"
   }
 }

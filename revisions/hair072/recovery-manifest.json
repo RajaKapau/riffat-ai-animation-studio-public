@@ -1,0 +1,23 @@
+{
+  "stage": "HAIR-07.2",
+  "branch": "hair-07-2-hierarchical-dynamics",
+  "parent": {
+    "branch":"hair-07-1-full-length-dynamics",
+    "commit":"51ba813e3605e0222ca22faa7036790e3a375c22",
+    "manifest":"revisions/hair071/recovery-manifest.json"
+  },
+  "profile":["profile.json","attrs.npz","B-geom.npz","invariants.json","groom.npz","drive.npz","analysis.json","legacy.json"],
+  "private_root":"output/storage/hair072",
+  "reference_inputs":["HAIR-07.1 A/C2/C3 60/120 Hz mesh deltas, metrics, QC and A/C3 Cycles plates","HAIR-06 C as Base.blend","HAIR-07 rod.so, legacy calibration","Gratia PMX, rig, geo, Bullet bridge and private NewYear67 pose cache"],
+  "new_candidates":["C4","C5","C6"],
+  "frozen":["A","C3"],
+  "solver_hz":[60,120],
+  "timeline":{"fps":30,"baked_from_hz":120,"controlled":[1,121],"independent_motion":[122,151],"source_frames":[62,91]},
+  "cycles_cpu":{"plate":[320,384],"wide":[448,384],"samples":2,"seed":71,"denoiser":"OIDN CPU FAST"},
+  "review":["01-Review.mp4","02-Motion-Character.png","03-Regional-Dynamics.png","04-Collision-QC.png","C4.blend","C5.blend","C6.blend","Engineering-Report.md","QC.json","Profile.zip","Recovery.json","SHA256SUMS"],
+  "registry":"knowledge/registries/dependencies.json#experimental_hair072",
+  "instructions":"knowledge/HAIR072.md",
+  "fallback":"HAIR-06 C without dynamics",
+  "public_assets":false,
+  "merge":false
+}

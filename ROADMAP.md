@@ -38,7 +38,7 @@ Owner memilih A pada [HAIR-02](knowledge/HAIR02.md). B dan C membuktikan jalur r
 
 Owner menerima arah material B [HAIR-03](knowledge/HAIR03.md). [HAIR-04](knowledge/HAIR04.md) menguji koreksi lokal pada dua helai sisi wajah. B menjadi acuan sementara tanpa persetujuan artistik.
 
-[HAIR-07.1](knowledge/HAIR071.md) menunggu review visual C1/C2/C3. A, B dan C [HAIR-07](knowledge/HAIR07.md) belum disetujui. Periksa keringanan gerak pangkal dan tengah, pemulihan, kontak armor, wajah dan perbedaan antarlapisan. Pertahankan geometri sementara B [HAIR-05](knowledge/HAIR05.md), material C [HAIR-06](knowledge/HAIR06.md) dengan transparansi selektif, PMX asli dan preset produksi. Tahan merge serta SHD.
+[HAIR-07.2](knowledge/HAIR072.md) menunggu evaluasi visual A/C3/C4/C5/C6. Bandingkan pembalikan arah kuncir, gerak rambut sekitar wajah, kontak, dan waktu pulih. Owner tertarik pada C2/C3 [HAIR-07.1](knowledge/HAIR071.md) dan belum menyetujui kandidat. A, B dan C [HAIR-07](knowledge/HAIR07.md) belum disetujui. Periksa keringanan gerak pangkal dan tengah, pemulihan, kontak armor, wajah dan perbedaan antarlapisan. Pertahankan geometri sementara B [HAIR-05](knowledge/HAIR05.md), material C [HAIR-06](knowledge/HAIR06.md) dengan transparansi selektif, PMX asli dan preset produksi. Tahan merge serta SHD.
 
 Target:
 

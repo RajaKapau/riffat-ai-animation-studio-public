@@ -1,0 +1,307 @@
+{
+  "stage": "HAIR-07.2",
+  "base": "51ba813e3605e0222ca22faa7036790e3a375c22",
+  "scope": "CPU controlled motion and a separate 30-frame torso/head carrier clip, one private character. No visual acceptance.",
+  "artistic": "PENDING OWNER REVIEW",
+  "motion_fps": 30,
+  "rates_hz": [
+    60,
+    120
+  ],
+  "bake_rate_hz": 120,
+  "calibration_counts": {
+    "grid": 29,
+    "combined": 21
+  },
+  "limits": [
+    "Higher accessory and body pair counts in C5/C6 vs C3. Proxy is not volumetric depth.",
+    "Longer settling and greater timestep sensitivity. No conclusion from displacement alone.",
+    "Projected envelope ignores occlusion. Primary benchmark and natural excerpt give different rankings."
+  ],
+  "A": {
+    "pinned_mm": null,
+    "gates": null,
+    "coverage": null,
+    "velocity_m_s": 3.2690164889099442,
+    "acceleration_m_s2": 68.6960815338978,
+    "net_mm": 274.3267930079236,
+    "phase_lag_s": 0.26666666666666666,
+    "temporal_correlation": 0.8491385658179117,
+    "rear_envelope_px": 99.72952727222513,
+    "station_rms_mm": [
+      7.020084334825068,
+      10.832329297278488,
+      18.618034701848508,
+      31.705923521891993,
+      49.322592029500875
+    ],
+    "relative_mm": 37.36559481755871,
+    "strain": {
+      "max_extension": 0.5772178769111633,
+      "max_compression": 0.768957793712616,
+      "abs_p99": 0.18672585487365723,
+      "min_signed_area_ratio": 0.047566940083327014
+    },
+    "rate_rms_mm": 25.510108947753906,
+    "recovery_s": null,
+    "contact_peak_new": {
+      "head": 264,
+      "accessory": 679,
+      "body": 1829,
+      "eyes": 34,
+      "interlock": 2176
+    },
+    "interlock_proxy": null,
+    "clip_peak_mm": 130.08253479003906,
+    "clip_eye_peak": null
+  },
+  "C2": {
+    "pinned_mm": null,
+    "gates": null,
+    "coverage": null,
+    "velocity_m_s": 2.9159257865567425,
+    "acceleration_m_s2": 52.14224393716918,
+    "net_mm": 236.7465274972057,
+    "phase_lag_s": 0.16666666666666666,
+    "temporal_correlation": 0.7278378794736973,
+    "rear_envelope_px": 79.59894168645921,
+    "station_rms_mm": [
+      5.364752644869993,
+      13.291051318091503,
+      24.404940682506528,
+      35.45295465381983,
+      49.5206852048869
+    ],
+    "relative_mm": 38.30459314901743,
+    "strain": {
+      "max_extension": 0.31713220477104187,
+      "max_compression": 0.3814024329185486,
+      "abs_p99": 0.06112713739275932,
+      "min_signed_area_ratio": 0.47006816293760884
+    },
+    "rate_rms_mm": 6.6207661628723145,
+    "recovery_s": 1.6,
+    "contact_peak_new": {
+      "head": 192,
+      "accessory": 2300,
+      "body": 2355,
+      "eyes": 0,
+      "interlock": 4571
+    },
+    "interlock_proxy": {
+      "peak_mm": 1.1966524131013234,
+      "samples": 357,
+      "seconds": 2.975,
+      "longest_s": 0.5416666666666666
+    },
+    "clip_peak_mm": null,
+    "clip_eye_peak": null
+  },
+  "C3": {
+    "pinned_mm": null,
+    "gates": null,
+    "coverage": null,
+    "velocity_m_s": 3.1121148921518222,
+    "acceleration_m_s2": 40.32480729293718,
+    "net_mm": 239.75810120734562,
+    "phase_lag_s": 0.16666666666666666,
+    "temporal_correlation": 0.6880857038174178,
+    "rear_envelope_px": 65.05646628192603,
+    "station_rms_mm": [
+      6.230389547832962,
+      15.30117998456073,
+      27.081830803962045,
+      37.79095132925214,
+      50.987515561938565
+    ],
+    "relative_mm": 42.01025894118501,
+    "strain": {
+      "max_extension": 0.30613836646080017,
+      "max_compression": 0.3906863033771515,
+      "abs_p99": 0.0627782791852951,
+      "min_signed_area_ratio": 0.3291183079330607
+    },
+    "rate_rms_mm": 6.480480194091797,
+    "recovery_s": 1.6666666666666667,
+    "contact_peak_new": {
+      "head": 189,
+      "accessory": 1744,
+      "body": 2230,
+      "eyes": 0,
+      "interlock": 5767
+    },
+    "interlock_proxy": {
+      "peak_mm": 1.2448240210381871,
+      "samples": 402,
+      "seconds": 3.35,
+      "longest_s": 1.1166666666666667
+    },
+    "clip_peak_mm": 60.1254768371582,
+    "clip_eye_peak": null
+  },
+  "C4": {
+    "pinned_mm": 0.0,
+    "gates": {
+      "coverage": true,
+      "attachment": true,
+      "protected": true,
+      "mesh": true,
+      "eyes": true,
+      "deterministic": true,
+      "reload": true,
+      "count": true,
+      "natural_eyes": true,
+      "natural_orientation": true,
+      "settings": true
+    },
+    "coverage": 29,
+    "velocity_m_s": 3.2479205293114877,
+    "acceleration_m_s2": 46.914622321545146,
+    "net_mm": 290.72401417572917,
+    "phase_lag_s": 0.2,
+    "temporal_correlation": 0.688216879920504,
+    "rear_envelope_px": 81.09070177477379,
+    "station_rms_mm": [
+      6.646764066673432,
+      16.357264610735793,
+      29.451906899193766,
+      41.789711344831,
+      56.7203618651233
+    ],
+    "relative_mm": 47.23357206695748,
+    "strain": {
+      "max_extension": 0.25388243794441223,
+      "max_compression": 0.2872505784034729,
+      "abs_p99": 0.05228539928793907,
+      "min_signed_area_ratio": 0.2845936600504828
+    },
+    "rate_rms_mm": 7.9189863204956055,
+    "recovery_s": 2.2,
+    "contact_peak_new": {
+      "head": 180,
+      "accessory": 1687,
+      "body": 2317,
+      "eyes": 0,
+      "face": 180,
+      "interlock": 5247
+    },
+    "interlock_proxy": {
+      "peak_mm": 0.1631705111674545,
+      "samples": 190,
+      "seconds": 1.5833333333333333,
+      "longest_s": 0.21666666666666667
+    },
+    "clip_peak_mm": 98.32910919189453,
+    "clip_eye_peak": 0
+  },
+  "C5": {
+    "pinned_mm": 0.0,
+    "gates": {
+      "coverage": true,
+      "attachment": true,
+      "protected": true,
+      "mesh": true,
+      "eyes": true,
+      "deterministic": true,
+      "reload": true,
+      "count": true,
+      "natural_eyes": true,
+      "natural_orientation": true,
+      "settings": true
+    },
+    "coverage": 29,
+    "velocity_m_s": 3.278501043052841,
+    "acceleration_m_s2": 49.451994811354304,
+    "net_mm": 313.2523009665592,
+    "phase_lag_s": 0.2,
+    "temporal_correlation": 0.7618026437064922,
+    "rear_envelope_px": 96.06083100573231,
+    "station_rms_mm": [
+      6.733182535530129,
+      16.502550738760863,
+      29.590411766187355,
+      41.63003826716611,
+      56.302914139698366
+    ],
+    "relative_mm": 46.4131065054085,
+    "strain": {
+      "max_extension": 0.24684087932109833,
+      "max_compression": 0.29018041491508484,
+      "abs_p99": 0.054690826684236526,
+      "min_signed_area_ratio": 0.32746127660834984
+    },
+    "rate_rms_mm": 8.423124313354492,
+    "recovery_s": 1.7333333333333334,
+    "contact_peak_new": {
+      "head": 200,
+      "accessory": 2133,
+      "body": 2451,
+      "eyes": 0,
+      "face": 200,
+      "interlock": 4939
+    },
+    "interlock_proxy": {
+      "peak_mm": 0.15862794970911837,
+      "samples": 190,
+      "seconds": 1.5833333333333333,
+      "longest_s": 0.2833333333333333
+    },
+    "clip_peak_mm": 95.8918228149414,
+    "clip_eye_peak": 0
+  },
+  "C6": {
+    "pinned_mm": 0.0,
+    "gates": {
+      "coverage": true,
+      "attachment": true,
+      "protected": true,
+      "mesh": true,
+      "eyes": true,
+      "deterministic": true,
+      "reload": true,
+      "count": true,
+      "natural_eyes": true,
+      "natural_orientation": true,
+      "settings": true
+    },
+    "coverage": 29,
+    "velocity_m_s": 3.593647361581255,
+    "acceleration_m_s2": 54.07571191156014,
+    "net_mm": 335.2027234935518,
+    "phase_lag_s": 0.2,
+    "temporal_correlation": 0.7582254292077194,
+    "rear_envelope_px": 109.86066224292985,
+    "station_rms_mm": [
+      7.461967130216198,
+      18.09370603308999,
+      31.7777710556137,
+      44.060245249232345,
+      59.58077734106853
+    ],
+    "relative_mm": 50.03824822092234,
+    "strain": {
+      "max_extension": 0.27069637179374695,
+      "max_compression": 0.28956297039985657,
+      "abs_p99": 0.05708963796496391,
+      "min_signed_area_ratio": 0.2311992674885279
+    },
+    "rate_rms_mm": 9.859541893005371,
+    "recovery_s": 2.1,
+    "contact_peak_new": {
+      "head": 205,
+      "accessory": 2323,
+      "body": 2460,
+      "eyes": 0,
+      "face": 205,
+      "interlock": 5112
+    },
+    "interlock_proxy": {
+      "peak_mm": 0.454494177846633,
+      "samples": 213,
+      "seconds": 1.775,
+      "longest_s": 0.24166666666666667
+    },
+    "clip_peak_mm": 83.08721160888672,
+    "clip_eye_peak": 0
+  }
+}

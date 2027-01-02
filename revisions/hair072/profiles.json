@@ -1,0 +1,69 @@
+{
+  "version": "hierarchical_v1",
+  "default": false,
+  "levels_from": "full_length_v1/C3",
+  "families": {
+    "rear": [
+      "tail",
+      "secondary"
+    ],
+    "front": [
+      "temple",
+      "frame",
+      "fringe",
+      "side"
+    ],
+    "other": [
+      "nape",
+      "wisp"
+    ]
+  },
+  "C4": {
+    "hierarchy": false,
+    "mass": 1.05,
+    "rear_rate": 0.89,
+    "damping": 1,
+    "bend": 1.12,
+    "torque": 0.95,
+    "tie": 2.5,
+    "proximal": 6,
+    "swing_hz": 1.2,
+    "swing_zeta": 0.32,
+    "group_hz": 1.5,
+    "common": 0,
+    "rear_load": 1.17,
+    "front_load": 0.98
+  },
+  "C5": {
+    "hierarchy": true,
+    "mass": 1.0,
+    "rear_rate": 0.84,
+    "damping": 1,
+    "bend": 1.14,
+    "torque": 1,
+    "tie": 1.6,
+    "proximal": 6,
+    "swing_hz": 0.97,
+    "swing_zeta": 0.245,
+    "group_hz": 1.22,
+    "common": 0.64,
+    "rear_load": 1.24,
+    "front_load": 1
+  },
+  "C6": {
+    "hierarchy": true,
+    "mass": 1.08,
+    "rear_rate": 0.86,
+    "damping": 0.98,
+    "bend": 1.19,
+    "torque": 1.12,
+    "tie": 2.1,
+    "proximal": 7,
+    "swing_hz": 1.06,
+    "swing_zeta": 0.23,
+    "group_hz": 1.17,
+    "common": 0.78,
+    "rear_load": 1.33,
+    "front_load": 1.04
+  }
+}

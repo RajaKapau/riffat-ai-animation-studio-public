@@ -200,3 +200,7 @@ Verifikasi [manifest](../revisions/hair07/recovery-manifest.json), Recovery.json
 ## HAIR-07.1
 
 Gunakan [manifest](../revisions/hair071/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Periksa checksum sebelum membuka salinan bake C1, C2 atau C3 dengan autoexec mati. Untuk rebuild simpan input induk terpisah dan ikuti [langkah CPU](HAIR071.md) di direktori baru. Gunakan C HAIR-06 sebagai Base, serta A dan C HAIR-07 sebagai pembanding. Jangan menimpa ketiganya. Periksa setiap frame, kedua frekuensi, hash buffer dan kontak terhadap pose yang sama. Tahan integrasi sampai review owner.
+
+## HAIR-07.2
+
+Periksa [manifest](../revisions/hair072/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Jalankan [pemulihan](HAIR072.md) hanya dengan checkpoint HAIR-07 dan HAIR-07.1 yang cocok. Berkas C4–C6 memuat dua klip terpisah. Buka dengan autoexec mati. Pertahankan checkpoint lama dan jangan publikasikan aset atau menimpa file sumber.

@@ -161,7 +161,7 @@ def inputs(rest,H,hz):
     return ((gravity-acc)@H[:,:3,:3]-gravity@H[0,:3,:3]).reshape(len(H),*rest.shape)
 
 
-def simulate(groups,p,H,D,hz,advanced,library,*,profile_law=None):
+def simulate(groups,p,H,D,hz,advanced,library,*,profile_law=None,force_law=None):
     if hz not in (60,120) or len(H)<3 or H.shape!=D.shape or H.shape[1:]!=(4,4):
         raise ValueError('invalid carrier clock or matrices')
     r=np.ascontiguousarray([g['bind'] for g in groups],dtype=np.float64)
@@ -177,6 +177,11 @@ def simulate(groups,p,H,D,hz,advanced,library,*,profile_law=None):
     caps=capsules(p,H,D)
     raw=inputs(r,H,hz)
     forces=raw*load[...,None]
+    if force_law is not None:
+        shaped=force_law(groups,p,props,forces,hz)
+        if shaped.shape!=forces.shape or shaped.dtype!=forces.dtype:
+            raise ValueError("invalid force profile")
+        forces=shaped
     if not all(np.isfinite(a).all() for a in (r,props,forces,caps,H,D)):
         raise ValueError('invalid state')
     q=np.zeros((len(H),4))

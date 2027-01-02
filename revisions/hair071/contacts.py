@@ -9,8 +9,8 @@ from scene import bpy,opening,check
 KEYS=['C1','C2','C3']
 
 
-def evaluate(root,key):
-    if key not in KEYS:
+def evaluate(root,key,keys=KEYS):
+    if key not in keys:
         raise ValueError(key)
     check(root,key)
     s,o,_,p=opening(root,key)
@@ -38,8 +38,8 @@ def evaluate(root,key):
     np.save(root/(key+'-eval.npy'),hair)
 
 
-def inspect(root):
-    s,o,_,p=opening(root,'C')
+def inspect(root,keys=KEYS,reference='C',extra=None):
+    s,o,_,p=opening(root,reference)
     for block in o.data.shape_keys.key_blocks:
         if block.name.startswith('H07.'):
             block.mute=True
@@ -51,8 +51,8 @@ def inspect(root):
     root_mask=a['root_tip'][ids]==0
     strands=face[np.isin(slot,p['layers'])]
     labels=label[strands[:,0]]
-    meshes={k:face[np.isin(slot,v)] for k,v in p['surface'].items()}
-    actual={key:np.load(root/(key+'-eval.npy'),mmap_mode='r') for key in KEYS}
+    meshes={k:face[np.isin(slot,v)] for k,v in {**p['surface'],**(extra or {})}.items()}
+    actual={key:np.load(root/(key+'-eval.npy'),mmap_mode='r') for key in keys}
     data=np.empty_like(geom['x'])
     qc={}
     for f in range(s.frame_end):
@@ -71,7 +71,7 @@ def inspect(root):
         if not f:
             rest=ref
         row={'static':{k:len(v) for k,v in ref.items()}}
-        for key in KEYS:
+        for key in keys:
             x=data.copy()
             x[ids]=actual[key][f]
             hit=pairs(x)
@@ -81,7 +81,7 @@ def inspect(root):
             row[key]['root_mm']=float(root_error*1000)
         qc[f]=row
         if f%10==0:
-            print(f,[row[k]['eyes']['total'] for k in KEYS],flush=True)
+            print(f,[row[k]['eyes']['total'] for k in keys],flush=True)
     (root/'surface.json').write_text(json.dumps(qc,indent=2))
 
 

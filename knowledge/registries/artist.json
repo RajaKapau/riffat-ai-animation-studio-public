@@ -599,5 +599,17 @@
       "scope": "Local rate, damping and bend. Guide calibration at 60 Hz. No change to legacy controls."
     },
     "fallback": "HAIR-06 C without dynamics"
+  },
+  "experimental_hair072": {
+    "enabled_by_default": false,
+    "inherits": "experimental_hair071",
+    "registry": "revisions/hair072/profiles.json",
+    "presets": [
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "new_controls": [],
+    "notes": "Reuse all seven controls via hierarchical_v1 only. Modal calibration values are internal. Never migrate presets implicitly."
   }
 }

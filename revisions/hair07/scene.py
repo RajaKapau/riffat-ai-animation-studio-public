@@ -49,7 +49,7 @@ def camera(cam,angle,elev,center,span):
     cam.data.shift_x=cam.data.shift_y=0
 
 
-def bake(root,key):
+def bake(root,key,*,markers=()):
     s,obj,arm,p=opening(root,'Base')
     head=arm.pose.bones[p['head']]
     bind=head.bone.matrix_local
@@ -87,6 +87,8 @@ def bake(root,key):
                 block.keyframe_insert('value',frame=t)
     for f,label in [(1,'Rest'),(8,'Turn'),(30,'Tilt'),(47,'Vertical'),(72,'Travel'),
                     (86,'Stop'),(91,'Combined'),(103,'Recover')]:
+        s.timeline_markers.new(label,frame=f)
+    for f,label in markers:
         s.timeline_markers.new(label,frame=f)
     s.frame_set(1)
     s.render.resolution_x=480
