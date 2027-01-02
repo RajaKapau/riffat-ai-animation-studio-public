@@ -734,5 +734,21 @@
     ],
     "evidence": "validation/hair07.json",
     "fallback": "HAIR-06 C without dynamics"
+  },
+  "experimental_hair071": {
+    "enabled_by_default": false,
+    "inherits": [
+      "experimental_hair07"
+    ],
+    "runtime": "HAIR-07 CPU runtime, same external PositionBasedDynamics 2.2.2 and Eigen subset. No Bullet solve, reuse frozen legacy bake and measurements.",
+    "analysis": "Existing NumPy and SciPy 1.18.1 sparse SuperLU, BSD-3-Clause. Same cached HAIR-01 AnyHair input and XPBD Hair references. No new external package.",
+    "reference": "knowledge/HAIR071.md",
+    "regression_coverage": [
+      "revisions/hair071/test_full.py",
+      "revisions/hair071/contacts.py",
+      "revisions/hair071/metrics.py"
+    ],
+    "evidence": "validation/hair071.json",
+    "fallback": "HAIR-06 C without dynamics"
   }
 }

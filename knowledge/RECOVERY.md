@@ -196,3 +196,7 @@ Verifikasi [manifest](../revisions/hair06/recovery-manifest.json), Recovery.json
 ## HAIR-07
 
 Verifikasi [manifest](../revisions/hair07/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Untuk playback buka satu salinan A, B atau C dengan autoexec mati. Untuk rebuild gunakan folder baru dan salin C HAIR-06 sebagai Base.blend. Periksa hash, hak dan versi sebelum memakai Profile.zip serta input A terpisah. Ikuti [langkah CPU](HAIR07.md) dan periksa ulang hash buffer, kontak, graf, atribut dan rig. Bila ada perbedaan pertahankan C HAIR-06 tanpa simulasi. Jangan memulihkan aset privat dari Git atau mengganti data hilang dengan fixture.
+
+## HAIR-07.1
+
+Gunakan [manifest](../revisions/hair071/recovery-manifest.json), Recovery.json dan SHA256SUMS privat. Periksa checksum sebelum membuka salinan bake C1, C2 atau C3 dengan autoexec mati. Untuk rebuild simpan input induk terpisah dan ikuti [langkah CPU](HAIR071.md) di direktori baru. Gunakan C HAIR-06 sebagai Base, serta A dan C HAIR-07 sebagai pembanding. Jangan menimpa ketiganya. Periksa setiap frame, kedua frekuensi, hash buffer dan kontak terhadap pose yang sama. Tahan integrasi sampai review owner.

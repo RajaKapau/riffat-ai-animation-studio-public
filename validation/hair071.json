@@ -1,0 +1,1041 @@
+{
+  "stage": "HAIR-07.1",
+  "artistic": "PENDING",
+  "scope": "Matched CPU benchmark on one model. Experimental profiles. Additional 3 seconds stationary solve for recovery only.",
+  "units": "mm, seconds, degrees. Strain is dimensionless. Per-role means use equal clump weights.",
+  "stations": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "calibration": {
+    "1": {
+      "near_mm": 3.3326962287782593,
+      "mid_mm": 10.285042990057352,
+      "tip_mm": 22.364257150424574,
+      "locked_peak_mm": 0.0
+    },
+    "2": {
+      "near_mm": 3.5527308452130435,
+      "mid_mm": 10.55073657624463,
+      "tip_mm": 22.306551976262675,
+      "locked_peak_mm": 0.0
+    },
+    "3": {
+      "near_mm": 3.7748853500223234,
+      "mid_mm": 10.816278328150299,
+      "tip_mm": 22.2486112938422,
+      "locked_peak_mm": 0.0
+    },
+    "4": {
+      "near_mm": 3.998839864986501,
+      "mid_mm": 11.080852884531586,
+      "tip_mm": 22.19094924756208,
+      "locked_peak_mm": 0.0
+    },
+    "5": {
+      "near_mm": 4.224601875495512,
+      "mid_mm": 11.344060144333774,
+      "tip_mm": 22.133782411275554,
+      "locked_peak_mm": 0.0
+    },
+    "6": {
+      "near_mm": 4.452398937947953,
+      "mid_mm": 11.605379968781373,
+      "tip_mm": 22.07761852708783,
+      "locked_peak_mm": 0.0
+    },
+    "7": {
+      "near_mm": 4.682807125838764,
+      "mid_mm": 11.864625120090073,
+      "tip_mm": 22.022764602439274,
+      "locked_peak_mm": 0.0
+    },
+    "8": {
+      "near_mm": 4.9166355250334535,
+      "mid_mm": 12.121554846665632,
+      "tip_mm": 21.96949972296486,
+      "locked_peak_mm": 0.0
+    },
+    "9": {
+      "near_mm": 5.154788547105693,
+      "mid_mm": 12.375743422951683,
+      "tip_mm": 21.918334236169407,
+      "locked_peak_mm": 0.0
+    },
+    "10": {
+      "near_mm": 5.398567521648649,
+      "mid_mm": 12.626752522248953,
+      "tip_mm": 21.86971463318227,
+      "locked_peak_mm": 0.0
+    }
+  },
+  "pairwise": {
+    "C_C1": {
+      "braid": {
+        "rms_mm": 0.0,
+        "peak_frame": 0
+      },
+      "frame": {
+        "rms_mm": 5.331488132476807,
+        "peak_frame": 83
+      },
+      "fringe": {
+        "rms_mm": 3.6167068481445312,
+        "peak_frame": 82
+      },
+      "nape": {
+        "rms_mm": 3.9542505741119385,
+        "peak_frame": 81
+      },
+      "scalp": {
+        "rms_mm": 0.0,
+        "peak_frame": 0
+      },
+      "secondary": {
+        "rms_mm": 19.796968460083008,
+        "peak_frame": 34
+      },
+      "side": {
+        "rms_mm": 4.960144519805908,
+        "peak_frame": 83
+      },
+      "tail": {
+        "rms_mm": 17.561405181884766,
+        "peak_frame": 35
+      },
+      "temple": {
+        "rms_mm": 3.1796419620513916,
+        "peak_frame": 82
+      },
+      "wisp": {
+        "rms_mm": 8.864706039428711,
+        "peak_frame": 33
+      }
+    },
+    "C1_C2": {
+      "braid": {
+        "rms_mm": 0.0,
+        "peak_frame": 0
+      },
+      "frame": {
+        "rms_mm": 11.931097030639648,
+        "peak_frame": 83
+      },
+      "fringe": {
+        "rms_mm": 7.4825239181518555,
+        "peak_frame": 82
+      },
+      "nape": {
+        "rms_mm": 5.374991416931152,
+        "peak_frame": 88
+      },
+      "scalp": {
+        "rms_mm": 0.0,
+        "peak_frame": 0
+      },
+      "secondary": {
+        "rms_mm": 45.37735366821289,
+        "peak_frame": 35
+      },
+      "side": {
+        "rms_mm": 9.918379783630371,
+        "peak_frame": 83
+      },
+      "tail": {
+        "rms_mm": 39.84003448486328,
+        "peak_frame": 36
+      },
+      "temple": {
+        "rms_mm": 6.947021961212158,
+        "peak_frame": 83
+      },
+      "wisp": {
+        "rms_mm": 23.228132247924805,
+        "peak_frame": 34
+      }
+    },
+    "C2_C3": {
+      "braid": {
+        "rms_mm": 0.0,
+        "peak_frame": 0
+      },
+      "frame": {
+        "rms_mm": 6.264951705932617,
+        "peak_frame": 103
+      },
+      "fringe": {
+        "rms_mm": 5.7053751945495605,
+        "peak_frame": 83
+      },
+      "nape": {
+        "rms_mm": 0.5085753202438354,
+        "peak_frame": 63
+      },
+      "scalp": {
+        "rms_mm": 0.0,
+        "peak_frame": 0
+      },
+      "secondary": {
+        "rms_mm": 27.822818756103516,
+        "peak_frame": 40
+      },
+      "side": {
+        "rms_mm": 7.108341693878174,
+        "peak_frame": 85
+      },
+      "tail": {
+        "rms_mm": 27.105703353881836,
+        "peak_frame": 38
+      },
+      "temple": {
+        "rms_mm": 4.265696048736572,
+        "peak_frame": 84
+      },
+      "wisp": {
+        "rms_mm": 26.26885414123535,
+        "peak_frame": 36
+      }
+    }
+  },
+  "A": {
+    "means": {
+      "front": {
+        "count": 15,
+        "rms_mm": [
+          0.5356130891828,
+          1.3520222969876543,
+          3.6368492714169154,
+          8.32192053030084,
+          16.04224233917974
+        ],
+        "nonrigid_mm": 2.9382781381241645,
+        "normalized_nonrigid": 0.3401383622220992,
+        "tip_relative_rms_mm": 12.189688576899153
+      },
+      "tail": {
+        "count": 10,
+        "rms_mm": [
+          13.536113970109986,
+          21.919557951878282,
+          37.84737134345589,
+          64.28905676821475,
+          100.08824060637149
+        ],
+        "nonrigid_mm": 12.602997678416033,
+        "normalized_nonrigid": 0.1858469184903859,
+        "tip_relative_rms_mm": 68.0509136920638
+      },
+      "free": {
+        "count": 29,
+        "rms_mm": [
+          7.020084334825068,
+          10.832329297278488,
+          18.618034701848508,
+          31.705923521891993,
+          49.322592029500875
+        ],
+        "nonrigid_mm": 6.230008135783285,
+        "normalized_nonrigid": 0.19106039583276058,
+        "tip_relative_rms_mm": 37.36559481755871
+      }
+    },
+    "tip_dispersion": 0.7264809890988643,
+    "peak_mm": 409.1719665527344,
+    "end_mm": 57.94911193847656,
+    "rate_rms_mm": 25.510108947753906,
+    "step_mm": 108.96722412109375,
+    "strain": {
+      "max_extension": 0.5772178769111633,
+      "max_compression": 0.768957793712616,
+      "abs_p99": 0.18672585487365723,
+      "min_signed_area_ratio": 0.047566940083327014
+    },
+    "triangle_counts": {
+      "head": {
+        "rest": 372,
+        "total_peak": 498,
+        "new_peak": 264,
+        "new_pair_frames": 9093,
+        "net_peak": 126,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "accessory": {
+        "rest": 1394,
+        "total_peak": 1685,
+        "new_peak": 679,
+        "new_pair_frames": 34365,
+        "net_peak": 291,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "body": {
+        "rest": 1253,
+        "total_peak": 1938,
+        "new_peak": 1829,
+        "new_pair_frames": 111764,
+        "net_peak": 843,
+        "samples": 120,
+        "seconds": 4.0,
+        "longest_s": 4.0
+      },
+      "eyes": {
+        "rest": 0,
+        "total_peak": 34,
+        "new_peak": 34,
+        "new_pair_frames": 128,
+        "net_peak": 34,
+        "samples": 8,
+        "seconds": 0.26666666666666666,
+        "longest_s": 0.13333333333333333
+      },
+      "interlock": {
+        "rest": 6530,
+        "total_peak": 7381,
+        "new_peak": 2176,
+        "new_pair_frames": 123611,
+        "net_peak": 851,
+        "samples": 120,
+        "seconds": 4.0,
+        "longest_s": 4.0
+      }
+    }
+  },
+  "C": {
+    "means": {
+      "front": {
+        "count": 15,
+        "rms_mm": [
+          0.0905536672697193,
+          0.6898123722153547,
+          1.666288951627729,
+          3.5372576714846296,
+          6.864911555020688
+        ],
+        "nonrigid_mm": 0.8908425764798326,
+        "normalized_nonrigid": 0.2504517972258653,
+        "tip_relative_rms_mm": 5.378778839108068
+      },
+      "tail": {
+        "count": 10,
+        "rms_mm": [
+          0.32302316234360656,
+          2.57434438022303,
+          6.801116083204397,
+          15.726559155612534,
+          32.71619086093773
+        ],
+        "nonrigid_mm": 3.461425344230073,
+        "normalized_nonrigid": 0.18048628601943204,
+        "tip_relative_rms_mm": 23.305633316399707
+      },
+      "free": {
+        "count": 29,
+        "rms_mm": [
+          0.18807633604432838,
+          1.4702618637974445,
+          3.7595626351603024,
+          8.423632243553502,
+          17.074548838780636
+        ],
+        "nonrigid_mm": 1.8275448860795869,
+        "normalized_nonrigid": 0.189636330348635,
+        "tip_relative_rms_mm": 13.495213900446803
+      }
+    },
+    "tip_dispersion": 0.7828002091239188,
+    "peak_mm": 108.46261596679688,
+    "end_mm": 3.381178140640259,
+    "rate_rms_mm": 1.6035535335540771,
+    "step_mm": 57.41231155395508,
+    "strain": {
+      "max_extension": 0.3384309411048889,
+      "max_compression": 0.2837720513343811,
+      "abs_p99": 0.051391348242759705,
+      "min_signed_area_ratio": 0.5712092592264737
+    },
+    "triangle_counts": {
+      "head": {
+        "rest": 372,
+        "total_peak": 393,
+        "new_peak": 99,
+        "new_pair_frames": 2323,
+        "net_peak": 21,
+        "samples": 110,
+        "seconds": 3.6666666666666665,
+        "longest_s": 3.4
+      },
+      "accessory": {
+        "rest": 1394,
+        "total_peak": 1529,
+        "new_peak": 485,
+        "new_pair_frames": 19861,
+        "net_peak": 135,
+        "samples": 109,
+        "seconds": 3.6333333333333333,
+        "longest_s": 3.6
+      },
+      "body": {
+        "rest": 1253,
+        "total_peak": 1782,
+        "new_peak": 1557,
+        "new_pair_frames": 83612,
+        "net_peak": 529,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "eyes": {
+        "rest": 0,
+        "total_peak": 0,
+        "new_peak": 0,
+        "new_pair_frames": 0,
+        "net_peak": 0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "rest": 6530,
+        "total_peak": 6910,
+        "new_peak": 1919,
+        "new_pair_frames": 119708,
+        "net_peak": 380,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      }
+    },
+    "proxy": {
+      "head": {
+        "peak_mm": 0.14519498567673594,
+        "samples": 146,
+        "seconds": 1.2166666666666666,
+        "longest_s": 0.19166666666666668
+      },
+      "face": {
+        "peak_mm": 0.048557837953593086,
+        "samples": 68,
+        "seconds": 0.5666666666666667,
+        "longest_s": 0.15833333333333333
+      },
+      "crown": {
+        "peak_mm": 0.04930820179993578,
+        "samples": 52,
+        "seconds": 0.43333333333333335,
+        "longest_s": 0.175
+      },
+      "neck": {
+        "peak_mm": 0.0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "body": {
+        "peak_mm": 0.16732850058140403,
+        "samples": 180,
+        "seconds": 1.5,
+        "longest_s": 0.425
+      },
+      "ear": {
+        "peak_mm": 0.10319760072756423,
+        "samples": 131,
+        "seconds": 1.0916666666666666,
+        "longest_s": 0.2
+      },
+      "armor": {
+        "peak_mm": 0.019783136243942123,
+        "samples": 6,
+        "seconds": 0.05,
+        "longest_s": 0.05
+      },
+      "shoulder": {
+        "peak_mm": 0.0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "peak_mm": 0.08119749812900492,
+        "samples": 70,
+        "seconds": 0.5833333333333334,
+        "longest_s": 0.14166666666666666
+      }
+    }
+  },
+  "C1": {
+    "means": {
+      "front": {
+        "count": 15,
+        "rms_mm": [
+          1.4922444694021797,
+          3.4942950257801075,
+          6.036549655299363,
+          8.076593554469694,
+          10.53254403026436
+        ],
+        "nonrigid_mm": 1.2579503613625012,
+        "normalized_nonrigid": 0.17725465266683463,
+        "tip_relative_rms_mm": 6.535844833094111
+      },
+      "tail": {
+        "count": 10,
+        "rms_mm": [
+          4.4187820862209835,
+          11.025721438823082,
+          20.38940881274406,
+          30.525230839899187,
+          44.75013704657161
+        ],
+        "nonrigid_mm": 3.746388670273337,
+        "normalized_nonrigid": 0.12184418288430046,
+        "tip_relative_rms_mm": 33.08080381207007
+      },
+      "free": {
+        "count": 29,
+        "rms_mm": [
+          2.616887363542835,
+          6.454906697924366,
+          11.644917213188156,
+          16.772657418390487,
+          23.71557732737005
+        ],
+        "nonrigid_mm": 2.2241680648667472,
+        "normalized_nonrigid": 0.1376765479534449,
+        "tip_relative_rms_mm": 18.350751968051444
+      }
+    },
+    "tip_dispersion": 0.7668373773234389,
+    "peak_mm": 141.08302307128906,
+    "end_mm": 10.267607688903809,
+    "rate_rms_mm": 2.9323582649230957,
+    "step_mm": 52.31059265136719,
+    "strain": {
+      "max_extension": 0.18249139189720154,
+      "max_compression": 0.16417400538921356,
+      "abs_p99": 0.048575326800346375,
+      "min_signed_area_ratio": 0.7675930497900506
+    },
+    "triangle_counts": {
+      "head": {
+        "rest": 372,
+        "total_peak": 412,
+        "new_peak": 182,
+        "new_pair_frames": 8227,
+        "net_peak": 40,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "accessory": {
+        "rest": 1394,
+        "total_peak": 2005,
+        "new_peak": 1118,
+        "new_pair_frames": 40625,
+        "net_peak": 611,
+        "samples": 113,
+        "seconds": 3.7666666666666666,
+        "longest_s": 3.7333333333333334
+      },
+      "body": {
+        "rest": 1253,
+        "total_peak": 1917,
+        "new_peak": 1709,
+        "new_pair_frames": 92290,
+        "net_peak": 664,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "eyes": {
+        "rest": 0,
+        "total_peak": 0,
+        "new_peak": 0,
+        "new_pair_frames": 0,
+        "net_peak": 0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "rest": 6530,
+        "total_peak": 7122,
+        "new_peak": 3533,
+        "new_pair_frames": 252079,
+        "net_peak": 592,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      }
+    },
+    "proxy": {
+      "head": {
+        "peak_mm": 0.12123195771994444,
+        "samples": 200,
+        "seconds": 1.6666666666666667,
+        "longest_s": 0.225
+      },
+      "face": {
+        "peak_mm": 0.09007656439445622,
+        "samples": 77,
+        "seconds": 0.6416666666666667,
+        "longest_s": 0.16666666666666666
+      },
+      "crown": {
+        "peak_mm": 0.23177610978160693,
+        "samples": 352,
+        "seconds": 2.933333333333333,
+        "longest_s": 1.0916666666666666
+      },
+      "neck": {
+        "peak_mm": 0.07322937031523785,
+        "samples": 37,
+        "seconds": 0.30833333333333335,
+        "longest_s": 0.1
+      },
+      "body": {
+        "peak_mm": 0.28096931716833917,
+        "samples": 192,
+        "seconds": 1.6,
+        "longest_s": 0.4166666666666667
+      },
+      "ear": {
+        "peak_mm": 0.09483484657363955,
+        "samples": 203,
+        "seconds": 1.6916666666666667,
+        "longest_s": 0.19166666666666668
+      },
+      "armor": {
+        "peak_mm": 0.07728538026309517,
+        "samples": 10,
+        "seconds": 0.08333333333333333,
+        "longest_s": 0.08333333333333333
+      },
+      "shoulder": {
+        "peak_mm": 0.0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "peak_mm": 0.4194172554269071,
+        "samples": 339,
+        "seconds": 2.825,
+        "longest_s": 0.5416666666666666
+      }
+    },
+    "gates": {
+      "coverage": true,
+      "attachment": true,
+      "protected": true,
+      "mesh": true,
+      "eyes": true,
+      "deterministic": true,
+      "reload": true
+    },
+    "evaluated_root_mm": 0.0,
+    "solve": {
+      "cpu_s": 38.473359175,
+      "rss_mib": 384.87890625,
+      "settings": {
+        "intensity": 7,
+        "flexibility": 5,
+        "inertia": 5,
+        "persistence": 5,
+        "independence": 5,
+        "internal": 5,
+        "proximal": 6
+      },
+      "deterministic": true
+    },
+    "reload_peak_mm": 0.00023301054898183793,
+    "recovery_s": 0.7,
+    "min_proximal_rms_mm": 0.7953954368594784,
+    "twist_max_deg": 6.431483652403024
+  },
+  "C2": {
+    "means": {
+      "front": {
+        "count": 15,
+        "rms_mm": [
+          3.111542080383401,
+          7.23585146674432,
+          12.806117116443723,
+          17.621446007547473,
+          23.4735269443178
+        ],
+        "nonrigid_mm": 2.6889466879662867,
+        "normalized_nonrigid": 0.17313221424646585,
+        "tip_relative_rms_mm": 14.545668734503852
+      },
+      "tail": {
+        "count": 10,
+        "rms_mm": [
+          9.098462287687699,
+          22.958450761119593,
+          42.950785121189554,
+          64.00158750741116,
+          90.85574138531794
+        ],
+        "nonrigid_mm": 7.633570746818383,
+        "normalized_nonrigid": 0.12025761477042762,
+        "tip_relative_rms_mm": 67.06617822245057
+      },
+      "free": {
+        "count": 29,
+        "rms_mm": [
+          5.364752644869993,
+          13.291051318091503,
+          24.404940682506528,
+          35.45295465381983,
+          49.5206852048869
+        ],
+        "nonrigid_mm": 4.617159892147458,
+        "normalized_nonrigid": 0.13641641458501325,
+        "tip_relative_rms_mm": 38.30459314901743
+      }
+    },
+    "tip_dispersion": 0.7593930088790949,
+    "peak_mm": 304.95550537109375,
+    "end_mm": 49.55371856689453,
+    "rate_rms_mm": 6.6207661628723145,
+    "step_mm": 97.19752502441406,
+    "strain": {
+      "max_extension": 0.31713220477104187,
+      "max_compression": 0.3814024329185486,
+      "abs_p99": 0.06112713739275932,
+      "min_signed_area_ratio": 0.47006816293760884
+    },
+    "triangle_counts": {
+      "head": {
+        "rest": 372,
+        "total_peak": 421,
+        "new_peak": 192,
+        "new_pair_frames": 12007,
+        "net_peak": 49,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "accessory": {
+        "rest": 1394,
+        "total_peak": 3156,
+        "new_peak": 2300,
+        "new_pair_frames": 70136,
+        "net_peak": 1762,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "body": {
+        "rest": 1253,
+        "total_peak": 2481,
+        "new_peak": 2355,
+        "new_pair_frames": 102964,
+        "net_peak": 1228,
+        "samples": 112,
+        "seconds": 3.7333333333333334,
+        "longest_s": 2.8333333333333335
+      },
+      "eyes": {
+        "rest": 0,
+        "total_peak": 0,
+        "new_peak": 0,
+        "new_pair_frames": 0,
+        "net_peak": 0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "rest": 6530,
+        "total_peak": 7790,
+        "new_peak": 4571,
+        "new_pair_frames": 375573,
+        "net_peak": 1260,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      }
+    },
+    "proxy": {
+      "head": {
+        "peak_mm": 0.24785489029528762,
+        "samples": 220,
+        "seconds": 1.8333333333333333,
+        "longest_s": 0.275
+      },
+      "face": {
+        "peak_mm": 0.183507782706413,
+        "samples": 104,
+        "seconds": 0.8666666666666667,
+        "longest_s": 0.15
+      },
+      "crown": {
+        "peak_mm": 0.4060194776503642,
+        "samples": 387,
+        "seconds": 3.225,
+        "longest_s": 1.3416666666666666
+      },
+      "neck": {
+        "peak_mm": 0.07567950893823394,
+        "samples": 48,
+        "seconds": 0.4,
+        "longest_s": 0.14166666666666666
+      },
+      "body": {
+        "peak_mm": 0.2078794003452511,
+        "samples": 153,
+        "seconds": 1.275,
+        "longest_s": 0.3
+      },
+      "ear": {
+        "peak_mm": 0.2445502131504379,
+        "samples": 178,
+        "seconds": 1.4833333333333334,
+        "longest_s": 0.225
+      },
+      "armor": {
+        "peak_mm": 0.05315461422754353,
+        "samples": 7,
+        "seconds": 0.058333333333333334,
+        "longest_s": 0.058333333333333334
+      },
+      "shoulder": {
+        "peak_mm": 0.0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "peak_mm": 1.1966524131013234,
+        "samples": 357,
+        "seconds": 2.975,
+        "longest_s": 0.5416666666666666
+      }
+    },
+    "gates": {
+      "coverage": true,
+      "attachment": true,
+      "protected": true,
+      "mesh": true,
+      "eyes": true,
+      "deterministic": true,
+      "reload": true
+    },
+    "evaluated_root_mm": 0.0,
+    "solve": {
+      "cpu_s": 49.727620345,
+      "rss_mib": 384.69921875,
+      "settings": {
+        "intensity": 10,
+        "flexibility": 7,
+        "inertia": 8,
+        "persistence": 8,
+        "independence": 5,
+        "internal": 5,
+        "proximal": 6
+      },
+      "deterministic": true
+    },
+    "reload_peak_mm": 0.0002295313315698877,
+    "recovery_s": 1.6,
+    "min_proximal_rms_mm": 1.9257833774119089,
+    "twist_max_deg": 7.2598031009421184
+  },
+  "C3": {
+    "means": {
+      "front": {
+        "count": 15,
+        "rms_mm": [
+          3.4781264373188585,
+          8.093608855698863,
+          14.07494271919823,
+          18.50271190171396,
+          23.49147386945661
+        ],
+        "nonrigid_mm": 2.8195219971026018,
+        "normalized_nonrigid": 0.17339109744337422,
+        "tip_relative_rms_mm": 16.714722460696375
+      },
+      "tail": {
+        "count": 10,
+        "rms_mm": [
+          10.258666908667148,
+          25.39158116481135,
+          45.38696640962159,
+          65.59608281525048,
+          91.78400314117681
+        ],
+        "nonrigid_mm": 9.430940525108287,
+        "normalized_nonrigid": 0.1458801292529136,
+        "tip_relative_rms_mm": 74.05449905554576
+      },
+      "free": {
+        "count": 29,
+        "rms_mm": [
+          6.230389547832962,
+          15.30117998456073,
+          27.081830803962045,
+          37.79095132925214,
+          50.987515561938565
+        ],
+        "nonrigid_mm": 5.516863495955032,
+        "normalized_nonrigid": 0.15438214341135165,
+        "tip_relative_rms_mm": 42.01025894118501
+      }
+    },
+    "tip_dispersion": 0.7683504735587842,
+    "peak_mm": 332.26788330078125,
+    "end_mm": 30.96392250061035,
+    "rate_rms_mm": 6.480480194091797,
+    "step_mm": 103.7371597290039,
+    "strain": {
+      "max_extension": 0.30613836646080017,
+      "max_compression": 0.3906863033771515,
+      "abs_p99": 0.0627782791852951,
+      "min_signed_area_ratio": 0.3291183079330607
+    },
+    "triangle_counts": {
+      "head": {
+        "rest": 372,
+        "total_peak": 423,
+        "new_peak": 189,
+        "new_pair_frames": 12653,
+        "net_peak": 51,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "accessory": {
+        "rest": 1394,
+        "total_peak": 2605,
+        "new_peak": 1744,
+        "new_pair_frames": 55478,
+        "net_peak": 1211,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "body": {
+        "rest": 1253,
+        "total_peak": 2372,
+        "new_peak": 2230,
+        "new_pair_frames": 101163,
+        "net_peak": 1119,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      },
+      "eyes": {
+        "rest": 0,
+        "total_peak": 0,
+        "new_peak": 0,
+        "new_pair_frames": 0,
+        "net_peak": 0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "rest": 6530,
+        "total_peak": 8711,
+        "new_peak": 5767,
+        "new_pair_frames": 414024,
+        "net_peak": 2181,
+        "samples": 114,
+        "seconds": 3.8,
+        "longest_s": 3.8
+      }
+    },
+    "proxy": {
+      "head": {
+        "peak_mm": 0.2443888609999223,
+        "samples": 207,
+        "seconds": 1.725,
+        "longest_s": 0.175
+      },
+      "face": {
+        "peak_mm": 0.3185927019569573,
+        "samples": 91,
+        "seconds": 0.7583333333333333,
+        "longest_s": 0.14166666666666666
+      },
+      "crown": {
+        "peak_mm": 0.3947440412790971,
+        "samples": 392,
+        "seconds": 3.2666666666666666,
+        "longest_s": 1.475
+      },
+      "neck": {
+        "peak_mm": 0.13509811771138247,
+        "samples": 46,
+        "seconds": 0.38333333333333336,
+        "longest_s": 0.14166666666666666
+      },
+      "body": {
+        "peak_mm": 0.193139039141782,
+        "samples": 122,
+        "seconds": 1.0166666666666666,
+        "longest_s": 0.24166666666666667
+      },
+      "ear": {
+        "peak_mm": 0.2321738148691882,
+        "samples": 103,
+        "seconds": 0.8583333333333333,
+        "longest_s": 0.08333333333333333
+      },
+      "armor": {
+        "peak_mm": 0.03355471258019438,
+        "samples": 5,
+        "seconds": 0.041666666666666664,
+        "longest_s": 0.041666666666666664
+      },
+      "shoulder": {
+        "peak_mm": 0.0,
+        "samples": 0,
+        "seconds": 0.0,
+        "longest_s": 0.0
+      },
+      "interlock": {
+        "peak_mm": 1.2448240210381871,
+        "samples": 402,
+        "seconds": 3.35,
+        "longest_s": 1.1166666666666667
+      }
+    },
+    "gates": {
+      "coverage": true,
+      "attachment": true,
+      "protected": true,
+      "mesh": true,
+      "eyes": true,
+      "deterministic": true,
+      "reload": true
+    },
+    "evaluated_root_mm": 0.0,
+    "solve": {
+      "cpu_s": 39.549528032999994,
+      "rss_mib": 390.234375,
+      "settings": {
+        "intensity": 10,
+        "flexibility": 7,
+        "inertia": 8,
+        "persistence": 8,
+        "independence": 10,
+        "internal": 10,
+        "proximal": 6
+      },
+      "deterministic": true
+    },
+    "reload_peak_mm": 0.00022942500072531402,
+    "recovery_s": 1.6666666666666667,
+    "min_proximal_rms_mm": 1.7416652029051525,
+    "twist_max_deg": 8.720519835599934
+  }
+}

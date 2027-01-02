@@ -2,6 +2,8 @@
 
 SYS-06 · [Ulasan](PRODUCTION.md) · [Kontrak](ARCHITECTURE.md) · [Parameter](registries/artist.json) · [Kebijakan](../THIRD_PARTY_NOTICES.md) · [Dependensi](registries/dependencies.json) · [Backlog](../ROADMAP.md) · [Pemulihan](RECOVERY.md)
 
+[HAIR-07.1 · Kelenturan sepanjang helai](HAIR071.md) · [Kode](../revisions/hair071) · [Bukti](../validation/hair071.json) · [Pemulihan](RECOVERY.md#hair-071)
+
 [HAIR-07 · Dinamika rambut dan kontak](HAIR07.md) · [Kode](../revisions/hair07) · [Bukti](../validation/hair07.json) · [Pemulihan](RECOVERY.md#hair-07)
 
 [HAIR-06 · Material hibrida](HAIR06.md) · [Kode](../revisions/hair06) · [Bukti](../validation/hair06.json) · [Pemulihan](RECOVERY.md#hair-06)

@@ -581,5 +581,23 @@
     "legacy": "compliant_cards_v1 via controls. Historical solver retained in legacy.py.",
     "scope": "Experimental levels 1–10. C guide response at 60 Hz, one factor at a time.",
     "fallback": "HAIR-06 C without dynamics"
+  },
+  "experimental_hair071": {
+    "enabled_by_default": false,
+    "registry": "revisions/hair071/presets.json",
+    "reference": "knowledge/HAIR071.md",
+    "inherits": "experimental_hair07",
+    "version": "full_length_v1",
+    "proximal": {
+      "name": "Proximal Flexibility",
+      "levels": [
+        1,
+        10
+      ],
+      "unit": "integer",
+      "neutral": 6,
+      "scope": "Local rate, damping and bend. Guide calibration at 60 Hz. No change to legacy controls."
+    },
+    "fallback": "HAIR-06 C without dynamics"
   }
 }
